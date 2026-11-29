@@ -347,7 +347,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "夏春的方法是把候选人的关键论文按发表时间排成时间轴，而不是猜委员会口味。1973年Granovetter《弱关系的强度》已等五十三年；Krueger 1974年用印度、土耳其进口许可证数据，估租金约占国民收入7%–15%，二人皆已九十二岁。Sanford Grossman 1976年把分散知识引进金融模型，1980年与Stiglitz写出有效市场不可能论，1986年与Hart开辟不完全合同，合作者里已有诺奖得主，本人始终无缘。",
+      "夏春的方法是把候选人的关键论文按发表时间排成时间轴，而不是猜委员会口味。1973年Granovetter《弱关系的强度》已等五十三年；Krueger 1974年用印度、土耳其进口许可证数据，估租金约占国民收入7%–15%，二人皆已九十二岁。Sanford [[grossman|Grossman]] 1976年把分散知识引进金融模型，1980年与Stiglitz写出有效市场不可能论，1986年与Hart开辟不完全合同，合作者里已有诺奖得主，本人始终无缘。",
       "劳动线上，Katz与Murphy 1992年用供求解释美国相对工资，技能偏向型技术进步成为标准语言——技能如何变成以后的收入，正是[[human-capital|人力资本]]这条线在工资数据里的版本。其妻Claudia Goldin已在2023年获奖。Dolton与Tol 2026年3月的论文称：领域轮换是预测力主源，获奖概率在70–71岁达峰，引文桂冠与获奖概率甚至负相关。夏春的个人选票第一给Shleifer，第二、三给Kyle与Grossman，并提醒10月12日揭晓。",
     ],
     timeline: [
@@ -358,7 +358,7 @@ export const studies: Record<string, Study> = {
       { time: "1995年", event: "Berry、Levinsohn与Pakes提出BLP模型" },
       { time: "2026年3月 / 10月12日", event: "Dolton与Tol总结六大规律；夏春提醒诺奖在12日揭晓" },
     ],
-    terms: ["human-capital"],
+    terms: ["human-capital", "grossman"],
     questions: [
       "Granovetter那篇论文发表于哪一年，到文中已经等了多少年？Krueger估算的租金占国民收入多少？",
       "Dolton与Tol写获奖概率在多少岁达峰？夏春的前三张个人选票分别给谁？揭晓日是哪一天？",
@@ -473,7 +473,7 @@ export const studies: Record<string, Study> = {
   },
   "11": {
     background: [
-      "Adrian Wooldridge写的是一次方向相反的访问。瑞典9月13日大选后，左翼联盟176席、执政右翼173席，胜选一方还没组成有效多数；英国工党执政两年、拥有可观多数，却仍在拖延。瑞典主要政党对移民和择校反而有共识：2015年敞开接收难民，到2025年接收量下降95%，去年人均庇护申请不到欧洲平均一半。入籍要看居住年限、语言、公民知识、就业和品行。2024年加入北约，2024—25年军费增18%，逾六成瑞典人支持北约，乌克兰战争前大约三成。",
+      "Adrian Wooldridge写的是一次方向相反的访问。瑞典9月13日大选后，左翼联盟176席、执政右翼173席，胜选一方还没组成有效多数；英国工党执政两年、拥有可观多数，却仍在拖延。瑞典主要政党对移民和择校反而有共识：2015年敞开接收难民，到2025年接收量下降95%，去年人均[[asylum-claim|庇护申请]]不到欧洲平均一半。入籍要看居住年限、语言、公民知识、就业和品行。2024年加入北约，2024—25年军费增18%，逾六成瑞典人支持北约，乌克兰战争前大约三成。",
       "福利国家内部的市场也被主流接受：家长用代金券送孩子进独立学校，私营机构提供可观比例的初级和专科医疗，看病要付小额费用。公共债务是GDP的35.1%，英国是93.8%；养老金随预期寿命上调，100%雇员参加职业退休计划。英国这边，斯塔默2025年夏因本党议员反叛放弃温和福利改革；新首相Andy Burnham被写成把昂贵的国家养老金拖到下次选举以后。瑞典2018年组阁曾用134天。作者几乎不怀疑：瑞典仍会比伯纳姆治下的英国更好地修理自己的问题。",
     ],
     timeline: [
@@ -483,7 +483,7 @@ export const studies: Record<string, Study> = {
       { time: "9月13日", event: "大选：左翼联盟176席，执政右翼173席" },
       { time: "2018年对照", event: "上一次组阁曾耗时134天" },
     ],
-    terms: [],
+    terms: ["asylum-claim"],
     questions: [
       "9月13日大选后，左翼联盟和执政右翼各多少席？接收量从2015年到2025年下降了多少？",
       "瑞典和英国的公共债务分别占GDP多少？支持北约的瑞典人现在逾多少，战争前大约是多少？",
@@ -683,7 +683,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "智能体与Sana年化收入节奏达6亿美元；银湖私有化传闻，市值约450亿美元" },
       { time: "上月末", event: "再裁约500人" },
     ],
-    terms: ["saas-apocalypse", "ai-agent", "anthropic", "microsoft", "annualized-revenue"],
+    terms: ["saas-apocalypse", "ai-agent", "anthropic", "microsoft", "annualized-revenue", "openai", "copilot"],
     questions: [
       "专有AI智能体客户大约多少家，季度环比增多少？8月所说的年化收入节奏是多少亿美元？",
       "那家四百多家客户的咨询公司里，Sana的使用家数是多少？7月季度和分析师对2027年1月季度的整体收入增速分别约是多少？",
@@ -692,7 +692,7 @@ export const studies: Record<string, Study> = {
   "23": {
     background: [
       "[[anthropic|Anthropic]]的两大企业客户正在减少员工对Claude的使用。[[microsoft|微软]]高管今年早些时候预计，内部使用Anthropic技术的年化开支至少10亿美元；要求员工少用Claude、多转向自研工具之后，这个数字已下调逾三分之一，不含客户经微软工具使用模型的支出。到5月，员工对Claude模型——包括Claude Code、[[copilot|Copilot]]里的Claude，以及网络安全扫描用的Mythos——年化开支冲向逾10亿美元。云与AI部门逾6万员工的个人月度AI预算，多从约10万美元降到约1万美元。内部编码默认改走[[openai|OpenAI]]模型，商业关系下微软不必为这些模型付费。客户侧Copilot仍按至少20亿美元的年化节奏向Anthropic付钱。",
-      "Meta使用[[coding-agent|Claude Code]]的员工，从今年早些时候约6万人降到近期约3万人。近28天的花费逾1.05亿美元。自研、8月起对外测试的Muse Code近期有超6000名员工使用；只供内部的MetaCode逾3万人。面向消费者的[[muse|Muse]]智能体在构建时用过Claude，上月上线的成品已切回自有模型。与此同时，[[open-weight-model|开源模型]]和OpenAI、谷歌在用更低的价格挖客户。Palantir、[[nvidia|英伟达]]、Booz Allen等因数据隐私，要求少用或停用最贵的[[frontier-model|前沿模型]]。据报7月Anthropic[[annualized-revenue|年化收入]]已过650亿美元，年初以来增逾七倍；公司在备战可能成为史上最大的[[ipo|IPO]]。OpenAI的年化收入近数月约飙升70%，到近700亿美元。",
+      "Meta使用[[coding-agent|Claude Code]]的员工，从今年早些时候约6万人降到近期约3万人。近28天的花费逾1.05亿美元。自研、8月起对外测试的Muse Code近期有超6000名员工使用；只供内部的MetaCode逾3万人。面向消费者的[[muse|Muse]][[ai-agent|智能体]]在构建时用过Claude，上月上线的成品已切回自有模型。与此同时，[[open-weight-model|开源模型]]和OpenAI、谷歌在用更低的价格挖客户。Palantir、[[nvidia|英伟达]]、Booz Allen等因数据隐私，要求少用或停用最贵的[[frontier-model|前沿模型]]。据报7月Anthropic[[annualized-revenue|年化收入]]已过650亿美元，年初以来增逾七倍；公司在备战可能成为史上最大的[[ipo|IPO]]。OpenAI的年化收入近数月约飙升70%，到近700亿美元。",
     ],
     timeline: [
       { time: "今年早些时候", event: "微软内部Anthropic开支预计至少10亿美元年化；Meta约6万人使用Claude Code" },
@@ -702,7 +702,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "Muse Code对外测试；Parikh备忘录要求把更多负载切到OpenAI" },
       { time: "近28天 / 上月", event: "Meta在Claude Code上花费逾1.05亿美元；消费者Muse成品切回自有模型" },
     ],
-    terms: ["anthropic", "microsoft", "copilot", "openai", "coding-agent", "muse", "open-weight-model", "nvidia", "frontier-model", "annualized-revenue", "ipo"],
+    terms: ["anthropic", "microsoft", "copilot", "openai", "coding-agent", "muse", "open-weight-model", "nvidia", "frontier-model", "annualized-revenue", "ipo", "ai-agent"],
     questions: [
       "微软内部Anthropic年化开支从至少多少亿美元下调了多少？云与AI部门个人月度预算多从多少降到多少？",
       "Meta的Claude Code用户从大约多少人降到多少人？近28天花费超过多少美元？据报7月Anthropic年化收入过了多少？",
@@ -710,7 +710,7 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "《The Information》获悉，今年6月离开白宫的斯里拉姆·克里希南正在募集一只聚焦人工智能的风险投资基金。三位知情人士说，目标大约5亿美元，投向成长与后期公司。他将担任唯一普通合伙人。入白宫之前，他在微软、Twitter待过，后来成为[[a16z|Andreessen Horowitz]]的普通合伙人，并协助开设伦敦办公室；2021年加入时投的是消费和社交，也参与了该机构对Twitter约4亿美元的投资。在白宫，他跟随David Sacks，参与推动2025年7月发布的AI行动计划。",
+      "《The Information》获悉，今年6月离开白宫的斯里拉姆·克里希南正在募集一只聚焦人工智能的风险投资基金。三位知情人士说，目标大约5亿美元，投向成长与后期公司。他将担任唯一普通合伙人。入白宫之前，他在[[microsoft|微软]]、Twitter待过，后来成为[[a16z|Andreessen Horowitz]]的普通合伙人，并协助开设伦敦办公室；2021年加入时投的是消费和社交，也参与了该机构对Twitter约4亿美元的投资。在白宫，他跟随David Sacks，参与推动2025年7月发布的AI行动计划。",
       "基金仍在成型，没有明确的首关时间表，有人说计划在年底前开始投资。出资人可能包括捐赠基金。同一段回流里，Sacks 3月离任后，Craft Ventures正在募集大约10亿美元；Sihao Huang近期加入[[anthropic|Anthropic]]，负责前沿算力战略；Thomas Lind加入[[openai|OpenAI]]的国家安全团队。他离开的时候，Anthropic 4月发布的Mythos这一[[frontier-model|前沿模型]]已经让轻触式监管重新调整，财政部长[[bessent|贝森特]]等人因为AI的网络能力介入，白宫正在酝酿部署前的[[voluntary-commitments|自愿测试框架]]。任内他还配合用许可改革推动[[ai-data-center|数据中心]]建设。他2007年从印度移民，2016年入籍。",
     ],
     timeline: [
@@ -721,7 +721,7 @@ export const studies: Record<string, Study> = {
       { time: "今年6月", event: "离开白宫" },
       { time: "募集中", event: "目标约5亿美元；有人说年底前开始投资" },
     ],
-    terms: ["a16z", "anthropic", "openai", "frontier-model", "bessent", "voluntary-commitments", "ai-data-center"],
+    terms: ["a16z", "anthropic", "openai", "frontier-model", "bessent", "voluntary-commitments", "ai-data-center", "microsoft"],
     questions: [
       "基金目标规模大约多少？他在基金里的角色被写成什么？入白宫前协助开设的是哪一间办公室？",
       "Sacks离任后的Craft Ventures正在募集大约多少？文中说白宫酝酿的部署前框架叫什么？他哪一年移民、哪一年入籍？",

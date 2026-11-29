@@ -300,7 +300,7 @@ export const studies: Record<string, Study> = {
   "1": {
     background: [
       "10月24日凌晨，[[moonshot|月之暗面]]发布Kimi K3.1 Pro，称这是迄今能力最强的3万亿级参数模型，支持100万上下文，代码、3D创作、金融研究和长程[[ai-agent|Agent]]提升尤其明显。它是K3的[[post-training|后训练]]版本，也是公司第一次在版本体系里推出Pro，并说这是K3.1系列的第一个模型，给后面的Flash留出位置。上一代K3在7月17日以2.8万亿参数成为当时最大的[[open-weight-model|开放权重]]模型。",
-      "Artificial Analysis上，K3.1 Pro智能性指数55分，排第四，低于[[anthropic|Anthropic]]的Opus 5.5（58分）和Sonnet 5.5（56分），高于Fable 5.1和[[openai|OpenAI]]的[[gpt-6|GPT-6 Astra]]。每百万[[token|Token]]输入1.3元（命中缓存）或13元（未命中）、输出68元；按任务平均开销约2.11美元，与[[zhipu|智谱]]GLM-5.3同级。7月F轮投后估值350亿美元，Pre-IPO投前估值500亿美元，[[ipo|赴港上市]]最快或缩到6个月。9月以来[[amazon|亚马逊]]云科技宣布K3可在Bedrock与Kiro使用。美方9月8日的联合报告称，月之暗面等六家中国企业可能自2024年底起[[distillation|蒸馏]]美国前沿模型，但没有给出中国官方知情的证据。Code Arena上K3.1 Pro只排第八。",
+      "Artificial Analysis上，K3.1 Pro智能性指数55分，排第四，低于[[anthropic|Anthropic]]的Opus 5.5（58分）和Sonnet 5.5（56分），高于Fable 5.1和[[openai|OpenAI]]的[[gpt-6|GPT-6 Astra]]。每百万[[token|Token]]输入1.3元（命中缓存）或13元（未命中）、输出68元；按任务平均开销约2.11美元，与[[zhipu|智谱]]GLM-5.3同级。7月F轮投后估值350亿美元，Pre-IPO投前估值500亿美元，[[ipo|赴港上市]]最快或缩到6个月。9月以来[[amazon|亚马逊]]云科技宣布K3可在Bedrock与Kiro使用。美方9月8日的联合报告称，月之暗面等六家中国企业可能自2024年底起[[distillation|蒸馏]]美国[[frontier-model|前沿模型]]，但没有给出中国官方知情的证据。Code Arena上K3.1 Pro只排第八。",
     ],
     timeline: [
       { time: "7月17日", event: "上一代K3以2.8万亿参数发布" },
@@ -310,7 +310,7 @@ export const studies: Record<string, Study> = {
       { time: "9月10日", event: "启动Kimi企业合作伙伴计划" },
       { time: "10月24日", event: "发布K3.1 Pro" },
     ],
-    terms: ["moonshot", "ai-agent", "post-training", "open-weight-model", "anthropic", "openai", "gpt-6", "token", "zhipu", "ipo", "amazon", "distillation"],
+    terms: ["moonshot", "ai-agent", "post-training", "open-weight-model", "anthropic", "openai", "gpt-6", "token", "zhipu", "ipo", "amazon", "distillation", "frontier-model", "muse", "microsoft", "spacexai"],
     questions: [
       "K3.1 Pro在Artificial Analysis上得多少分、排第几？每百万Token未命中缓存的输入价和输出价分别是多少？",
       "F轮投后估值和Pre-IPO投前估值分别是多少？按任务平均开销大约多少美元？",
@@ -319,7 +319,7 @@ export const studies: Record<string, Study> = {
   "2": {
     background: [
       "2026年10月以来，伦敦金和全球科技股一起回调，[[dollar-index|美元指数]]走高。伦敦金从8月24日的4663.7美元/盎司降到10月7日的4095.4美元，此后在4000美元附近盘整。截至10月22日，伦敦金现货和COMEX活跃合约较9月末分别跌3.07%和3.56%，同期纳斯达克跌3.17%。美元指数从9月30日的97.93升到10月22日的98.97。10年美债名义收益率和[[real-yield|实际收益率]]分别下行6.24和9.9个基点。法国10年国债收益率10月上行22个基点，法德利差在10月22日扩到170个基点。",
-      "近三年道指、标普500、纳指和伦敦金的相关系数分别是0.8862、0.8925和0.888。截至10月22日，费城半导体指数较9月末大跌15%，道指却升3.07%。IMF预计发达经济体今年净借款达到GDP的5.2%。美国2026财年联邦赤字1.99万亿美元，净利息支出1.05万亿美元。谷歌、亚马逊、甲骨文前三季度发债已经超过去年全年；[[anthropic|Anthropic]]为最新芯片项目向黑石提供超过10%的收益率，高于此前的8.5%，也高于[[junk-rating|垃圾债]]利率，文章同时写到大量[[off-balance|表外杠杆]]。美、德、意、法的黄金占[[fx-reserves|外汇储备]]已经超过80%。[[france-oats|法国国债]]收益率上行，被写成资金流向相对安全的美、德资产。",
+      "近三年道指、标普500、纳指和伦敦金的相关系数分别是0.8862、0.8925和0.888。截至10月22日，费城半导体指数较9月末大跌15%，道指却升3.07%。IMF预计发达经济体今年净借款达到GDP的5.2%。美国2026财年联邦赤字1.99万亿美元，净利息支出1.05万亿美元。谷歌、[[amazon|亚马逊]]、[[oracle|甲骨文]]前三季度发债已经超过去年全年；[[anthropic|Anthropic]]为最新芯片项目向黑石提供超过10%的收益率，高于此前的8.5%，也高于[[junk-rating|垃圾债]]利率，文章同时写到大量[[off-balance|表外杠杆]]。美、德、意、法的黄金占[[fx-reserves|外汇储备]]已经超过80%。[[france-oats|法国国债]]收益率上行，被写成资金流向相对安全的美、德资产。",
     ],
     timeline: [
       { time: "8月24日", event: "伦敦金现货4663.7美元/盎司" },
@@ -328,7 +328,7 @@ export const studies: Record<string, Study> = {
       { time: "10月7日", event: "伦敦金降至4095.4美元/盎司" },
       { time: "10月22日", event: "伦敦金较9月末跌3.07%，法德利差170个基点，美元指数98.97" },
     ],
-    terms: ["dollar-index", "real-yield", "anthropic", "junk-rating", "off-balance", "fx-reserves", "france-oats"],
+    terms: ["dollar-index", "real-yield", "anthropic", "junk-rating", "off-balance", "fx-reserves", "france-oats", "oracle", "us-treasuries", "amazon"],
     questions: [
       "截至10月22日，伦敦金现货、COMEX和纳斯达克较9月末分别跌了多少？美元指数从9月30日的多少升到多少？",
       "近三年标普500和伦敦金的相关系数是多少？美国2026财年联邦赤字和净利息支出分别是多少？",
@@ -417,7 +417,7 @@ export const studies: Record<string, Study> = {
       { time: "周四", event: "格斯特纳一方向布朗克斯3000名学生各捐250美元" },
       { time: "本周", event: "马斯克承诺向数百万儿童各赠约150美元SpaceX股份" },
     ],
-    terms: ["spacex", "trump-account", "anthropic"],
+    terms: ["spacex", "trump-account", "anthropic", "ai-data-center"],
     questions: [
       "马斯克承诺给每个孩子的SpaceX股份大约值多少美元？戴尔向多少个账户、各打入多少美元？",
       "2025年至2028年出生的婴儿自动获得多少美元？按报道的算法，这笔钱18年后大约值多少、约合今天多少？",
@@ -498,7 +498,7 @@ export const studies: Record<string, Study> = {
   "12": {
     background: [
       "代号雷的中校现在指挥的，已经不只是航程约100公里、弹头大约一只保龄球那么重的中程无人机。凯洛斯深打营越来越多地使用廉价小型巡航导弹，飞进俄罗斯和俄占乌克兰的纵深，打防空系统、天然气终端和炼油厂。9月，凯洛斯等单位把莫斯科门口的卡波特尼亚炼油厂打出大火。深打不能使用[[spacex|SpaceX]]的[[starlink|星链]]，因为星链在俄罗斯境内关闭。星链限速的那天晚上，雷回忆凯洛斯在占领区上空的无人机直接从天上掉下来。[[zelensky|泽连斯基]]和特朗普近几周公开互怼，乌克兰的防空和导弹库存在入冬前吃紧。",
-      "乌克兰国防部今年初和SpaceX谈成某种白名单，阻断俄方使用星链终端，并允许乌方在占领区上空飞无人机。雷说，他的部队是第一个规划并执行亚速海油轮打击的单位，一个月内击中60艘船。凯洛斯已从营升格为无人系统部队第7独立中心。无人系统部队统计，今夏隔离克里米亚的行动中，该战区共有7000次无人机打击。雷说，如果资金和资源更多，尤其在克里米亚和整个海上，可以做到现在的七倍。第14独立团也升成了第1独立中心。最深的打击已经表现为短缺、涨价、产能吃紧和数据中心下线。命中之前，他们常常等的是俄罗斯民众发到Telegram上的画面。",
+      "乌克兰国防部今年初和SpaceX谈成某种白名单，阻断俄方使用星链终端，并允许乌方在占领区上空飞无人机。雷说，他的部队是第一个规划并执行亚速海油轮打击的单位，一个月内击中60艘船。凯洛斯已从营升格为无人系统部队第7独立中心。无人系统部队统计，今夏隔离克里米亚的行动中，该战区共有7000次无人机打击。雷说，如果资金和资源更多，尤其在克里米亚和整个海上，可以做到现在的七倍。第14独立团也升成了第1独立中心。最深的打击已经表现为短缺、涨价、产能吃紧和[[ai-data-center|数据中心]]下线。命中之前，他们常常等的是俄罗斯民众发到Telegram上的画面。",
     ],
     timeline: [
       { time: "今年初", event: "乌国防部与SpaceX谈成星链白名单" },
@@ -507,7 +507,7 @@ export const studies: Record<string, Study> = {
       { time: "一个月内", event: "亚速海油轮战役击中60艘船" },
       { time: "星链限速当晚", event: "占领区上空的无人机直接从天上掉下来" },
     ],
-    terms: ["spacex", "starlink", "zelensky"],
+    terms: ["spacex", "starlink", "zelensky", "ai-data-center"],
     questions: [
       "凯洛斯升格后的正式名称是什么？今夏隔离克里米亚的行动有多少次无人机打击？",
       "亚速海油轮战役一个月击中多少艘船？雷说资源更多的话，海上打击可以做到现在的几倍？",
@@ -524,7 +524,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "DeepMind的Stephanie Chan等人发表就业收益文献综述" },
       { time: "研究所述", event: "长期失业者进入退休后幸福感跃升，在职者变化不大" },
     ],
-    terms: ["anthropic", "spacex"],
+    terms: ["anthropic", "spacex", "deepmind"],
     questions: [
       "Anthropic准备放入公益基金的股份比例是多少？亚霍达归纳的就业潜在收益有几项？",
       "瑞典彩票研究里，大奖更常见的做法是彻底辞职，还是休假、减少工时？德国研究里，哪一类人进入退休后幸福感大幅跃升？",
@@ -653,7 +653,7 @@ export const studies: Record<string, Study> = {
       { time: "10月13日", event: "学生抗议开始" },
       { time: "10月19日", event: "抗议第七天，官方称295人受伤" },
     ],
-    terms: [],
+    terms: ["french-school-protests"],
     questions: [
       "抗议哪一天开始、10月19日是第几天？官方称多少人受伤，其中多少是警察？",
       "截至17日有多少人被捕、多少人被起诉？度假村计划建设多少栋别墅？欧洲议会哪个月要求废除相关法律？",
@@ -700,7 +700,7 @@ export const studies: Record<string, Study> = {
   "23": {
     background: [
       "估值约120亿美元的Instacart正与投行评估选项，并与DoorDash、Uber进行了至少初步接触。接近Uber的人士称，与Uber的洽谈已经没有持续。独立运营了14年之后，出售成了摆上台面的选项。",
-      "《The Information》指出，反垄断审查将是任何收购的重大障碍。文中还写道，此事日后迅速演化为DoorDash约170亿美元的收购，成为配送赛道的整合标志。",
+      "《The Information》指出，[[antitrust|反垄断]]审查将是任何收购的重大障碍。文中还写道，此事日后迅速演化为DoorDash约170亿美元的收购，成为配送赛道的整合标志。",
     ],
     timeline: [
       { time: "14年独立运营", event: "Instacart估值约120亿美元，开始评估出售" },
@@ -708,7 +708,7 @@ export const studies: Record<string, Study> = {
       { time: "障碍", event: "反垄断审查被写成任何收购的重大关卡" },
       { time: "日后", event: "演化为DoorDash约170亿美元收购" },
     ],
-    terms: [],
+    terms: ["antitrust"],
     questions: [
       "Instacart的估值大约是多少？它和哪两家公司有过至少初步接触？",
       "文章说与其中哪一家的洽谈已经没有持续？日后这笔交易被写成大约多少美元的收购？",

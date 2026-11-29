@@ -1,6 +1,6 @@
 import { concepts, identifiedConcepts, seedConcepts } from "../src/lib/concepts";
-import { articleConceptIds, getStudy } from "../src/lib/knowledge";
-import { extractGlosses, MIN_DEFINED_EDITIONS } from "../src/lib/identify-concepts";
+import { articleConceptIds, extractRefs, getStudy } from "../src/lib/knowledge";
+import { articleMentionsConcept, extractGlosses, MIN_DEFINED_EDITIONS } from "../src/lib/identify-concepts";
 import { allArticles, editions } from "../src/lib/news";
 
 const ids = new Set(concepts.map((c) => c.id));
@@ -32,6 +32,18 @@ for (const article of allArticles) {
     for (const ref of refsIn(paragraph)) {
       if (!ids.has(ref)) errors.push(`文章 ${label} 背景引用了不存在的 ${ref}`);
     }
+  }
+  const linked = new Set([...study.terms, ...study.background.flatMap(extractRefs)]);
+  const blob = [
+    article.title,
+    ...article.paragraphs,
+    ...study.background,
+    ...study.timeline.map((item) => item.event),
+    ...study.questions,
+  ].join("\n");
+  for (const concept of concepts) {
+    if (linked.has(concept.id) || !articleMentionsConcept(blob, concept)) continue;
+    errors.push(`文章 ${label} 提到了「${concept.name}」，正文和深度学习却没有链接`);
   }
 }
 

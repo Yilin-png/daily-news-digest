@@ -386,7 +386,8 @@ export const studies: Record<string, Study> = {
       "psl",
       "relending",
       "six-nets",
-      "pboc"
+      "pboc",
+      "us-china-trade-war",
     ],
     "questions": [
       "中性情形下，2027年美国人工智能投资增速、全球半导体销售增速和中国人工智能出口增速分别是多少？",

@@ -407,7 +407,7 @@ export const studies: Record<string, Study> = {
       { time: "施工现场", event: "至少12家公司在4个园区建设，许多项目计划12—18个月完工" },
       { time: "远景能源", event: "旁侧绿色电力最终发电能力料达2吉瓦" },
     ],
-    terms: ["ai-data-center", "gigawatt", "industrial-power", "behind-the-meter", "chip-export-controls", "nvidia"],
+    terms: ["ai-data-center", "gigawatt", "industrial-power", "behind-the-meter", "chip-export-controls", "nvidia", "zhipu"],
     questions: [
       "乌兰察布已宣布算力约多少吉瓦？中国已投用总算力与美国已投用分别写成多少吉瓦？",
       "乌兰察布数据中心电价约每千瓦时多少元？北京约多少元？",
@@ -450,14 +450,14 @@ export const studies: Record<string, Study> = {
   "9": {
     background: [
       "2000年科技泡沫破裂与2001年衰退期间，投资级利差走阔约1.8个百分点，但[[ten-year-yield|十年期国债]]收益率最多跌约2.8个百分点。作者写如今[[us-treasuries|国债]]收益率接近四分之一世纪高位，实际借贷成本不再跟着安全资产的抢购一起下降。",
-      "David Rosenberg把约2万亿美元疫情超额家庭储蓄写成上次没有演成衰退的原因，并称那些储蓄已花光。他说未来一年半衰退概率已升到“抛硬币”。同期盘前还包括[[spacex|SpaceX]]竞购蜂窝频谱，以及[[nvidia|英伟达]]、甲骨文、[[coreweave|CoreWeave]]等AI股偏强。日经亚洲称苹果因iPhone 18系列需求疲软要求部分供应商减产，苹果股跌近2%。",
+      "David Rosenberg把约2万亿美元疫情超额家庭储蓄写成上次没有演成衰退的原因，并称那些储蓄已花光。他说未来一年半衰退概率已升到“抛硬币”。同期盘前还包括[[spacex|SpaceX]]竞购蜂窝频谱，以及[[nvidia|英伟达]]、[[oracle|甲骨文]]、[[coreweave|CoreWeave]]等AI股偏强。日经亚洲称苹果因iPhone 18系列需求疲软要求部分供应商减产，苹果股跌近2%。",
     ],
     timeline: [
       { time: "2000年至2001年", event: "投资级利差走阔约1.8个百分点，十年期收益率最多跌约2.8个百分点" },
       { time: "2022年", event: "美联储以一系列加息对通胀开战，信用利差被同步推高" },
       { time: "未来一年半", event: "Rosenberg把衰退概率说成“抛硬币”" },
     ],
-    terms: ["ten-year-yield", "us-treasuries", "spacex", "nvidia", "coreweave"],
+    terms: ["ten-year-yield", "us-treasuries", "spacex", "nvidia", "coreweave", "ai-data-center", "oracle"],
     questions: [
       "2000至2001年那段，投资级利差走阔约多少个百分点，十年期国债收益率最多跌约多少个百分点？",
       "Rosenberg把未来一年半的衰退概率说成什么？疫情超额家庭储蓄写成约多少万亿美元？",
@@ -499,7 +499,7 @@ export const studies: Record<string, Study> = {
   "12": {
     background: [
       "下周财报季，华尔街最大银行的股票交易业务季度收入料近190亿美元。分析师预期：高盛51亿美元，摩根士丹利49亿，摩根大通45亿，美银26亿。五大行固定收益收入料超190亿美元，低于二季度逾210亿。",
-      "截至9月的三个月，已宣布并购金额同比约降10%。[[ipo|IPO]]亮点包括6月[[spacex|SpaceX]]创纪录上市，以及[[anthropic|Anthropic]]据报下周见投资者准备上市；Oura推迟，CVC支持的Bamboo Insurance亦延期。分析师仍预计摩根大通投行费同比增15%，高盛增8.1%，摩根士丹利增1.9%。Jefferies固收净收入降26%。",
+      "截至9月的三个月，已宣布并购金额同比约降10%。[[ipo|IPO]]亮点包括6月[[spacex|SpaceX]]创纪录上市，以及[[anthropic|Anthropic]]据报下周见投资者准备上市；[[oura|Oura]]推迟，CVC支持的Bamboo Insurance亦延期。分析师仍预计摩根大通投行费同比增15%，高盛增8.1%，摩根士丹利增1.9%。Jefferies固收净收入降26%。",
     ],
     timeline: [
       { time: "上半年", event: "五大行几乎都搭上股债交易旺盛浪潮" },
@@ -507,7 +507,7 @@ export const studies: Record<string, Study> = {
       { time: "截至9月的三个月", event: "已宣布并购金额同比约降10%" },
       { time: "9月", event: "Jefferies先交卷：投行与股票交易台创纪录，固收净收入降26%" },
     ],
-    terms: ["ipo", "spacex", "anthropic"],
+    terms: ["ipo", "spacex", "anthropic", "ai-agent", "hyperscaler", "oura"],
     questions: [
       "高盛、摩根士丹利、摩根大通、美银的股票交易收入预期分别是多少亿美元？",
       "截至9月的三个月，已宣布并购金额同比约降多少？摩根大通投行费同比预期增多少？",
@@ -522,7 +522,7 @@ export const studies: Record<string, Study> = {
       { time: "2023年", event: "Alex Atallah联合创办OpenRouter" },
       { time: "8月", event: "Stripe同意收购，据报出价75亿美元" },
     ],
-    terms: ["token", "deepseek-moment", "anthropic", "frontier-model", "openai", "zhipu"],
+    terms: ["token", "deepseek-moment", "anthropic", "frontier-model", "openai", "zhipu", "amazon"],
     questions: [
       "DeepSeek热门模型的每词元价格，被写成约为Anthropic前沿模型的多少分之一？",
       "Stripe据报出价多少亿美元？OpenRouter哪一年创办？",
@@ -584,13 +584,13 @@ export const studies: Record<string, Study> = {
   "17": {
     background: [
       "以斯拉·克莱因访谈Arvind Narayanan。对方主张没有突变里程碑，变化在长周期展开。模型“强大”被写成我们赋予它的现实权限，而不是模型固有属性。[[hugging-face|Hugging Face]]等失控事件，既可以读成对齐失败，也可以读成网络安全与运营不足。",
-      "控制手段包括沙箱、实时监控、工具调用分类器、人工熔断与日志分析。扩散被比作轨道而不是火车：Amtrak新车组理论时速165英里，轨道弯曲与老旧信号使均速仍约65—70。可能证伪其命题的证据包括某一能力水平上职业被整建制替代，或实验室内递归自我改进突破外部瓶颈、兑现[[superintelligence|超智能]]。文中把那种瞬间改写称为越过[[tipping-point|临界点]]。[[agent-misalignment|失控]]在这里被写成一连串人类选择的结果，而不是模型自己长出来的意志。",
+      "控制手段包括沙箱、实时监控、工具调用分类器、人工熔断与日志分析。扩散被比作轨道而不是火车：Amtrak新车组理论时速165英里，轨道弯曲与老旧信号使均速仍约65—70。可能证伪其命题的证据包括某一能力水平上职业被整建制替代，或实验室内[[recursive-self-improvement|递归自我改进]]突破外部瓶颈、兑现[[superintelligence|超智能]]。文中把那种瞬间改写称为越过[[tipping-point|临界点]]。[[agent-misalignment|失控]]在这里被写成一连串人类选择的结果，而不是模型自己长出来的意志。",
     ],
     timeline: [
       { time: "GPT-2时期", event: "曾因假信息恐慌推迟发布，更强模型并未引爆失控假信息潮" },
       { time: "访谈", event: "Narayanan把扩散瓶颈放在轨道，而不是火车本身" },
     ],
-    terms: ["hugging-face", "superintelligence", "tipping-point", "agent-misalignment"],
+    terms: ["hugging-face", "superintelligence", "tipping-point", "agent-misalignment", "ai-agent", "recursive-self-improvement"],
     questions: [
       "Narayanan把扩散的瓶颈比作火车还是轨道？Amtrak理论时速和均速分别写成多少英里？",
       "他写成可能证伪自己命题的两类证据是什么？",

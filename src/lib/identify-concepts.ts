@@ -234,18 +234,53 @@ export function identifyConcepts(seed: Concept[], editions: Edition[]): Concept[
   return created.sort((a, b) => a.id.localeCompare(b.id));
 }
 
+function aliasIndexes(text: string, alias: string): number[] {
+  if (!alias) return [];
+  if (/^[A-Za-z0-9]+$/.test(alias)) {
+    const re = new RegExp(`(?<![A-Za-z0-9])${alias}(?![A-Za-z0-9])`, "g");
+    return [...text.matchAll(re)].map((match) => match.index ?? 0);
+  }
+  const indexes: number[] = [];
+  let from = 0;
+  while (from <= text.length) {
+    const index = text.indexOf(alias, from);
+    if (index < 0) break;
+    indexes.push(index);
+    from = index + alias.length;
+  }
+  return indexes;
+}
+
+/** Longest label that is actually this concept, not a clipped prefix or a two-character alias glued to the next word. */
+export function matchingAlias(
+  text: string,
+  concept: Pick<Concept, "name" | "aliases">,
+): { alias: string; index: number } | null {
+  const labels = [...new Set([concept.name, ...concept.aliases])].filter((alias) => alias.length > 0);
+  labels.sort((a, b) => b.length - a.length);
+  for (const alias of labels) {
+    for (const index of aliasIndexes(text, alias)) {
+      const longerAtSameSpot = labels.some(
+        (other) => other.length > alias.length && other.startsWith(alias) && text.startsWith(other, index),
+      );
+      if (longerAtSameSpot) continue;
+      const clipped = labels.some(
+        (other) => other.length > alias.length && other.startsWith(alias) && !text.startsWith(other, index),
+      );
+      if (clipped && alias !== concept.name) continue;
+      if (alias.length <= 2 && alias !== concept.name) {
+        const next = text.codePointAt(index + alias.length);
+        if (next !== undefined && next >= 0x4e00 && next <= 0x9fff) continue;
+      }
+      return { alias, index };
+    }
+  }
+  return null;
+}
+
 export function articleMentionsConcept(
   text: string,
   concept: Pick<Concept, "name" | "aliases">,
 ): boolean {
-  for (const alias of [concept.name, ...concept.aliases]) {
-    if (!alias) continue;
-    if (/^[A-Za-z0-9]+$/.test(alias)) {
-      const re = new RegExp(`(?<![A-Za-z0-9])${alias}(?![A-Za-z0-9])`);
-      if (re.test(text)) return true;
-      continue;
-    }
-    if (text.includes(alias)) return true;
-  }
-  return false;
+  return matchingAlias(text, concept) !== null;
 }

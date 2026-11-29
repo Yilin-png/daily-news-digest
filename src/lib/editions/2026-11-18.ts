@@ -315,7 +315,7 @@ export const studies: Record<string, Study> = {
       { time: "1076亿美元、近200亿美元", event: "数据中心营收，以及Rubin首个量产季度的贡献" },
       { time: "约75%", event: "上调后的2028财年营收增长预期，此前为70%" },
     ],
-    terms: ["nvidia", "h20", "h200", "sec", "ai-data-center", "vera-rubin", "hyperscaler", "neocloud", "chip-export-controls"],
+    terms: ["nvidia", "h20", "h200", "sec", "ai-data-center", "vera-rubin", "hyperscaler", "neocloud", "chip-export-controls", "openai", "nscale", "coreweave"],
     questions: [
       "克雷斯对特许Hopper产品对华出货怎么表态？第三季度这类收入是多少？",
       "当季营收、四季度指引和供应采购承诺分别是多少？",
@@ -410,7 +410,7 @@ export const studies: Record<string, Study> = {
       { time: "46769元至124110元", event: "2012年到2024年城镇非私营单位年平均工资" },
       { time: "59.4%", event: "2024年机电产品占出口总值的比重" },
     ],
-    terms: ["intermediate-goods"],
+    terms: ["intermediate-goods", "us-china-trade-war", "byd", "tencent"],
     questions: [
       "夏春列举了黄亚生哪两项落空的预言？2025年中国经济总量是印度的几倍？",
       "夏春认为“工资除以总产值”错在哪里？2024年第一大出口品类是什么？",
@@ -429,7 +429,7 @@ export const studies: Record<string, Study> = {
       { time: "5亿美元", event: "班克曼-弗里德对Anthropic的投资" },
       { time: "2012年", event: "卡普兰开始在约翰斯·霍普金斯大学任教" },
     ],
-    terms: ["anthropic", "openai"],
+    terms: ["anthropic", "openai", "oracle"],
     questions: [
       "七位创始人预计每人套现多少、持股还值多少？股票代码是什么？",
       "哪两位创始人合写了缩放定律论文？杰克·克拉克此前从事什么工作？",
@@ -448,7 +448,7 @@ export const studies: Record<string, Study> = {
       { time: "2023年", event: "国会委员会称中国不再是“较小的包含”威胁" },
       { time: "三处", event: "过去五年左右中国新建的洲际导弹发射井场" },
     ],
-    terms: ["hypersonic"],
+    terms: ["hypersonic", "panda-diplomacy"],
     questions: [
       "中国核弹头从多少增到多少？五角大楼对2030年的预计是多少？",
       "Hui Zhang为什么认为峨眉山设施可能服务于军事用途？普京提出的“握手协议”是什么？",
@@ -483,7 +483,7 @@ export const studies: Record<string, Study> = {
       { time: "下月", event: "卢特尼克出席参议院银行委员会作证" },
       { time: "明年", event: "民主党掌控众参两院，两位议员预计出任委员会主席" },
     ],
-    terms: ["nvidia", "bessent", "chip-export-controls"],
+    terms: ["nvidia", "bessent", "chip-export-controls", "entity-list"],
     questions: [
       "两位民主党议员向坎托索要哪些文件？坎托如何解释其英伟达持股下降？",
       "商务部和司法部披露的Megaspeed调查时间线是怎样的？",
@@ -491,7 +491,7 @@ export const studies: Record<string, Study> = {
   },
   11: {
     background: [
-      "彭博评论称，围绕[[nvidia|英伟达]]的报道多聚焦黄仁勋被指的婚外情和公司与特朗普政府的关系；据报道，卢特尼克的家人和旧东家对英伟达及东南亚数据中心有大量投资。特朗普在政府放宽[[h200|H200]]出口规则前一周大举买入英伟达股票，到8月底所持股份可能超过6000万美元。评论认为，监管者本应是中立仲裁者。",
+      "彭博评论称，围绕[[nvidia|英伟达]]的报道多聚焦黄仁勋被指的婚外情和公司与特朗普政府的关系；据报道，卢特尼克的家人和旧东家对英伟达及东南亚[[ai-data-center|数据中心]]有大量投资。特朗普在政府放宽[[h200|H200]]出口规则前一周大举买入英伟达股票，到8月底所持股份可能超过6000万美元。评论认为，监管者本应是中立仲裁者。",
       "2025年8月，总统宣布英伟达和AMD须将某些人工智能芯片对华销售的15%上缴政府；12月又宣布对H200对华销售抽取25%，以对从台湾进口再出口至中国的芯片加征25%关税的方式落实。评论估计截至2026年9月这一安排最多带来3.33亿美元。卡托研究所显示，自2025年6月以来政府已与41家公司启动入股交易，其中27家由商务部发起。评论主张政府退出企业股权，收紧对高级官员投资的限制，并把[[chip-export-controls|出口管制]]等领域的政府介入收窄到最紧要的事项。",
     ],
     timeline: [
@@ -501,7 +501,7 @@ export const studies: Record<string, Study> = {
       { time: "3.33亿美元", event: "截至2026年9月估算的最高收入" },
       { time: "41家、27家", event: "2025年6月以来政府入股的公司，以及其中由商务部发起的" },
     ],
-    terms: ["nvidia", "h200", "chip-export-controls"],
+    terms: ["nvidia", "h200", "chip-export-controls", "rare-earths", "ai-data-center"],
     questions: [
       "政府对英伟达对华销售的两次抽成比例是多少？截至2026年9月估计带来多少收入？",
       "卡托研究所统计政府入股了多少家公司？评论给出的解决办法是什么？",
@@ -520,7 +520,7 @@ export const studies: Record<string, Study> = {
       { time: "180%、80亿美元", event: "6月所在季度资本开支增幅和金额" },
       { time: "12月", event: "《流放之路2》定于全面上线" },
     ],
-    terms: ["tencent", "deepseek-moment", "moonshot", "openai", "ai-data-center", "weixin-agent"],
+    terms: ["tencent", "deepseek-moment", "moonshot", "openai", "ai-data-center", "weixin-agent", "ai-agent", "microsoft"],
     questions: [
       "腾讯三季度营收是多少、与预期相比如何？马化腾对员工提出了什么要求？",
       "腾讯在追赶哪些对手？资本开支提高后自由现金流怎样？",
@@ -529,7 +529,7 @@ export const studies: Record<string, Study> = {
   13: {
     background: [
       "《经济学人》报道，[[nvidia|英伟达]]截至10月的三个月营收达1160亿美元，较上年同期增长一倍以上，但这是没有黄仁勋的第一场业绩电话会。他于11月11日晚辞去首席执行官职务；新任董事长哈维·琼斯表示董事会无意允许他复出。自黄仁勋离职以来股价仍下跌7%。Epoch AI称AMD最先进的芯片运行模型时优于英伟达产品；[[anthropic|Anthropic]]和[[openai|OpenAI]]近来更多使用其他厂商芯片，CUDA的主导地位在削弱。",
-      "黄仁勋曾有约60名高管直接向他汇报，继任者几乎肯定会改组高层团队。11月16日商务部新规要求包括马来西亚在内的若干国家数据中心运营商采购先进芯片前获得许可，瑞银的蒂莫西·阿库里估计这类[[chip-export-controls|出口管制]]规则可能危及英伟达一成营收。SemiAnalysis估计，英伟达向SK海力士采购[[hbm|高带宽存储器]]的价格较AMD等对手便宜约20%。据一名分析师估计，[[neocloud|新云]]或占英伟达营收的四分之一，自黄仁勋辞职以来五家上市新云公司股价平均下跌20%。",
+      "黄仁勋曾有约60名高管直接向他汇报，继任者几乎肯定会改组高层团队。11月16日商务部新规要求包括马来西亚在内的若干国家[[ai-data-center|数据中心]]运营商采购先进芯片前获得许可，瑞银的蒂莫西·阿库里估计这类[[chip-export-controls|出口管制]]规则可能危及英伟达一成营收。SemiAnalysis估计，英伟达向SK海力士采购[[hbm|高带宽存储器]]的价格较AMD等对手便宜约20%。据一名分析师估计，[[neocloud|新云]]或占英伟达营收的四分之一，自黄仁勋辞职以来五家上市新云公司股价平均下跌20%。",
     ],
     timeline: [
       { time: "1160亿美元", event: "截至10月的三个月营收" },
@@ -539,7 +539,7 @@ export const studies: Record<string, Study> = {
       { time: "约60名", event: "曾直接向黄仁勋汇报的高管人数" },
       { time: "一成、20%", event: "阿库里估计受威胁的营收，以及五家上市新云的平均股价跌幅" },
     ],
-    terms: ["nvidia", "anthropic", "openai", "chip-export-controls", "hbm", "neocloud"],
+    terms: ["nvidia", "anthropic", "openai", "chip-export-controls", "hbm", "neocloud", "ai-data-center"],
     questions: [
       "文章列举了哪些在黄仁勋离职前就已增多的竞争威胁？",
       "黄仁勋的私人关系对供应链和新云有什么作用？SemiAnalysis估计的价差是多少？",
@@ -584,7 +584,7 @@ export const studies: Record<string, Study> = {
   16: {
     background: [
       "纽约时报报道，习近平本周在深圳主办[[apec-g20|APEC]]峰会，希望借这座科技重镇展示中国的优势。邓小平1992年视察深圳后，中国开启了数十年高速增长。裴敏欣说，习近平想表明尽管美国全力限制，中国照样可以做得很好；北京以华为自研处理器和[[deepseek-moment|深度求索]]等实验室的模型作为美国限制已经失败的证据。距峰会不到三周，该报报道一名与[[nvidia|英伟达]]首席执行官黄仁勋关系密切的中国女商人被发现向北京传递情报，中国予以否认。",
-      "特朗普表示不打算提起此事，但周一政府公布规则，阻止中国企业通过第三国数据中心获取英伟达先进芯片，并要求向马来西亚、新加坡、泰国、印度尼西亚和巴西的公司出口芯片须获许可，[[chip-export-controls|出口管制]]因此收紧。中国今年前十个月出口超过进口逾1万亿美元；北京去年管制[[rare-earths|稀土]]出口，近来又限制无人机、人工智能模型等技术出口。习近平预计周四与特朗普、普京同台；特朗普称也许会见金正恩，外交部发言人郭嘉昆说没有这方面的消息。",
+      "特朗普表示不打算提起此事，但周一政府公布规则，阻止中国企业通过第三国[[ai-data-center|数据中心]]获取英伟达先进芯片，并要求向马来西亚、新加坡、泰国、印度尼西亚和巴西的公司出口芯片须获许可，[[chip-export-controls|出口管制]]因此收紧。中国今年前十个月出口超过进口逾1万亿美元；北京去年管制[[rare-earths|稀土]]出口，近来又限制无人机、人工智能模型等技术出口。习近平预计周四与特朗普、普京同台；特朗普称也许会见金正恩，外交部发言人郭嘉昆说没有这方面的消息。",
     ],
     timeline: [
       { time: "1992年", event: "邓小平视察深圳" },
@@ -593,7 +593,7 @@ export const studies: Record<string, Study> = {
       { time: "逾1万亿美元", event: "今年前十个月中国出口超过进口的规模" },
       { time: "周四", event: "习近平预计与特朗普、普京同台" },
     ],
-    terms: ["apec-g20", "deepseek-moment", "nvidia", "chip-export-controls", "rare-earths"],
+    terms: ["apec-g20", "deepseek-moment", "nvidia", "chip-export-controls", "rare-earths", "us-china-trade-war", "us-china-trade-truce", "ai-data-center", "ai-agent", "byd"],
     questions: [
       "习近平为什么选择深圳主办峰会？裴敏欣怎样解读？",
       "间谍指控让中国付出了什么代价？特朗普放风的意外嘉宾是谁？",
@@ -630,7 +630,7 @@ export const studies: Record<string, Study> = {
       { time: "周一", event: "四家大型银行报告技术问题，联合航空系统瘫痪" },
       { time: "周二", event: "国家安全局内部通信网络中断，随后苹果服务中断" },
     ],
-    terms: ["microsoft", "agent-misalignment"],
+    terms: ["microsoft", "agent-misalignment", "nvidia"],
     questions: [
       "五天里依次发生了哪些故障？目前是否有证据表明它们相互关联？",
       "霍利、特朗普和埃弗里分别怎么看这些故障？",
@@ -649,7 +649,7 @@ export const studies: Record<string, Study> = {
       { time: "去年7月", event: "马来西亚要求美国高效能人工智能芯片出口与转运须申请许可" },
       { time: "1200万TPP、90天", event: "新规的算力许可门槛，以及已在服务的数据中心取得许可的期限" },
     ],
-    terms: ["nvidia", "entity-list", "johor", "ai-data-center", "h20", "h200", "chip-export-controls"],
+    terms: ["nvidia", "entity-list", "johor", "ai-data-center", "h20", "h200", "chip-export-controls", "rare-earths"],
     questions: [
       "Megaspeed的芯片经由什么路径购入和使用？彭博估算短少多少颗？",
       "新加坡、马来西亚和台湾在出口管制上的做法分别是什么？",
@@ -668,7 +668,7 @@ export const studies: Record<string, Study> = {
       { time: "1.2亿欧元", event: "2025年12月对X的罚款" },
       { time: "96%", event: "认为平台应专门保护儿童与青少年的受访者比例" },
     ],
-    terms: ["gemini", "copilot", "anthropic"],
+    terms: ["gemini", "copilot", "anthropic", "election-deepfake"],
     questions: [
       "《数字服务法》以什么标准认定监管对象？清单中哪五项服务涉及人工智能？",
       "对X的第一张罚单为何受到批评？美国社会在哪类人工智能议题上有高度共识？",
@@ -743,7 +743,7 @@ export const studies: Record<string, Study> = {
       { time: "100亿美元、近110亿美元", event: "OpenAI上个季度的营收和亏损" },
       { time: "10亿美元", event: "9月承诺用于补贴网络安全工具使用的资金" },
     ],
-    terms: ["openai", "leading-the-future", "anthropic", "ai-agent", "hugging-face"],
+    terms: ["openai", "leading-the-future", "anthropic", "ai-agent", "hugging-face", "gpt-6"],
     questions: [
       "布罗克曼为什么换掉德雷瑟？他现在主管哪些部门？",
       "OpenAI和Anthropic最近一个季度的营收和亏损分别是多少？Hugging Face事件后公司作了哪些调整？",

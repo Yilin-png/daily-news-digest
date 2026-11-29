@@ -319,7 +319,7 @@ export const studies: Record<string, Study> = {
       { time: "电击实验", event: "智能体完全服从率约74%–79%，人类原版约65%" },
       { time: "Nature研究", event: "“温暖”设定使脆弱场景错误率升高约10%–30%" },
     ],
-    terms: ["ai-agent", "anthropic", "model-jailbreak"],
+    terms: ["ai-agent", "anthropic", "model-jailbreak", "openai", "homogenization"],
     questions: [
       "美国和欧洲已使用算法管理工具的公司大约各占多少？智能体完全服从率大约是多少，人类原版大约是多少？",
       "“温暖”设定大约把脆弱情绪场景的错误率抬高多少？作者建议按哪三层来分配权限？",
@@ -365,7 +365,7 @@ export const studies: Record<string, Study> = {
   },
   "5": {
     background: [
-      "王英良指出，巴基斯坦太阳能发电量占比已超过20%。2025年太阳能发电量预计约36.3太瓦时，同比增约85%，首次超越核电。这不是顶层规划预设的，而是电价、停电和火电债务倒逼出来的。2017年初至2026年中期，巴基斯坦从中国进口太阳能电池板超过58吉瓦，其中2024年至2026年中期约两年半就超过40吉瓦，已是中国光伏板全球第二大单一进口国，仅次于荷兰。",
+      "王英良指出，巴基斯坦太阳能发电量占比已超过20%。2025年太阳能发电量预计约36.3太瓦时，同比增约85%，首次超越核电。这不是顶层规划预设的，而是电价、停电和火电债务倒逼出来的。2017年初至2026年中期，巴基斯坦从中国进口太阳能电池板超过58[[gigawatt|吉瓦]]，其中2024年至2026年中期约两年半就超过40吉瓦，已是中国光伏板全球第二大单一进口国，仅次于荷兰。",
       "油气进口长期超过80%–90%。五年新增光伏装机达到法国十年的两倍。若电网、[[energy-storage|储能]]和跨境输送跟上，南亚的区位或能支撑向邻国出口富余绿电。作者认为，合作不止设备和电站，还包括电网改造、人力培训和电力机制。",
     ],
     timeline: [
@@ -373,7 +373,7 @@ export const studies: Record<string, Study> = {
       { time: "2024年至2026年中期", event: "约两年半进口超过40吉瓦" },
       { time: "2025年", event: "太阳能发电量预计约36.3太瓦时，同比增约85%" },
     ],
-    terms: ["energy-storage"],
+    terms: ["energy-storage", "ai-data-center", "gigawatt"],
     questions: [
       "2025年巴基斯坦太阳能发电量预计大约多少，同比大约增多少？发电量占比是否已超过20%？",
       "2017年初至2026年中期进口了大约多少吉瓦？巴基斯坦在中国光伏板进口国里排第几，排在谁后面？",
@@ -425,7 +425,7 @@ export const studies: Record<string, Study> = {
       { time: "今年", event: "Verisk推出生成式人工智能可选除外条款" },
       { time: "当前市场", event: "模型错误专项险限额至多约5000万美元；逾90%属沉默风险" },
     ],
-    terms: ["anthropic", "voluntary-commitments"],
+    terms: ["anthropic", "voluntary-commitments", "ai-data-center", "ai-agent", "agent-misalignment"],
     questions: [
       "模型错误专项险的限额至多大约多少？Aon称已经承保的人工智能风险里，大约多少落在沉默风险？",
       "Testudo怎么形容客户想买的保障和市场上的承保能力？第230条是哪一年的法律？",
@@ -452,8 +452,8 @@ export const studies: Record<string, Study> = {
   },
   "10": {
     background: [
-      "国际货币基金组织和世界银行的年会35年来首次在曼谷举行。美国财长贝森特缺席，美联储主席[[kevin-warsh|凯文·沃什]]是最高级别的美方代表。他没有打消本月维持利率的预期；讲话期间，加息概率从约30%降到约17%。财政部国际事务副部长Erin Browne称，基金组织必须更果断地识别全球失衡和汇率扭曲。",
-      "债市收益率被写成头号金融稳定风险。格奥尔基耶娃称富国是高债务的“最大犯规者”。《世界经济展望》称，2027年增长预期3.4%不变，今年略上修至3.1%。英国赤字料由今年国内生产总值的约3.8%降到2031年的约1.4%。德国副总理克林拜尔批评美方推动俄罗斯柴油回流、让俄罗斯“重回G20正常成员”。[[ten-year-yield|10年期国债收益率]]当周有所回落，压力只是略缓。",
+      "国际货币基金组织和世界银行的年会35年来首次在曼谷举行。美国财长[[bessent|贝森特]]缺席，美联储主席[[kevin-warsh|凯文·沃什]]是最高级别的美方代表。他没有打消本月维持利率的预期；讲话期间，加息概率从约30%降到约17%。财政部国际事务副部长Erin Browne称，基金组织必须更果断地识别全球失衡和汇率扭曲。",
+      "债市收益率被写成头号金融稳定风险。格奥尔基耶娃称富国是高债务的“最大犯规者”。《世界经济展望》称，2027年增长预期3.4%不变，今年略上修至3.1%。英国赤字料由今年国内生产总值的约3.8%降到2031年的约1.4%。德国副总理克林拜尔批评美方推动俄罗斯柴油回流、让俄罗斯“重回[[apec-g20|G20]]正常成员”。[[ten-year-yield|10年期国债收益率]]当周有所回落，压力只是略缓。",
     ],
     timeline: [
       { time: "35年来首次", event: "基金组织和世行年会在曼谷举行" },
@@ -462,7 +462,7 @@ export const studies: Record<string, Study> = {
       { time: "2027年", event: "增长预期维持3.4%" },
       { time: "2031年", event: "英国赤字料降至国内生产总值约1.4%" },
     ],
-    terms: ["kevin-warsh", "ten-year-yield"],
+    terms: ["kevin-warsh", "ten-year-yield", "bessent", "apec-g20", "anthropic"],
     questions: [
       "沃什讲话期间，加息概率从大约多少降到大约多少？今年和2027年的全球增长预期各是多少？",
       "英国赤字今年和2031年大约各占国内生产总值多少？克林拜尔反对的是美方哪一项企图？",
@@ -515,7 +515,7 @@ export const studies: Record<string, Study> = {
       { time: "1月", event: "碳边境调节机制对铝钢等开始征税" },
       { time: "12月", event: "欧盟毁林新规生效" },
     ],
-    terms: [],
+    terms: ["soybeans"],
     questions: [
       "非洲约占世界人口多少，历史碳排放不足多少？埃塞对欧咖啡出口或失去大约多少？",
       "碳边境调节机制若扩到全部进口，非洲对欧出口或收缩大约多少？海运每吨碳排放大约是空运的多少？",
@@ -532,7 +532,7 @@ export const studies: Record<string, Study> = {
       { time: "6月", event: "上市募资860亿美元，数周后又发债250亿" },
       { time: "10月8日", event: "确认建设完整移动电话网" },
     ],
-    terms: ["starlink", "spacex", "tesla", "embodied-ai"],
+    terms: ["starlink", "spacex", "tesla", "embodied-ai", "ai-data-center", "orbital-datacenter"],
     questions: [
       "星链个人用户已超过多少？联邦通信委员会批准的智能手机卫星最多多少颗？",
       "EchoStar带宽大约花了多少？6月上市募资多少，随后发债多少？卫星服务占T-Mobile用量大约多少？",
@@ -541,7 +541,7 @@ export const studies: Record<string, Study> = {
   "15": {
     background: [
       "新实验室的时代从2024年6月Ilya Sutskever创办Safe Superintelligence算起。Radical Ventures统计，两年来有29家，PitchBook显示合计募资约230亿美元。Reflection AI于10月5日发布[[open-weight-model|开放权重]]模型Beam。队列里不到35%已经发布商业产品；略超过一半发布了可供开发者接入的代码，但常常标成研究演示。",
-      "Safe Superintelligence估值320亿美元。Sutskever称，达到[[superintelligence|超级智能]]之前不计划发产品；7月他说终于有“值得扩展”的研究，但没有细节。[[nvidia|英伟达]]追加50亿美元，累计80亿，对模型初创的投资据称32笔，数量居首。Mira Murati的Thinking Machines Lab首轮20亿美元、估值120亿，年化收入据称超过2亿美元，新一轮传闻估值约400亿。OpenAI和[[anthropic|Anthropic]]也是数年之后才商业化。",
+      "Safe Superintelligence估值320亿美元。Sutskever称，达到[[superintelligence|超级智能]]之前不计划发产品；7月他说终于有“值得扩展”的研究，但没有细节。[[nvidia|英伟达]]追加50亿美元，累计80亿，对模型初创的投资据称32笔，数量居首。Mira Murati的Thinking Machines Lab首轮20亿美元、估值120亿，[[annualized-revenue|年化收入]]据称超过2亿美元，新一轮传闻估值约400亿。[[openai|OpenAI]]和[[anthropic|Anthropic]]也是数年之后才商业化。",
     ],
     timeline: [
       { time: "2024年6月", event: "Sutskever创办Safe Superintelligence" },
@@ -549,7 +549,7 @@ export const studies: Record<string, Study> = {
       { time: "9月", event: "AMD以80亿美元收购李飞飞的World Labs" },
       { time: "10月5日", event: "Reflection AI发布开放权重模型Beam" },
     ],
-    terms: ["open-weight-model", "superintelligence", "nvidia", "anthropic"],
+    terms: ["open-weight-model", "superintelligence", "nvidia", "anthropic", "openai", "annualized-revenue"],
     questions: [
       "两年来新实验室大约有多少家，合计募资大约多少？已经发布商业产品的不到多少？",
       "Safe Superintelligence的估值是多少？英伟达追加和累计投资各是多少？Thinking Machines的年化收入据称超过多少？",
@@ -600,7 +600,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "十年期越过5.3%" },
       { time: "现在", event: "悬于5%上方，接近长期均值约5.4%" },
     ],
-    terms: ["tips", "us-treasuries", "ten-year-yield"],
+    terms: ["tips", "us-treasuries", "ten-year-yield", "iran-war"],
     questions: [
       "十年期收益率年初、上月和长期均值大约各是多少？未来12个月要形成净亏损，十年期或需逼近多少？",
       "iShares长期国债ETF今年跌了大约多少，久期大约多少年？Vanguard总债券基金今年大约跌多少？",
@@ -643,7 +643,7 @@ export const studies: Record<string, Study> = {
   },
   "21": {
     background: [
-      "10月6日，派拉蒙天舞宣布完成对华纳兄弟探索的收购，连同债务约1110亿美元。新公司更名“天舞”，股票代号SKYD，由大卫·艾里森领导。今年2月与Netflix竞购后达成协议；12个州7月提起反垄断诉讼，9月21日和解，换取增加电影发行、投资美国制作，以及保障新闻编辑独立。收购后180天内要成立五人编辑独立委员会。",
+      "10月6日，派拉蒙天舞宣布完成对华纳兄弟探索的收购，连同债务约1110亿美元。新公司更名“天舞”，股票代号SKYD，由大卫·艾里森领导。今年2月与Netflix竞购后达成协议；12个州7月提起[[antitrust|反垄断]]诉讼，9月21日和解，换取增加电影发行、投资美国制作，以及保障新闻编辑独立。收购后180天内要成立五人编辑独立委员会。",
       "今年9月，特朗普政府以“虚构或谎言”为由禁止CNN等三家进入白宫，三家起诉，争议落在[[press-credential|白宫采访权限]]和[[first-amendment|第一修正案]]。艾里森称支持CNN维权。洛杉矶县估计，整合三年内县内约4500个影视职位受冲击，连带供应商等超过一万人年。和解承诺头两年每年至少发行30部院线电影，其后三年增至32部，少一部罚3000万美元；五年内额外投入至少15亿美元支持美国制作。",
     ],
     timeline: [
@@ -654,7 +654,7 @@ export const studies: Record<string, Study> = {
       { time: "10月6日", event: "宣布完成收购，交易连同债务约1110亿美元" },
       { time: "收购后180天", event: "成立五人编辑独立委员会" },
     ],
-    terms: ["press-credential", "first-amendment"],
+    terms: ["press-credential", "first-amendment", "antitrust", "oracle"],
     questions: [
       "交易连同债务大约多少亿美元？和解在哪一天，编辑独立委员会要在多少天内成立？",
       "洛杉矶县估计三年内大约多少个影视职位受冲击？院线电影的发行承诺头两年和其后三年各是每年多少部？",

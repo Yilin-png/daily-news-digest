@@ -351,7 +351,7 @@ export const studies: Record<string, Study> = {
   2: {
     background: [
       "爱立信认为，AI从手机应用走向机器人与智能眼镜后，网络服务对象将扩至可自主行动的[[ai-agent|智能体]]。对27个市场逾4.3万名智能手机用户的调研预计：到2030年约三成用户成为重度AI用户、贡献AI总用量的80%（目前约一成用户贡献35%）；这类用户每天至少主动使用AI 5.5小时、至少5款应用、处理至少60项任务，并经至少4台设备、3个地点使用。",
-      "手机仍是主要入口，但占AI使用总时长的比重或从44%降至36%。目前4%受访者已使用智能体，38%预计2030年会用；八类应用中隐私保护助手付费意愿最高，为19%。53%日常AI用户对助手被冒充或入侵“非常/极度担心”，最信任的验证方是移动运营商（26%）。面向[[6g|6G]]，爱立信提出物理AI、安全、可编程网络与异构计算；并认为AI-RAN需要专用芯片。Dell’Oro显示2025—2030年全球运营商资本开支年复合增速仅约0%—1%，中国三大运营商计划2026年算力资本支出合计提升40%，传统连接业务资本支出预计下降24%。",
+      "手机仍是主要入口，但占AI使用总时长的比重或从44%降至36%。目前4%受访者已使用智能体，38%预计2030年会用；八类应用中隐私保护助手付费意愿最高，为19%。53%日常AI用户对助手被冒充或入侵“非常/极度担心”，最信任的验证方是移动运营商（26%）。面向[[6g|6G]]，爱立信提出[[embodied-ai|物理AI]]、安全、可编程网络与[[heterogeneous|异构计算]]；并认为AI-RAN需要专用芯片。Dell’Oro显示2025—2030年全球运营商资本开支年复合增速仅约0%—1%，中国三大运营商计划2026年算力资本支出合计提升40%，传统连接业务资本支出预计下降24%。",
     ],
     timeline: [
       {
@@ -382,6 +382,8 @@ export const studies: Record<string, Study> = {
     terms: [
       "ai-agent",
       "6g",
+      "embodied-ai",
+      "heterogeneous",
     ],
     questions: [
       "到2030年，重度AI用户大约占多少、贡献多少用量？他们每天至少主动使用AI多少小时？",
@@ -509,6 +511,7 @@ export const studies: Record<string, Study> = {
       "neocloud",
       "coreweave",
       "nscale",
+      "talarico",
     ],
     questions: [
       "高盛估算居前五州的政治变化可能影响大约多少规划扩建？47项地方表决里至少多少项支持限制？",
@@ -719,6 +722,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "ai-data-center",
       "hyperscaler",
+      "oracle",
     ],
     questions: [
       "9月数据中心建设价值同比变化是多少？Vertiv和Amphenol第三季度订单怎样？",
@@ -805,6 +809,7 @@ export const studies: Record<string, Study> = {
       "clean-investment",
       "openai",
       "hyperscaler",
+      "us-china-trade-war",
     ],
     questions: [
       "文章把油价和电费分别归因于什么？选举日全国泵价均价越过了多少美元？",
@@ -813,7 +818,7 @@ export const studies: Record<string, Study> = {
   },
   13: {
     background: [
-      "深圳晶泰科技的实验室里，数百条机械臂在AI指挥下昼夜实验：模型提出假说、机器人验证并记录结果。国务院总理李强年初到访时称此类创新是“赢得未来的关键”。中国新五年规划3月呼吁加快AI驱动科研。政府在搭“AI for Science技术栈”：中科院4月推出面向数百所高校与实验室的ScienceOne（磐石），可执行蛋白质氨基酸序列推断等任务。",
+      "深圳晶泰科技的实验室里，数百条机械臂在AI指挥下昼夜实验：模型提出假说、机器人验证并记录结果。国务院总理李强年初到访时称此类创新是“赢得未来的关键”。中国新[[hk-five-year|五年规划]]3月呼吁加快AI驱动科研。政府在搭“AI for Science技术栈”：中科院4月推出面向数百所高校与实验室的ScienceOne（磐石），可执行蛋白质氨基酸序列推断等任务。",
       "晶泰去年用自主实验室寻找治疗呈散在簇状生长的胃癌的分子，先生成数百万候选再缩至数百。管理层史学科称实验室基本成本是电，服务全球20大药企中的17家。高盛称去年按价值计全球获许可药物约一半来自中国（2024年为21%）。材料科学中国论文量约为美国四倍。晶泰与晶科称在建日测1000个原型的设施，人类研究员日均约1—2个。特朗普去年底公布“创世纪任务”后中方加码；美国去年约获10亿美元风投，中国企业更强调短平快。",
     ],
     timeline: [
@@ -844,6 +849,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "ai-agent",
+      "hk-five-year",
     ],
     questions: [
       "ScienceOne是谁在几月推出的？晶泰称服务全球20大药企中的多少家？",
@@ -981,7 +987,7 @@ export const studies: Record<string, Study> = {
   },
   17: {
     background: [
-      "选民因杂货、汽油和更广物价否决了特朗普把可负担性称为“骗局”的说法。民主党借通胀与[[iran-war|伊朗战争]]翻盘数十州，拿走他过去两年减税、削减福利、删除联邦规制和发动贸易战所倚仗的国会多数。参院少数党领袖舒默把任务定义为让华盛顿压低生活成本。投票日全国汽油均价约每加仑4.15美元，同比高出逾1美元。",
+      "选民因杂货、汽油和更广物价否决了特朗普把可负担性称为“骗局”的说法。民主党借通胀与[[iran-war|伊朗战争]]翻盘数十州，拿走他过去两年减税、削减福利、删除联邦规制和发动[[us-china-trade-war|贸易战]]所倚仗的国会多数。参院少数党领袖舒默把任务定义为让华盛顿压低生活成本。投票日全国汽油均价约每加仑4.15美元，同比高出逾1美元。",
       "潜在众院议长哈基姆·杰弗里斯承诺为“可负担的美国”而战，并与同僚提出结束伊朗战争、在税收补贴失效后降低医保保费。预期将掌参院税收委员会的罗恩·怀登承诺尝试结束关税、限制再征类似关税的权力。特朗普说不喜欢新国会的想法就否决。前拜登经济顾问主张逼总统否决那些明确针对可负担性的步骤，把降医保成本和逆转联邦安全网削减称为低垂果实，即便不成也可为2028年布景。",
     ],
     timeline: [
@@ -1012,6 +1018,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "iran-war",
+      "us-china-trade-war",
     ],
     questions: [
       "投票日全国汽油均价大约是多少，同比高出多少？",
@@ -1264,6 +1271,11 @@ export const studies: Record<string, Study> = {
       "orbital-datacenter",
       "prediction-market",
       "neocloud",
+      "openai",
+      "anthropic",
+      "superintelligence",
+      "gigawatt",
+      "nvidia",
     ],
     questions: [
       "文章估计民主党或握有大约多少参院席和众院席？44项地方限建倡议通过了多少项？",
@@ -1305,6 +1317,7 @@ export const studies: Record<string, Study> = {
       "ai-agent",
       "scope-authorization",
       "agent-misalignment",
+      "muse",
     ],
     questions: [
       "Lead Bank和Increase Bank分别用什么办法限制智能体动用客户资金？",
