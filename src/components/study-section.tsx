@@ -85,7 +85,7 @@ function ConceptOrbit({ article, ids }: { article: Article; ids: string[] }) {
 export function StudySection({ article, study }: { article: Article; study: Study }) {
   const ids = articleConceptIds(article);
   const related = relatedByConcepts(article);
-  const terms = study.terms.map((id) => getConcept(id)!);
+  const terms = ids.map((id) => getConcept(id)!).filter((concept) => concept);
 
   return (
     <section id="study" className="mt-14 scroll-mt-20 rounded-3xl border bg-secondary/40 p-5 sm:p-8">
