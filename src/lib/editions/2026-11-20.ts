@@ -305,7 +305,7 @@ export const studies: Record<string, Study> = {
   1: {
     background: [
       "财新报道，做空机构Hunterbrook Capital于当地时间11月19日宣布做空超威半导体（AMD），同日众议院外交事务委员会公开商务部工业与安全局的对华AI芯片出口许可记录。记录涉及AMD向中国企业申请出口的60万颗芯片，其中30万颗获批。AMD当日股价盘中一度跌约11%，收盘下跌7.72%，收报489.19美元。",
-      "许可记录截至2026年5月11日。AMD八笔申请每笔均为7.5万颗：四笔共30万颗获批，分别涉及字节跳动旗下北京字跳网络技术有限公司、腾讯旗下东方电力控股有限公司、快手和滴滴，截至该日相关芯片尚未发货；两笔共15万颗被退回，一笔7.5万颗遭拒，另有一笔7.5万颗仍处于已提交状态。同批记录还涉及[[nvidia|英伟达]]，委员会民主党首席议员Gregory Meeks质疑对英伟达[[h200|H200]]及AMD同等级芯片出口申请的处理。2025财年AMD按客户账单地址统计的中国大陆及香港收入约77.5亿美元，占全年营收的22.4%。2026年第三季度营收133.77亿美元，同比增长45%。",
+      "许可记录截至2026年5月11日。AMD八笔申请每笔均为7.5万颗：四笔共30万颗获批，分别涉及字节跳动旗下北京字跳网络技术有限公司、[[tencent|腾讯]]旗下东方电力控股有限公司、快手和滴滴，截至该日相关芯片尚未发货；两笔共15万颗被退回，一笔7.5万颗遭拒，另有一笔7.5万颗仍处于已提交状态。同批记录还涉及[[nvidia|英伟达]]，委员会民主党首席议员Gregory Meeks质疑对英伟达[[h200|H200]]及AMD同等级芯片出口申请的处理。2025财年AMD按客户账单地址统计的中国大陆及香港收入约77.5亿美元，占全年营收的22.4%。2026年第三季度营收133.77亿美元，同比增长45%。",
     ],
     timeline: [
       { time: "11月19日", event: "Hunterbrook宣布做空AMD，股价收跌7.72%至489.19美元" },
@@ -314,7 +314,7 @@ export const studies: Record<string, Study> = {
       { time: "约77.5亿美元、22.4%", event: "2025财年中国大陆及香港收入及占全年营收比重" },
       { time: "133.77亿美元、同比45%", event: "2026年第三季度营收" },
     ],
-    terms: ["nvidia", "h200", "chip-export-controls", "china-exposure"],
+    terms: ["nvidia", "h200", "chip-export-controls", "china-exposure", "ai-data-center", "tencent", "entity-list"],
     questions: [
       "Hunterbrook何时宣布做空AMD？当日收盘跌幅和收盘价是多少？",
       "AMD八笔对华申请合计多少颗、获批多少颗？许可记录统计截止到哪一天？",
@@ -352,7 +352,7 @@ export const studies: Record<string, Study> = {
       { time: "超300%、800亿美元", event: "AI服务器营收增速和潜在订单储备" },
       { time: "16%", event: "IDC统计的x86服务器全球出货份额" },
     ],
-    terms: ["nvidia", "vera-rubin", "heterogeneous", "token", "ai-agent", "on-device-ai", "neocloud"],
+    terms: ["nvidia", "vera-rubin", "heterogeneous", "token", "ai-agent", "on-device-ai", "neocloud", "ai-data-center"],
     questions: [
       "联想第二财季营收和调整后净利润分别是多少？",
       "AI服务器的营收增速和潜在订单储备是多少？三层架构的第三层提供哪两类服务？",
@@ -424,7 +424,7 @@ export const studies: Record<string, Study> = {
       { time: "11月中旬以来", event: "DeepSeek限制聊天机器人阅读的文件长度" },
       { time: "7月、10月", event: "月之暗面发布Kimi K3后暂停新订阅，Kimi K3.1 Pro后致歉" },
     ],
-    terms: ["ai-data-center", "nvidia", "chip-export-controls", "ascend", "spacex", "moonshot", "frontier-model"],
+    terms: ["ai-data-center", "nvidia", "chip-export-controls", "ascend", "spacex", "moonshot", "frontier-model", "sec"],
     questions: [
       "新规堵住的是哪一种获取英伟达芯片的路径？",
       "DeepSeek计划用什么芯片训练V5？和林格尔设施的算力大约相当于Colossus 2的多少？",
@@ -487,7 +487,7 @@ export const studies: Record<string, Study> = {
   11: {
     background: [
       "彭博报道，按[[anthropic|Anthropic]]收盘价97.17美元计算，阿布扎比人工智能投资机构MGX所持股权的未实现市值账面收益约为200亿美元。MGX于2024年初建立初始仓位，此后参与多轮融资和首次公开发行。这家美国公司扩大后的1073亿美元首次公开发行及私募配售，打破了[[spacex|SpaceX]]此前保持的纪录。该股周四较发行价最多上涨39%，收盘仍上涨17%；周五盘前一度下跌7.4%。",
-      "MGX今年7月为一只专投人工智能交易的基金募集了490亿美元。达里奥·阿莫代曾对接受该地区政府资金表示担忧，但随着融资需求上升，公司还是向海湾资本敞开了大门。卡塔尔投资局是该国5800亿美元的[[sovereign-fund|主权财富基金]]，至少参与了近两轮融资。这笔交易或可印证MGX同时持有Anthropic、[[openai|OpenAI]]和xAI的股份。",
+      "MGX今年7月为一只专投人工智能交易的基金募集了490亿美元。达里奥·阿莫代曾对接受该地区政府资金表示担忧，但随着融资需求上升，公司还是向海湾资本敞开了大门。卡塔尔投资局是该国5800亿美元的[[sovereign-fund|主权财富基金]]，至少参与了近两轮融资。这笔交易或可印证MGX同时持有Anthropic、[[openai|OpenAI]]和[[spacexai|xAI]]的股份。",
     ],
     timeline: [
       { time: "97.17美元、约200亿美元", event: "收盘价，以及据此计算的MGX未实现账面收益" },
@@ -497,7 +497,7 @@ export const studies: Record<string, Study> = {
       { time: "490亿美元", event: "MGX今年7月为一只人工智能基金募集的规模" },
       { time: "5800亿美元", event: "卡塔尔投资局的基金规模" },
     ],
-    terms: ["anthropic", "ipo", "spacex", "sovereign-fund", "openai"],
+    terms: ["anthropic", "ipo", "spacex", "sovereign-fund", "openai", "ai-data-center", "spacexai"],
     questions: [
       "按哪个收盘价计算，MGX的未实现账面收益约为多少？",
       "MGX同时持有哪三家人工智能公司的股份？今年7月那只基金募集了多少？",
@@ -553,7 +553,7 @@ export const studies: Record<string, Study> = {
       { time: "每瓦14美元、11.5美元、9美元", event: "硅谷、墨西哥和波哥大的建设成本" },
       { time: "11月16日", event: "美国商务部宣布巴西进口最先进半导体须获美方许可" },
     ],
-    terms: ["ai-data-center", "gigawatt", "chip-export-controls"],
+    terms: ["ai-data-center", "gigawatt", "chip-export-controls", "hyperscaler", "lula"],
     questions: [
       "拉美现有数据中心大约多少座、总容量多少？维涅杜和北弗吉尼亚到圣保罗的延迟分别是多少？",
       "11月16日美国商务部对巴西数据中心进口先进半导体提出了什么要求？",
@@ -562,7 +562,7 @@ export const studies: Record<string, Study> = {
   15: {
     background: [
       "《经济学人》报道，沪深300指数在2026年已下跌约14%。中国债券却在其他地方价格下跌、收益率上升之际上涨，五年期和十年期国债收益率已处在纪录低位。[[pboc|中国央行]]行长潘功胜在《求是》撰文，强调必须控制已超过国内生产总值300%的公共和私人债务，不能让金融总量超出实体经济需要，否则可能导致资金“空转”，并更难“淘汰落后产能”。",
-      "他把一个行业的中长期贷款与该行业一年创造的增加值相比较：信息技术服务业每创造十元增加值大约只对应一元贷款，房地产业对应17元，交通运输业达33元。央行本月正式采用1.25%的隔夜利率，以取代此前1.4%的七天利率。亚当·沃尔夫指出，此项改革相当于一次约0.1个百分点的事实上的降息。中国的按揭利率约为3%。",
+      "他把一个行业的中长期贷款与该行业一年创造的增加值相比较：信息技术服务业每创造十元增加值大约只对应一元贷款，房地产业对应17元，交通运输业达33元。央行本月正式采用1.25%的隔夜利率，以取代此前1.4%的七天利率。亚当·沃尔夫指出，此项改革相当于一次约0.1个百分点的事实上的降息。中国的[[mortgage-rate|按揭利率]]约为3%。",
     ],
     timeline: [
       { time: "约14%", event: "沪深300指数在2026年的跌幅" },
@@ -572,7 +572,7 @@ export const studies: Record<string, Study> = {
       { time: "约0.1个百分点", event: "沃尔夫所说的事实上的降息幅度" },
       { time: "约3%", event: "中国按揭利率" },
     ],
-    terms: ["pboc"],
+    terms: ["pboc", "mortgage-rate", "human-capital"],
     questions: [
       "潘功胜为什么强调不能让金融总量超出实体经济需要？债务相当于国内生产总值的多少？",
       "央行本月把哪一种政策利率正式定为1.25%？沃尔夫认为这相当于多大幅度的降息？",
@@ -580,7 +580,7 @@ export const studies: Record<string, Study> = {
   },
   16: {
     background: [
-      "纽约时报报道，众议院外交事务委员会周四公布，截至5月11日，商务部已批准在该年内向中国公司出售逾80万枚先进人工智能芯片，收到的对华芯片销售申请超过340万枚。披露还显示，[[nvidia|英伟达]]曾在4月申请向与Megaspeed及黄爱丽丝有关联的New Century Lettall Data Service出售逾4万枚先进[[h200|H200]]。商务部还批准向阿里巴巴出售7.5万枚，向腾讯及其子公司出售15万枚，向百度出售4.3万枚，向比亚迪出售4000枚；芯片为H200以及AMD的MI325X。",
+      "纽约时报报道，众议院外交事务委员会周四公布，截至5月11日，商务部已批准在该年内向中国公司出售逾80万枚先进人工智能芯片，收到的对华芯片销售申请超过340万枚。披露还显示，[[nvidia|英伟达]]曾在4月申请向与Megaspeed及黄爱丽丝有关联的New Century Lettall Data Service出售逾4万枚先进[[h200|H200]]。商务部还批准向阿里巴巴出售7.5万枚，向[[tencent|腾讯]]及其子公司出售15万枚，向百度出售4.3万枚，向[[byd|比亚迪]]出售4000枚；芯片为H200以及AMD的MI325X。",
       "委员会主席布赖恩·马斯特称Maginfra和New Matrix是“假公司”。英伟达发言人约翰·里佐说，尽管获得了一些许可证，此后已停止向中国出货H200。特朗普曾在12月批准出售H200时要求这些在台湾组装的芯片转运美国，以便征收25%的关税并进行安全检查。委员会计划下月分别询问商务部长卢特尼克及其副手杰夫·凯斯勒；凯斯勒在批准[[chip-export-controls|许可]]申请方面扮演特殊角色。",
     ],
     timeline: [
@@ -589,7 +589,7 @@ export const studies: Record<string, Study> = {
       { time: "7.5万、15万、4.3万、4000枚", event: "批准向阿里巴巴、腾讯、百度、比亚迪出售的数量" },
       { time: "25%", event: "特朗普要求对转运美国的H200征收的关税" },
     ],
-    terms: ["nvidia", "h200", "chip-export-controls"],
+    terms: ["nvidia", "h200", "chip-export-controls", "ai-data-center", "byd", "tencent"],
     questions: [
       "截至5月11日，商务部批准了多少枚对华先进芯片销售？申请超过多少枚？",
       "英伟达申请向哪家公司出售逾4万枚H200？发言人说此后对华H200出货怎么处理？",
@@ -608,7 +608,7 @@ export const studies: Record<string, Study> = {
       { time: "超过200亿美元", event: "七名联合创始人各自的持股价值" },
       { time: "约4100万美元", event: "2024年加入者面对的前一年销售额" },
     ],
-    terms: ["anthropic", "ipo", "openai"],
+    terms: ["anthropic", "ipo", "openai", "spacex"],
     questions: [
       "2024年底和今年9月，公司分别有多少员工？",
       "2024年获得100万美元期权的员工，归属完成后平均账面持股约值多少？",
@@ -616,7 +616,7 @@ export const studies: Record<string, Study> = {
   },
   18: {
     background: [
-      "纽约时报报道，过去一周的技术中断先冲击微软的电子邮件和视频通话，随后因过时的空管通信设备出问题而使数千航班停飞，收尾则是[[anthropic|Anthropic]]市值2万亿美元的上市首秀。扎卡里·洛布说：“在Y2K的时候，人们害怕的是电脑会坏掉；而在当下，更多的感觉是电脑已经把一切都搞坏了。”各地已有社区推动禁止[[ai-data-center|数据中心]]和监控摄像头。",
+      "纽约时报报道，过去一周的技术中断先冲击[[microsoft|微软]]的电子邮件和视频通话，随后因过时的空管通信设备出问题而使数千航班停飞，收尾则是[[anthropic|Anthropic]]市值2万亿美元的上市首秀。扎卡里·洛布说：“在Y2K的时候，人们害怕的是电脑会坏掉；而在当下，更多的感觉是电脑已经把一切都搞坏了。”各地已有社区推动禁止[[ai-data-center|数据中心]]和监控摄像头。",
       "皮尤研究中心的数据显示，69%的美国人觉得要记住的密码数量让他们不堪重负。《哈佛商业评论》2022年的一项分析称，部分财富500强公司的员工每周约花四小时在标签页和应用程序之间来回切换。二十多个州已提出或通过限制儿童使用社交媒体的法案。鲁克桑德拉·特斯洛指出，硅谷流传“交接主义”，即人类应当或很快将被迫把文明的控制权交给一套仁慈的人工智能；文章也写到，即便有人坚称全面的[[superintelligence|人工智能接管]]迫在眉睫，这一周的中断仍迫使人们正视自己的依赖。",
     ],
     timeline: [
@@ -625,7 +625,7 @@ export const studies: Record<string, Study> = {
       { time: "每周约四小时", event: "部分财富500强员工在应用间来回切换的时间" },
       { time: "二十多个州", event: "已提出或通过限制儿童使用社交媒体的法案" },
     ],
-    terms: ["anthropic", "ai-data-center", "superintelligence"],
+    terms: ["anthropic", "ai-data-center", "superintelligence", "microsoft"],
     questions: [
       "洛布怎样对比千年虫时期和当下对电脑的感受？",
       "文中用哪些数字描述密码负担和应用切换？“交接主义”指什么？",
@@ -663,7 +663,7 @@ export const studies: Record<string, Study> = {
       { time: "约40%、接近50万", event: "马多克斯引用的战争经济占比与俄军死亡人数报道" },
       { time: "81岁", event: "台湾领袖代表施振荣的年龄" },
     ],
-    terms: ["apec-g20", "icc", "nvidia", "h200", "zelensky", "starlink"],
+    terms: ["apec-g20", "icc", "nvidia", "h200", "zelensky", "starlink", "special-relationship", "ai-data-center"],
     questions: [
       "和平宣言的四项共识是什么？它没有写出哪两件事？",
       "克雷斯11月18日对向中国运送Hopper系列芯片说了什么？",
@@ -682,7 +682,7 @@ export const studies: Record<string, Study> = {
       { time: "150万辆", event: "截至11月16日申报停驶的私家车" },
       { time: "每晚三场、每场15分钟", event: "连续四晚灯光秀的安排" },
     ],
-    terms: ["apec-g20"],
+    terms: ["apec-g20", "xiaohongshu"],
     questions: [
       "思思这次为什么不能全勤？居家停工会不会得到补偿？",
       "美团对骑手超时作出了什么安排？截至11月16日有多少私家车申报停驶？",

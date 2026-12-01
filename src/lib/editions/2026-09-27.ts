@@ -337,7 +337,7 @@ export const studies: Record<string, Study> = {
   "3": {
     background: [
       "财新把华盛顿几天收成 [[eight-point-consensus|八点成果共识]]：[[constructive-strategic-stability|建设性战略稳定关系]]这次写上了美方惯用的公平、对等，也写上了中方惯用的尊重。[[us-china-ai-dialogue|AI 对话]]和事件渠道、水道不收费、两军危机沟通，是清单里较新的接口。",
-      "[[strategic-ambiguity|台湾]]仍由习近平在白宫单独重申，没有变成一条已签署的条款。评论更在意政府感知慢于企业：模型蒸馏和 [[ai-agent|智能体]]越界，都不是一份联合公报能框住的。",
+      "[[strategic-ambiguity|台湾]]仍由习近平在白宫单独重申，没有变成一条已签署的条款。评论更在意政府感知慢于企业：[[distillation|模型蒸馏]]和 [[ai-agent|智能体]]越界，都不是一份联合公报能框住的。",
     ],
     timeline: [
       { time: "2015", event: "习近平上一次对美国事访问" },
@@ -345,7 +345,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-11", event: "深圳 APEC，双方期待再会，AI 对话拟续谈" },
       { time: "2026-12", event: "迈阿密 G20" },
     ],
-    terms: ["eight-point-consensus", "constructive-strategic-stability", "us-china-ai-dialogue", "strategic-ambiguity", "ai-agent", "panda-diplomacy"],
+    terms: ["eight-point-consensus", "constructive-strategic-stability", "us-china-ai-dialogue", "strategic-ambiguity", "ai-agent", "panda-diplomacy", "apec-g20", "trade-council", "reciprocal-cut", "distillation"],
     questions: [
       "公平、对等写进关系定位，改变的是哪一条尚未解决的分歧？",
       "AI 事件渠道如果政府比公司更晚知道事故，它先通报的是谁？",
@@ -362,7 +362,7 @@ export const studies: Record<string, Study> = {
       { time: "2026 上月", event: "选定三家运营商牵头 AI for Everyone" },
       { time: "2027 预算", event: "科技部委支出升 25%，约三分之一投向 AI" },
     ],
-    terms: ["ai-for-everyone", "ai-agent", "vera-rubin", "hbm", "anthropic", "chip-export-controls"],
+    terms: ["ai-for-everyone", "ai-agent", "vera-rubin", "hbm", "anthropic", "chip-export-controls", "nvidia"],
     questions: [
       "有 HBM 和采购清单，为什么仍担心被美国模型断供？",
       "人人可用如果靠财政买芯片，缩小的是使用差距，还是先扩大公共支出？",
@@ -378,7 +378,7 @@ export const studies: Record<string, Study> = {
       { time: "企业实践", event: "诺和诺德与亚马逊的药物发现中心选在伦敦" },
       { time: "2026-09", event: "普睿司曼与 Aveva 把开放度写进下一笔投资的条件" },
     ],
-    terms: ["ai-openness", "ai-act", "ai-data-center"],
+    terms: ["ai-openness", "ai-act", "ai-data-center", "amazon"],
     questions: [
       "监管确定性高，为什么仍可能被企业当成投资减分？",
       "红绿灯体系衡量的是法律文本，还是公司下周能不能招到人？",
@@ -403,14 +403,14 @@ export const studies: Record<string, Study> = {
   "7": {
     background: [
       "判断破裂的指标不是模型突然变笨，而是 [[funding-gap|融资缺口]]这个旧词回来。[[burn-rate|烧钱率]]只回答现金还能撑几个月；缺口回答的是：下一个买家还在不在。",
-      "OpenAI 排除今年上市、Holtec 暂停 [[ipo|IPO]]、[[anthropic|Anthropic]] 从 10 月推到 11 月，都还不是窗口关闭。私募可以继续输血。叙事要裂，得是英伟达和软银不再续上，而甲骨文已经按未来收入举债去建 [[ai-data-center|数据中心]]。",
+      "OpenAI 排除今年上市、Holtec 暂停 [[ipo|IPO]]、[[anthropic|Anthropic]] 从 10 月推到 11 月，都还不是窗口关闭。私募可以继续输血。叙事要裂，得是[[nvidia|英伟达]]和软银不再续上，而[[oracle|甲骨文]]已经按未来收入举债去建 [[ai-data-center|数据中心]]。",
     ],
     timeline: [
       { time: "2000", event: "烧钱率与融资缺口进入词典；Pets.com 同年 11 月关门" },
       { time: "2007", event: "房利美补得了优先股，补不了更能吸收损失的普通股" },
       { time: "2026-09", event: "OpenAI 排除今年上市，Anthropic 的上市窗口后移" },
     ],
-    terms: ["funding-gap", "burn-rate", "ipo", "anthropic", "openai", "ai-data-center"],
+    terms: ["funding-gap", "burn-rate", "ipo", "anthropic", "openai", "ai-data-center", "ai-agent", "agent-misalignment", "oracle", "nvidia"],
     questions: [
       "为什么审计可以在公司明显亏钱时仍不发出持续经营警告？",
       "推迟 IPO 和融不到钱，中间还差哪一个事实？",
@@ -426,7 +426,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-20", event: "朝鲜宣称试射两枚高超音速导弹" },
       { time: "2026-09", event: "首次把无人机、导弹、火箭炮和远程火炮一并演练" },
     ],
-    terms: ["swarm-attack", "hypersonic", "shahed"],
+    terms: ["swarm-attack", "hypersonic", "shahed", "iran-war"],
     questions: [
       "如果跨速协同在后勤上极难，演练改变的是韩方的库存，还是朝鲜的组织？",
       "防空算术被改写之后，核武突防概率为什么会被一起抬高？",
@@ -671,7 +671,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-07", event: "Fireworks 年化收入约 10 亿美元，随后以 175 亿估值售出员工股" },
       { time: "2026-09", event: "Fal 洽谈 150 亿以上；Fireworks 或瞄准 300 亿" },
     ],
-    terms: ["inference-market", "annualized-revenue", "openai", "anthropic"],
+    terms: ["inference-market", "annualized-revenue", "openai", "anthropic", "generative-video"],
     questions: [
       "年化收入翻倍，为什么毛利率仍可能停在 50%？",
       "闭源模型降价时，推理层先失去的是客户，还是估值故事？",
@@ -679,15 +679,15 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "Eisman 承认链条靠两家巨亏的 [[openai|OpenAI]] 和 [[anthropic|Anthropic]]，却不急着大空。空头亏在来早：CoreWeave 的空头今年估计亏 4.6 亿美元，英伟达空头敞口超过 620 亿美元、估计亏约 80 亿。",
-      "甲骨文是例外，股价年跌约一半，评级离 [[junk-rating|垃圾级]]只差一档，空头估计赚 23 亿美元。私人信贷贷给 [[ai-data-center|数据中心]]的到期墙，是他还愿意看的下一张图。泡沫判断和进场时点被拆成两件事。",
+      "Eisman 承认链条靠两家巨亏的 [[openai|OpenAI]] 和 [[anthropic|Anthropic]]，却不急着大空。空头亏在来早：[[coreweave|CoreWeave]] 的空头今年估计亏 4.6 亿美元，[[nvidia|英伟达]]空头敞口超过 620 亿美元、估计亏约 80 亿。",
+      "[[oracle|甲骨文]]是例外，股价年跌约一半，评级离 [[junk-rating|垃圾级]]只差一档，空头估计赚 23 亿美元。私人信贷贷给 [[ai-data-center|数据中心]]的到期墙，是他还愿意看的下一张图。泡沫判断和进场时点被拆成两件事。",
     ],
     timeline: [
       { time: "今年", event: "CoreWeave 空头估计亏损约 4.6 亿美元" },
       { time: "今年", event: "甲骨文空头估计盈利约 23 亿美元" },
       { time: "2026-09", event: "Eisman 称整条链依赖两家巨亏公司，但仍不下场" },
     ],
-    terms: ["openai", "anthropic", "junk-rating", "ai-data-center", "funding-gap"],
+    terms: ["openai", "anthropic", "junk-rating", "ai-data-center", "funding-gap", "oracle", "nvidia", "coreweave"],
     questions: [
       "如果认定是泡沫，为什么融券成本会惩罚看对方向、看错时间的人？",
       "甲骨文跌了一半，说明 AI 资本开支的风险在模型公司，还是在为它们举债的云厂商？",

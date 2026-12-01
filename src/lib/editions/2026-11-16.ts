@@ -622,7 +622,7 @@ export const studies: Record<string, Study> = {
       { time: "14%与58%", event: "赞成加强对华贸易、以及希望扩大对欧贸易的比例" },
       { time: "1月", event: "他上一次与习近平会面、并作出车企投资预测的时间" },
     ],
-    terms: ["apec-g20", "hyperscaler", "zelensky"],
+    terms: ["apec-g20", "hyperscaler", "zelensky", "us-china-trade-war"],
     questions: [
       "卡尼此行在见习近平之外，和菲律宾、东盟分别谈到了什么程度？",
       "安格斯·里德民调里，支持加强对华贸易和扩大对欧贸易的比例分别是多少？",
@@ -641,7 +641,7 @@ export const studies: Record<string, Study> = {
       { time: "1000亿、300亿、1050亿与2500亿美元", event: "对OpenAI从口头规模到股权投资，以及两档担保" },
       { time: "5300亿、360亿、990亿、5000亿美元", event: "第二季担保、新云保底、股权资产和两个财年的自由现金流预估" },
     ],
-    terms: ["nvidia", "vera-rubin", "h20", "h200", "h100", "deepseek-moment", "tencent", "gigawatt", "coreweave", "neocloud", "microsoft", "anthropic", "amazon", "chip-export-controls", "open-weight-model", "openai"],
+    terms: ["nvidia", "vera-rubin", "h20", "h200", "h100", "deepseek-moment", "tencent", "gigawatt", "coreweave", "neocloud", "microsoft", "anthropic", "amazon", "chip-export-controls", "open-weight-model", "openai", "ai-data-center"],
     questions: [
       "黄仁勋做了多少年首席执行官？11月8日以来股价和市值怎么变？Vera Rubin一个机架有多少零件？",
       "对OpenAI的1000亿美元后来怎么被澄清，2026年实际投入和8月担保上限分别是多少？CoreWeave的保底采购承诺是多少？",
@@ -649,7 +649,7 @@ export const studies: Record<string, Study> = {
   },
   20: {
     background: [
-      "端传媒报道，2026年7月发布、9月15日施行的出入境管理规定，把科研技术人员单列管控，回国后限制出境最高三年。同月对离岸信托按20%征税。浙江2026年已累计发布21次阻止出境送达公告，2023年至2025年分别是2次、4次、11次；11月5日台州湾新区一次向62人送达。11月11日税务总局称，过渡期结束后离岸信托个人所得税申报超过1600亿元。",
+      "端传媒报道，2026年7月发布、9月15日施行的出入境管理规定，把科研技术人员单列管控，回国后限制出境最高三年。同月对离岸信托按20%征税。浙江2026年已累计发布21次阻止出境送达公告，2023年至2025年分别是2次、4次、11次；11月5日台州湾新区一次向62人送达。11月11日税务总局称，过渡期结束后离岸信托[[individual-tax|个人所得税]]申报超过1600亿元。",
       "德国之声统计，2025年“限制出境”在最高法院公开数据中出现188760次，比2024年、2023年多22%和151%。彭博9月底称，部分芯片和人工智能高管的配偶子女出国也要批准。3月，Manus两位联合创始人在与Meta谈收购时被禁止离境。伍雷说自己大约七年不能出境，2022年起住在日本。新规写明，骗取出境证件被拘留的，可再限制出境6个月至3年。",
     ],
     timeline: [
@@ -659,7 +659,7 @@ export const studies: Record<string, Study> = {
       { time: "188760次、22%与151%", event: "2025年“限制出境”被提及的次数和两年增幅" },
       { time: "6个月至3年", event: "骗取出境证件被拘留后，还可被限制出境的期限" },
     ],
-    terms: [],
+    terms: ["individual-tax"],
     questions: [
       "新规哪一天施行？离岸信托税率是多少，已经申报的个人所得税超过多少？",
       "浙江2026年和2023年至2025年的阻止出境公告分别有多少次？2025年判决文书里“限制出境”出现了多少次？",

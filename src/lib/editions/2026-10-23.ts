@@ -335,7 +335,7 @@ export const studies: Record<string, Study> = {
       { time: "10月21日", event: "PHP披露两个关键漏洞并发布四个修复版本" },
       { time: "10月23日", event: "A股网络安全概念上涨，绿盟科技涨19.98%" },
     ],
-    terms: ["openai", "anthropic", "frontier-model", "zhipu", "hugging-face", "open-weight-model", "ai-agent", "nvidia"],
+    terms: ["openai", "anthropic", "frontier-model", "zhipu", "hugging-face", "open-weight-model", "ai-agent", "nvidia", "microsoft"],
     questions: [
       "业内给这两个PHP漏洞起了什么代号？官方当天发布了几个修复版本？",
       "Epoch AI称7月发布了大约多少条高危漏洞，约为以往月度最高纪录的几倍？绿盟科技10月23日涨了多少？",
@@ -353,7 +353,7 @@ export const studies: Record<string, Study> = {
       { time: "10月29日", event: "FCC拟投票扩大对华电子设备检测限制" },
       { time: "11月1日", event: "新加坡与南方共同市场自贸协定全面生效" },
     ],
-    terms: ["chiang-wan-an", "puma-shen", "fed-funds-rate", "netanyahu"],
+    terms: ["chiang-wan-an", "puma-shen", "fed-funds-rate", "netanyahu", "tax-benchmark"],
     questions: [
       "二十届五中全会哪几天召开？蒋万安的主要对手是谁，首场电视辩论定在哪一天？",
       "美联储9月把利率加到什么区间？以色列议会选举定在哪一天？",
@@ -404,7 +404,7 @@ export const studies: Record<string, Study> = {
       { time: "本月", event: "韩国Kospi已跌约五分之一，较6月高点回撤逾40%" },
       { time: "周五", event: "沪深300约跌1%，自6月末高点已跌20%；台湾因台风休市" },
     ],
-    terms: ["hyperscaler", "us-treasuries"],
+    terms: ["hyperscaler", "us-treasuries", "openai"],
     questions: [
       "十年期日本国债收益率下行多少、落到多少？日元最多升到每美元多少？",
       "三星电子和SK海力士分别跌了多少？软银本周累计跌幅大约多少？",
@@ -422,7 +422,7 @@ export const studies: Record<string, Study> = {
       { time: "9月1日", event: "The Information报道Astra更少揭示思考过程，公司随后启动泄密调查" },
       { time: "上月", event: "Korbak、Balesni与Wang被解雇" },
     ],
-    terms: ["openai", "hugging-face", "ai-agent", "agent-misalignment", "anthropic", "third-party-audit", "p-doom"],
+    terms: ["openai", "hugging-face", "ai-agent", "agent-misalignment", "anthropic", "third-party-audit", "p-doom", "deepmind", "frontier-model"],
     questions: [
       "被解雇的三名研究员叫什么？公司说解雇是不是因为他们提出了安全关切？",
       "9月1日哪家媒体报道了Astra？Jacob Coxon警告的是什么概率？",
@@ -440,7 +440,7 @@ export const studies: Record<string, Study> = {
       { time: "3月", event: "纽约主计长迪纳波利致信18家科技公司" },
       { time: "7月", event: "纽约州暂停大量新建数据中心" },
     ],
-    terms: ["ai-data-center", "hyperscaler"],
+    terms: ["ai-data-center", "hyperscaler", "amazon"],
     questions: [
       "13家基金在15家人工智能代表公司上持有大约多少股份，占国内股票敞口的比例从多少升到多少？",
       "Equable测算的养老金资金充足率，从危机时的多少回升到大约多少？得州教师基金的私募数据中心敞口是多少？",
@@ -458,7 +458,7 @@ export const studies: Record<string, Study> = {
       { time: "2024年", event: "外交部称新疆公众安全感达99.42%" },
       { time: "去年", event: "外贸跳升近20%；中央一般性转移支付约550亿美元" },
     ],
-    terms: [],
+    terms: ["ai-data-center"],
     questions: [
       "官方称新疆外贸去年跳升多少？旅游业注入大约多少美元？中央一般性转移支付大约多少？",
       "亚尔昆·乌鲁尤勒的父亲被判多少年？美方称至2018年末可能有多少人被送入拘押营？",
@@ -520,7 +520,7 @@ export const studies: Record<string, Study> = {
   },
   "13": {
     background: [
-      "阿拉斯加今年10月向连续住满至少一个完整日历年的居民发放1200美元，资金来自石油收入的投资收益。永久基金今日约值900亿美元，约合每位居民12.2万美元。好运始于1968年普拉德霍湾出油。1980年立法机构设立独立州营公司，并废除个人所得税；两年后开始发分红。2018年立法者首次决定动用基金收益为州政府筹资，如今每年提取约占州预算三分之二。州长迈克·邓利维任内平均分红约1500美元；按他竞选时要恢复的旧公式，居民年分红本可逾3000美元。",
+      "阿拉斯加今年10月向连续住满至少一个完整日历年的居民发放1200美元，资金来自石油收入的投资收益。永久基金今日约值900亿美元，约合每位居民12.2万美元。好运始于1968年普拉德霍湾出油。1980年立法机构设立独立州营公司，并废除[[individual-tax|个人所得税]]；两年后开始发分红。2018年立法者首次决定动用基金收益为州政府筹资，如今每年提取约占州预算三分之二。州长迈克·邓利维任内平均分红约1500美元；按他竞选时要恢复的旧公式，居民年分红本可逾3000美元。",
       "把人工智能公司股权注入公共基金、再用收益发分红的提案，被拿来和这条路径对照。佛蒙特联邦参议员伯尼·桑德斯主张大公司交出50%股份给[[sovereign-fund|主权财富基金]]，每年向美国人至少发1000美元。[[openai|OpenAI]]与[[anthropic|Anthropic]]的老板倾向捐赠更温和的5%股权，OpenAI还支持提高资本利得税与企业所得税。特朗普近期恳求选民：若共和党赢中期选举，每人将有5000美元。这篇报道写明，那笔“特朗普分红”与人工智能无关。该州自2013年起每年净迁出为负。",
     ],
     timeline: [
@@ -530,7 +530,7 @@ export const studies: Record<string, Study> = {
       { time: "2018年", event: "立法者首次动用基金收益为州政府筹资；邓利维当选州长" },
       { time: "今年10月", event: "符合居住条件的居民获1200美元" },
     ],
-    terms: ["sovereign-fund", "openai", "anthropic"],
+    terms: ["sovereign-fund", "openai", "anthropic", "iran-war", "individual-tax"],
     questions: [
       "今年每位符合条件的阿拉斯加居民分到多少美元？永久基金大约值多少，折合每位居民多少？",
       "桑德斯主张人工智能公司交出多少股份？OpenAI与Anthropic老板倾向捐赠的比例是多少？",
@@ -582,7 +582,7 @@ export const studies: Record<string, Study> = {
       { time: "本周", event: "怀登等人的失业保险法案将亮相；Anthropic拨出部分股权" },
       { time: "本周", event: "高盛报告写到与人工智能相关的招聘逆风" },
     ],
-    terms: ["anthropic", "spacex", "openai"],
+    terms: ["anthropic", "spacex", "openai", "ai-data-center"],
     questions: [
       "现行失业救济最长大约多少周？怀登法案在此之外再提供至多多少周？",
       "Anthropic联合创始人说美国产出到2030年或可上升多少？哪位参议员与马克·沃纳起草了要求企业报告人工智能裁员的法案？",
@@ -600,7 +600,7 @@ export const studies: Record<string, Study> = {
       { time: "几天前", event: "索菲诺工业区与住宅遭袭，两人死亡" },
       { time: "周四", event: "乌克兰向莫斯科地区发射630架无人机" },
     ],
-    terms: [],
+    terms: ["ai-data-center"],
     questions: [
       "周四乌克兰向莫斯科地区发射了多少架无人机？索菲诺加油站的汽油大约每加仑多少美元？",
       "列瓦达上月民调里，很少或从不关注战事的受访者大约占多少？纪念中心统计目前有多少政治犯在押？",
@@ -617,7 +617,7 @@ export const studies: Record<string, Study> = {
       { time: "金融危机期间", event: "失业率约10%，中位净值蒸发约三分之一" },
       { time: "中期选举临近", event: "密歇根大学消费者信心指数创有生之年新低" },
     ],
-    terms: ["ai-bubble", "iran-war"],
+    terms: ["ai-bubble", "iran-war", "us-china-trade-war", "ai-data-center"],
     questions: [
       "大约多少比例的标普市值落在与人工智能紧密相关的股票上？自2024年以来大约多少涨幅来自这类股票？",
       "萨林说如今大约多少无房千禧一代相信终会买房？这包税改给赤字加上大约多少美元？",
@@ -635,7 +635,7 @@ export const studies: Record<string, Study> = {
       { time: "2021年11月", event: "同舟计划恢复傅崐萁党籍" },
       { time: "2026年", event: "党中央提名游淑贞选花莲县长" },
     ],
-    terms: [],
+    terms: ["imported-care"],
     questions: [
       "2009年傅崐萁和杜丽华的得票率分别是多少？2014年他连任的得票率是多少？",
       "徐榛蔚在不分区名单上排第几？傅崐萁恢复党籍当周送了多少份新党员申请？",

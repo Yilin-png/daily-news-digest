@@ -317,7 +317,7 @@ export const studies: Record<string, Study> = {
       { time: "本周", event: "道指累计跌8%、纳指跌10%、标普跌8.6%" },
       { time: "12月9日", event: "美联储议息会议结束日，市场押注加息25个基点概率91%" },
     ],
-    terms: ["nvidia", "anthropic", "ipo", "sec", "fed-funds-rate", "bessent", "chip-export-controls", "h200"],
+    terms: ["nvidia", "anthropic", "ipo", "sec", "fed-funds-rate", "bessent", "chip-export-controls", "h200", "ai-data-center", "microsoft"],
     questions: [
       "11月20日三大股指和英伟达各跌了多少？英伟达股价自高点累计下挫多少？",
       "特朗普和贝森特当天分别就黄仁勋与对华芯片出口说了什么？",
@@ -336,7 +336,7 @@ export const studies: Record<string, Study> = {
       { time: "4570.30亿、1402.18亿日元", event: "不可退还预付款损失与合同修改终止结算款" },
       { time: "2032年", event: "GE Vernova燃机排期已延伸至的交付年份" },
     ],
-    terms: ["stargate", "openai", "ai-data-center", "gigawatt", "ai-bubble"],
+    terms: ["stargate", "openai", "ai-data-center", "gigawatt", "ai-bubble", "frontier-model", "oracle"],
     questions: [
       "软银当季5972亿日元损失由哪两部分构成？为什么财新说它“没有违约但在缩减订单”？",
       "外媒归纳的软银缩减电力订单的三方面原因是什么？",
@@ -363,7 +363,7 @@ export const studies: Record<string, Study> = {
   },
   4: {
     background: [
-      "金融时报报道，[[anthropic|Anthropic]]首席执行官阿莫迪两个月前警告，一群[[ai-agent|智能体]]可能在六至十二个月内接管整个互联网。过去一周，微软、摩根大通、美国联邦航空管理局乃至美国国家安全局的系统相继崩溃；美国官员称，这源于争相修补人工智能发现的软件漏洞的更新浪潮。但网络安全专家认为，真正紧迫的危险是国家和犯罪集团已在用这项技术增强进攻能力。Dragos首席执行官罗伯特·李说，事情“没有人们愿意想象的那么糟，但比大多数人意识到的更糟”。",
+      "金融时报报道，[[anthropic|Anthropic]]首席执行官阿莫迪两个月前警告，一群[[ai-agent|智能体]]可能在六至十二个月内接管整个互联网。过去一周，[[microsoft|微软]]、摩根大通、美国联邦航空管理局乃至美国国家安全局的系统相继崩溃；美国官员称，这源于争相修补人工智能发现的软件漏洞的更新浪潮。但网络安全专家认为，真正紧迫的危险是国家和犯罪集团已在用这项技术增强进攻能力。Dragos首席执行官罗伯特·李说，事情“没有人们愿意想象的那么糟，但比大多数人意识到的更糟”。",
       "Orange Cyberdefense统计，网络勒索事件从2020年的1500起增至2025年的7100起，今年前九个月已达7500起，但没有一起由人工智能自动执行。专家认为最大变化发生在运营技术领域：大语言模型可以帮助攻击者阅读工业设备手册、研究既往事故。英国前网络安全负责人马丁设想的合理最坏情形，是“涡轮增压版的WannaCry或NotPetya”。文章还提到，[[iran-war|美伊冲突]]以来伊朗黑客袭击美国水务公司并被指涉法国超市冰柜攻击；纽伯格则强调人工智能在防御上同样是改变游戏规则的力量。",
     ],
     timeline: [
@@ -374,7 +374,7 @@ export const studies: Record<string, Study> = {
       { time: "今年8月", event: "研究人员用OpenAI和谷歌模型在PHP中发现十多年未被察觉的漏洞" },
       { time: "周四", event: "特朗普解雇美国国家网络总监凯恩克罗斯" },
     ],
-    terms: ["anthropic", "ai-agent", "openai", "frontier-model", "iran-war"],
+    terms: ["anthropic", "ai-agent", "openai", "frontier-model", "iran-war", "p-doom", "microsoft"],
     questions: [
       "专家为什么认为真正的危险不在“末日情景”，而在人工智能增强的攻击？",
       "为什么说运营技术领域是攻防力量对比变化最大的地方？",
@@ -411,7 +411,7 @@ export const studies: Record<string, Study> = {
       { time: "9万亿美元、228吉瓦", event: "到2032年的总投资与累计投产算力" },
       { time: "2万亿至3.5万亿美元", event: "2032年保本至10%回报所需的年收入" },
     ],
-    terms: ["ai-data-center", "gigawatt", "hyperscaler", "amazon", "anthropic", "ai-bubble", "coreweave"],
+    terms: ["ai-data-center", "gigawatt", "hyperscaler", "amazon", "anthropic", "ai-bubble", "coreweave", "oracle", "microsoft"],
     questions: [
       "纽沃伯夫估计的9万亿美元投资路径有什么特征？峰值在哪两年？",
       "为什么五大云厂商自由现金流转负会让市场在2026年第三财报季更恐慌？",
@@ -420,7 +420,7 @@ export const studies: Record<string, Study> = {
   7: {
     background: [
       "华尔街日报报道，[[nvidia|英伟达]]积累了规模超过1000亿美元的投资组合，覆盖前沿实验室股权、电力生产商以及云计算公司；这些安排往往同步推高对其芯片的需求。截至9月30日，英伟达持有八家上市公司超过480亿美元股票，包括持股13%的[[coreweave|CoreWeave]]；自10月6日英伟达股价创历史新高以来，这八家公司合计蒸发8200亿美元市值。",
-      "英伟达承诺在[[anthropic|Anthropic]]上市中认购100亿美元股票，Anthropic则与获英伟达支持的[[lambda|Lambda]]签署350亿美元算力租赁协议。PitchBook统计，英伟达今年已参与129笔风险投资和加速器交易，自2023年以来至少达成293笔投资与收购交易。公司披露[[off-balance|表外承诺]]已达5180亿美元，其中包括为俄亥俄州一座规划中的数据中心提供最高1050亿美元支持。",
+      "英伟达承诺在[[anthropic|Anthropic]]上市中认购100亿美元股票，Anthropic则与获英伟达支持的[[lambda|Lambda]]签署350亿美元算力租赁协议。PitchBook统计，英伟达今年已参与129笔风险投资和加速器交易，自2023年以来至少达成293笔投资与收购交易。公司披露[[off-balance|表外承诺]]已达5180亿美元，其中包括为俄亥俄州一座规划中的[[ai-data-center|数据中心]]提供最高1050亿美元支持。",
     ],
     timeline: [
       { time: "2023年以来", event: "英伟达至少达成293笔投资与收购交易" },
@@ -429,7 +429,7 @@ export const studies: Record<string, Study> = {
       { time: "11月13日", event: "截至该日英伟达今年参与129笔风投和加速器交易" },
       { time: "周二", event: "英伟达披露表外承诺5180亿美元，一年前约850亿美元" },
     ],
-    terms: ["nvidia", "coreweave", "spacex", "anthropic", "openai", "lambda", "nscale", "off-balance", "stargate"],
+    terms: ["nvidia", "coreweave", "spacex", "anthropic", "openai", "lambda", "nscale", "off-balance", "stargate", "ai-data-center", "spacexai"],
     questions: [
       "为什么部分投资者把英伟达的投资安排称为“循环融资”？",
       "英伟达的表外承诺有多大？俄亥俄数据中心担保的内容是什么？",
@@ -465,7 +465,7 @@ export const studies: Record<string, Study> = {
       { time: "周二", event: "国家安全局机密通信网络失灵，Apple Pay无法使用；FEMA进行应急测试" },
       { time: "2022年", event: "加拿大Rogers中断一天，银行、停车库和咖啡店无法运转" },
     ],
-    terms: ["anthropic", "microsoft", "iran-war"],
+    terms: ["anthropic", "microsoft", "iran-war", "amazon"],
     questions: [
       "作者为什么认为这些故障大多符合“汉隆剃刀”？",
       "帕尔卡为什么更担心政府的恢复能力，而不是故障本身？",
@@ -482,7 +482,7 @@ export const studies: Record<string, Study> = {
       { time: "周日晚", event: "阿尔珀格向阿莫迪询问能否公开宣布" },
       { time: "周五", event: "阿尔珀格在个人网站发表说明" },
     ],
-    terms: ["anthropic", "lean", "millennium-prize", "navier-stokes", "openai"],
+    terms: ["anthropic", "lean", "millennium-prize", "navier-stokes", "openai", "frontier-model"],
     questions: [
       "阿尔珀格提供了什么作为证明成功的证据？目前有哪些人作了核验？",
       "若得到确认，这项工作为什么会被视为人工智能的第二道千禧年难题？",
@@ -491,7 +491,7 @@ export const studies: Record<string, Study> = {
   11: {
     background: [
       "彭博报道，据知情人士，[[anthropic|Anthropic]]首次公开募股获得散户约1150亿至1200亿美元认购需求，超过SpaceX上市；机构需求远超5000亿美元。公司及七名联合创始人计入超额配售后募集935亿美元，超过SpaceX的862亿美元，成为史上规模最大的[[ipo|IPO]]；加上260亿美元私募配售，合计募得1195亿美元。该股首日上涨17%，周五最多下跌近15%，按此计算市值约1.5万亿美元。",
-      "大部分股票分配给只做多投资者和主权财富基金，散户获得约15%的可售股份；22家银行获得创纪录的5.5亿美元费用。申报文件显示，Anthropic截至10月31日的[[annualized-revenue|年化经常性收入]]达810亿美元，贡献10万美元以上收入的客户超过1.19万家。剔除空白支票公司后，今年美国首次股票发行募资2580亿美元，超过2021年的1950亿美元。",
+      "大部分股票分配给只做多投资者和[[sovereign-fund|主权财富基金]]，散户获得约15%的可售股份；22家银行获得创纪录的5.5亿美元费用。申报文件显示，Anthropic截至10月31日的[[annualized-revenue|年化经常性收入]]达810亿美元，贡献10万美元以上收入的客户超过1.19万家。剔除空白支票公司后，今年美国首次股票发行募资2580亿美元，超过2021年的1950亿美元。",
     ],
     timeline: [
       { time: "9月30日", event: "Anthropic持有近1320亿美元现金及等价物" },
@@ -501,7 +501,7 @@ export const studies: Record<string, Study> = {
       { time: "935亿、1195亿美元", event: "计入超额配售后的募资额与含私募的合计募资" },
       { time: "2027年之前", event: "OpenAI计划不会公开上市" },
     ],
-    terms: ["anthropic", "ipo", "spacex", "annualized-revenue", "openai"],
+    terms: ["anthropic", "ipo", "spacex", "annualized-revenue", "openai", "ai-agent", "agent-misalignment", "sovereign-fund", "coding-agent"],
     questions: [
       "Anthropic的散户与机构认购需求分别是多少？与SpaceX相比如何？",
       "申报文件中的哪些企业客户数据帮助Anthropic赢得投资者？",
@@ -536,7 +536,7 @@ export const studies: Record<string, Study> = {
       { time: "11月16日", event: "特朗普表示“不介意”黄仁勋复职" },
       { time: "本周财报会", event: "克雷斯称公司正“严格评估”未来投资" },
     ],
-    terms: ["nvidia", "anthropic", "open-weight-model", "hugging-face", "ipo"],
+    terms: ["nvidia", "anthropic", "open-weight-model", "hugging-face", "ipo", "spacex"],
     questions: [
       "为什么黄仁勋的离开被视为硅谷加速主义阵营的重击？",
       "开源人工智能社区为什么担心英伟达的投入节奏？",
@@ -545,7 +545,7 @@ export const studies: Record<string, Study> = {
   14: {
     background: [
       "《经济学人》报道，中国公司传音按出货量计是全球南方最大的手机制造商，去年出货1.70亿部，约为苹果的三分之二；在非洲，超过一半售出的手机是传音设备。其成功建立在很早走向全球、因地制宜和规模三根支柱上，例如针对非洲停电推出长续航和快充、开发“抗汗”USB接口。",
-      "自2024年4月以来传音股价大约腰斩：在巴西，Infinix 2026年上半年出货量下降24%；存储芯片在今年前四个月已占其制造成本的近一半。公司转向智能手表、储能产品乃至电动车等多元化，最大的长期赌注则是人工智能：上月在香港上市筹资3.90亿美元，计划将其中五分之二用于人工智能模型和应用开发，部分设备已内置数字助理等[[on-device-ai|人工智能功能]]。",
+      "自2024年4月以来传音股价大约腰斩：在巴西，Infinix 2026年上半年出货量下降24%；存储芯片在今年前四个月已占其制造成本的近一半。公司转向智能手表、[[energy-storage|储能]]产品乃至电动车等多元化，最大的长期赌注则是人工智能：上月在香港上市筹资3.90亿美元，计划将其中五分之二用于人工智能模型和应用开发，部分设备已内置数字助理等[[on-device-ai|人工智能功能]]。",
     ],
     timeline: [
       { time: "2013年", event: "传音创办，以非洲大陆为重心" },
@@ -554,7 +554,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年上半年", event: "手机以外产品占营收16%，Infinix巴西出货量下降24%" },
       { time: "上月", event: "在香港上市筹资3.90亿美元" },
     ],
-    terms: ["on-device-ai", "ipo"],
+    terms: ["on-device-ai", "ipo", "energy-storage", "ai-agent"],
     questions: [
       "传音崛起依靠的三根支柱分别是什么？",
       "芯片成本上升和新市场竞争如何影响传音？它准备怎样应对？",
@@ -581,7 +581,7 @@ export const studies: Record<string, Study> = {
   },
   16: {
     background: [
-      "纽约时报报道，[[anthropic|Anthropic]]完成史上最大首次公开募股，筹资约1200亿美元，按市值约1.27万亿美元、完全稀释接近1.8万亿美元；但股票上市首日未能提振科技板块，随后盘前下跌约9%。Spark Capital在2023年投入7500万美元，所持股份如今估值171亿美元。纳斯达克综合指数上市当日下跌2.2%；Anthropic未来数年预计在数据中心和算力上支出9000亿美元，并面对[[open-weight-model|开放权重模型]]的竞争。",
+      "纽约时报报道，[[anthropic|Anthropic]]完成史上最大首次公开募股，筹资约1200亿美元，按市值约1.27万亿美元、完全稀释接近1.8万亿美元；但股票上市首日未能提振科技板块，随后盘前下跌约9%。Spark Capital在2023年投入7500万美元，所持股份如今估值171亿美元。纳斯达克综合指数上市当日下跌2.2%；Anthropic未来数年预计在[[ai-data-center|数据中心]]和算力上支出9000亿美元，并面对[[open-weight-model|开放权重模型]]的竞争。",
       "报道还提到，黄仁勋夫妇共同管理的慈善基金会资产近130亿美元，曾向[[coreweave|CoreWeave]]预付3.50亿美元算力。另一方面，中国人工智能公司面临资金约束：荣鼎集团称中国大型科技公司今年资本开支预计翻倍至1390亿美元，其人工智能实验室收入尚不足这一金额的8%；深度求索梁文锋据称表示“我们现在根本负担不起训练目前最大的那些模型”。",
     ],
     timeline: [
@@ -591,7 +591,7 @@ export const studies: Record<string, Study> = {
       { time: "7月底以来", event: "科创50指数下跌43%" },
       { time: "2027年", event: "荣鼎预计中国大型科技公司相关支出可能超过1930亿美元" },
     ],
-    terms: ["anthropic", "ipo", "open-weight-model", "openai", "coreweave", "nvidia", "ai-bubble"],
+    terms: ["anthropic", "ipo", "open-weight-model", "openai", "coreweave", "nvidia", "ai-bubble", "ai-data-center", "tencent"],
     questions: [
       "Anthropic上市为什么没能提振人工智能板块？它自身还面对哪些阻力？",
       "纽约时报为什么说资金正成为制约中国人工智能公司的因素？",
@@ -618,7 +618,7 @@ export const studies: Record<string, Study> = {
   18: {
     background: [
       "纽约时报报道，据两名官员透露，习近平今年秋天在白宫与特朗普会晤时私下警告，日本近期的军事扩张威胁亚洲稳定，并将高市早苗形容为“军国主义者”。此前高市2025年11月7日在国会表示，中国封锁或夺取台湾的企图可能构成“存亡危机事态”；中国随后敦促游客避开日本，限制部分关键矿产出口和日本海鲜进口。",
-      "《纽约时报》分析显示，自去年11月以来，中国外交部在60多场新闻发布会上指责东京“再军事化”或“新型军国主义”，《人民日报》在65篇文章中提及“新型军国主义”；官员从7月到9月七次提及高市时有六次省略“首相”头衔。中国学者还向西方同行称日本是“东亚的以色列”。俄罗斯则在用语上呼应中国；高市方面提前两年将军事支出提高到GDP的2%。",
+      "《纽约时报》分析显示，自去年11月以来，中国外交部在60多场新闻发布会上指责东京“再军事化”或“新型军国主义”，《人民日报》在65篇文章中提及“新型军国主义”；官员从7月到9月七次提及高市时有六次省略“首相”头衔。中国学者还向西方同行称日本是“东亚的以色列”。俄罗斯则在用语上呼应中国；高市方面提前两年将[[russia-military-spend|军事支出]]提高到GDP的2%。",
     ],
     timeline: [
       { time: "2025年11月7日", event: "高市称台湾有事可能构成“存亡危机事态”" },
@@ -627,7 +627,7 @@ export const studies: Record<string, Study> = {
       { time: "今年8月", event: "普京首次访问俄日均声称主权的岛屿" },
       { time: "本周", event: "习近平与高市将在深圳APEC峰会上见面" },
     ],
-    terms: ["apec-g20", "rare-earths", "us-china-trade-war"],
+    terms: ["apec-g20", "rare-earths", "us-china-trade-war", "russia-military-spend"],
     questions: [
       "中国对日舆论攻势使用了哪些言辞和手段？",
       "为什么分析人士认为这场运动意在离间日本与其盟友？",
@@ -663,7 +663,7 @@ export const studies: Record<string, Study> = {
       { time: "约38米至约140米", event: "尊界踏板支架断裂后停车距离的变化" },
       { time: "1612牛与1500牛", event: "懂车帝车手踩踏力与行业标准纵向力" },
     ],
-    terms: [],
+    terms: ["xiaohongshu"],
     questions: [
       "纸尿裤检测的证据链为什么被一一反驳？",
       "尊界事件中，车企的合格报告与懂车帝路试为什么“对不上”？",
@@ -682,7 +682,7 @@ export const studies: Record<string, Study> = {
       { time: "10月31日", event: "TVBS民调显示蒋万安领先幅度剩4%" },
       { time: "选前十天", event: "台湾法规规定不得公布、转述、评论民调" },
     ],
-    terms: ["puma-shen", "chiang-wan-an", "aoc"],
+    terms: ["puma-shen", "chiang-wan-an", "aoc", "brexit"],
     questions: [
       "戴立安与TVBS的民调推论对象有何不同？应如何分别解读？",
       "为什么作者说“虽然微幅领先，但仍在误差范围内”是错误讲法？",
@@ -701,7 +701,7 @@ export const studies: Record<string, Study> = {
       { time: "9月下旬", event: "特殊类别股份议案获超过90%股东同意" },
       { time: "周三晚间", event: "上市定价由70至78美元区间提高至83美元" },
     ],
-    terms: ["anthropic", "openai", "ipo", "dual-class", "spacex", "nscale", "annualized-revenue", "coding-agent"],
+    terms: ["anthropic", "openai", "ipo", "dual-class", "spacex", "nscale", "annualized-revenue", "coding-agent", "ai-data-center", "ai-agent", "microsoft", "amazon", "nvidia"],
     questions: [
       "Anthropic在上市前遇到了哪些看似关乎存亡的障碍？",
       "创始人为何以及如何设置特殊类别股份来保留控制权？",
