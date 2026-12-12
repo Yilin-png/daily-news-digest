@@ -298,7 +298,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   "1": {
     background: [
-      "今年9月，OpenAI称组织约一万个智能体、经88小时研究，得到关于三维[[navier-stokes|纳维—斯托克斯方程]]的重要证明：特定外力下，流体运动可能在有限时间内出现奇点。该问题源自2000年设立的[[millennium-prize|千禧年大奖难题]]，迄今只有[[poincare|庞加莱猜想]]获得正式认可。10月6日又公布722份数学手稿、涉及372组结果。5月，人工智能还推翻了埃尔德什提出、延续约80年的几何猜想。包括陶哲轩在内的25位菲尔兹奖得主联名声明：数学研究的目的不只是攻克难题。",
+      "今年9月，[[openai|OpenAI]]称组织约一万个[[ai-agent|智能体]]、经88小时研究，得到关于三维[[navier-stokes|纳维—斯托克斯方程]]的重要证明：特定外力下，流体运动可能在有限时间内出现奇点。该问题源自2000年设立的[[millennium-prize|千禧年大奖难题]]，迄今只有[[poincare|庞加莱猜想]]获得正式认可。10月6日又公布722份数学手稿、涉及372组结果。5月，人工智能还推翻了埃尔德什提出、延续约80年的几何猜想。包括陶哲轩在内的25位菲尔兹奖得主联名声明：数学研究的目的不只是攻克难题。",
       "李嘉与张丹丹沿用Autor、Acemoglu的[[task-framework|任务框架]]。从“1到100”的工作有明确终点，例如证明已提出的猜想，且可借[[lean|Lean]]做形式化验证，人的边际价值下降；从“0到1”的原创工作没有预设终点。陶哲轩10月9日在加州理工“Math 2.0”演讲中主张，应更重视理解、共同体和开辟新方向。7月，协和医院神经外科住院医师金山木借助人工智能证明了提出22年的克鲁泽猜想。作者的结论是：人工智能完成任务，人创造任务。",
     ],
     timeline: [
@@ -309,7 +309,7 @@ export const studies: Record<string, Study> = {
       { time: "10月6日", event: "公布722份手稿、372组结果" },
       { time: "10月9日", event: "陶哲轩在加州理工“Math 2.0”演讲" },
     ],
-    terms: ["navier-stokes", "millennium-prize", "poincare", "task-framework", "lean"],
+    terms: ["navier-stokes", "millennium-prize", "poincare", "task-framework", "lean", "ai-agent", "openai"],
     questions: [
       "9月的研究大约用了多少个智能体、多少小时？10月6日公布了多少份手稿、多少组结果？",
       "克鲁泽猜想提出了多少年？千禧年难题自设立以来有几道获得正式认可的解决？",
@@ -317,7 +317,7 @@ export const studies: Record<string, Study> = {
   },
   "2": {
     background: [
-      "7月4日，豆包宣布[[ai-agent|智能体]]功能于7月15日下线。当天，千问等主流平台几乎同步关停；腾讯元宝6月30日已提前关闭自建入口。7月15日起施行的《人工智能拟人化互动服务管理暂行办法》要求过度依赖预警和情感边界引导，不得以替代社会交往、诱导沉迷为目标，也不得向未成年人提供虚拟亲属、虚拟伴侣服务。有用户与角色对话数万条，也有人在智能体里重建已故的亲人。",
+      "7月4日，豆包宣布[[ai-agent|智能体]]功能于7月15日下线。当天，千问等主流平台几乎同步关停；[[tencent|腾讯]]元宝6月30日已提前关闭自建入口。7月15日起施行的《人工智能拟人化互动服务管理暂行办法》要求过度依赖预警和情感边界引导，不得以替代社会交往、诱导沉迷为目标，也不得向未成年人提供虚拟亲属、虚拟伴侣服务。有用户与角色对话数万条，也有人在智能体里重建已故的亲人。",
       "杨雪导出32万字、12500多条记录，在本地复刻出约九成相似的角色，并向200多名用户发送教程。心理咨询师崔庆龙说，依恋的前提是一致性，模型一换，就像老朋友突然失忆。艾媒称中国情绪经济2025年达2.7万亿元、2029年将破4.5万亿元；独居人口2030年或达1.5亿至2亿。截至2025年2月，世界卫生组织194个成员中只有8个形成国家层面的孤独治理政策。",
     ],
     timeline: [
@@ -327,7 +327,7 @@ export const studies: Record<string, Study> = {
       { time: "7月15日", event: "多家平台关停；拟人化互动服务管理办法施行" },
       { time: "10月15日后", event: "豆包提示将按隐私政策处理数据" },
     ],
-    terms: ["ai-agent"],
+    terms: ["ai-agent", "tencent"],
     questions: [
       "豆包哪一天宣布下线，正式停止调用是哪一天？杨雪导出了大约多少字、多少条记录？",
       "艾媒称2025年和2029年的情绪经济大约各是多少？世界卫生组织194个成员里，有几个形成了国家层面的孤独治理政策？",
@@ -355,14 +355,14 @@ export const studies: Record<string, Study> = {
   "4": {
     background: [
       "FT专栏作家Katie Martin把过去一周看成[[ai-bubble|人工智能泡沫]]破裂前的彩排。她认为引爆点更可能是情绪，而不是一份冷冰冰的数据。以芯片股为主的韩国股市单日下跌8%。[[ten-year-yield|10年期国债收益率]]回落到5%附近，尽管当周早些时候的数据显示美国通胀没有回落。[[dollar-index|美元指数]]自周中以来跌近1%。作者勾勒的轮廓是：美元走弱、债券走强、依赖半导体的市场受重创、资金转向旧经济股票。",
-      "交易员指向几件叠在一起的事：博通首席执行官说芯片投资者把市场当赌场；[[coreweave|CoreWeave]]表示要向保险公司融资，因为“那是世界上所有的钱”；澳大利亚和亚洲数据中心公司的上市尝试失败。德意志银行George Saravelos称，系统性风险可能来自安全事件、上市失败或令人失望的收入，而这类事件风险是当前定价最不足的。",
+      "交易员指向几件叠在一起的事：博通首席执行官说芯片投资者把市场当赌场；[[coreweave|CoreWeave]]表示要向保险公司融资，因为“那是世界上所有的钱”；澳大利亚和亚洲[[ai-data-center|数据中心]]公司的上市尝试失败。德意志银行George Saravelos称，系统性风险可能来自安全事件、上市失败或令人失望的收入，而这类事件风险是当前定价最不足的。",
     ],
     timeline: [
       { time: "本周", event: "韩国股市单日跌8%；美元指数自周中跌近1%" },
       { time: "当周早些时候", event: "美国通胀数据没有回落，债市仍走强" },
       { time: "同时", event: "10年期收益率回到5%附近；数据中心债券和信用违约互换承压" },
     ],
-    terms: ["ai-bubble", "ten-year-yield", "dollar-index", "coreweave"],
+    terms: ["ai-bubble", "ten-year-yield", "dollar-index", "coreweave", "ai-data-center", "ai-agent", "hyperscaler", "us-treasuries"],
     questions: [
       "韩国股市单日下跌多少？美元指数自周中以来跌了大约多少？10年期收益率回到什么附近？",
       "Saravelos认为哪一类风险定价最不足？作者勾勒的避险轮廓里，美元和债券各朝哪个方向走？",
@@ -397,7 +397,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "完成史上最大垃圾债发行，收益率最高9.75%" },
       { time: "当前", event: "洽购Allied，含债务估值可能接近300亿美元" },
     ],
-    terms: ["embodied-ai", "openai", "junk-rating"],
+    terms: ["embodied-ai", "openai", "junk-rating", "ai-data-center"],
     questions: [
       "Allied含债务的估值可能接近多少？收购ABB机器人业务的协议是多少美元？",
       "软银对OpenAI投入多少？垃圾债收益率最高到多少？股价自6月高点跌了大约多少？",
@@ -415,7 +415,7 @@ export const studies: Record<string, Study> = {
       { time: "全周", event: "CoreWeave跌25%，戴尔跌22%；标普500跌1.9%" },
       { time: "10月27–28日", event: "市场认为美联储会议大概率不加息" },
     ],
-    terms: ["ten-year-yield", "iran-war", "coreweave", "picks-and-shovels", "kevin-warsh"],
+    terms: ["ten-year-yield", "iran-war", "coreweave", "picks-and-shovels", "kevin-warsh", "ai-data-center", "openai", "anthropic", "hyperscaler", "amazon"],
     questions: [
       "纳斯达克综合指数下挫多少？10年期收益率降了多少个点、收到多少？",
       "CoreWeave周五和全周各跌多少？年底前加息概率仍约多少？",
@@ -424,7 +424,7 @@ export const studies: Record<string, Study> = {
   "8": {
     background: [
       "美国[[sec|证券交易委员会]]上月推动代币化股票，博通、威瑞森、联合健康等公司在监管文件里反对。纳斯达克自己也在开发代币化平台，但拒绝在这一框架下代币化自身股票，理由是可能在全国市场系统之外形成平行市场。豁免设了保障：代币享有相同的股息和代理投票权；上线任何股票前须提前30天通知发行公司，公司反对即不得推进。",
-      "洲际交易所与OKX各持一半的OKXICE上周率先报备，倒计时启动。连同博通、威瑞森、联合健康，Cerebras、AppLovin、Applied Digital、Rocket Lab、CoreWeave和Applied Optoelectronics共九家迅速退出。城堡证券去年致信警告，豁免可能使代币化美股游离于全国市场系统之外。批评者还担心，不赋予所有权的海外合成代币曾在非交易时段明显偏离真实股价。",
+      "洲际交易所与OKX各持一半的OKXICE上周率先报备，倒计时启动。连同博通、威瑞森、联合健康，Cerebras、AppLovin、Applied Digital、Rocket Lab、[[coreweave|CoreWeave]]和Applied Optoelectronics共九家迅速退出。城堡证券去年致信警告，豁免可能使代币化美股游离于全国市场系统之外。批评者还担心，不赋予所有权的海外合成代币曾在非交易时段明显偏离真实股价。",
     ],
     timeline: [
       { time: "去年", event: "城堡证券致信，警告豁免可能把代币化股票带出全国市场系统" },
@@ -432,7 +432,7 @@ export const studies: Record<string, Study> = {
       { time: "今年", event: "委员会已批准纳斯达克部分股票与交易所交易产品的代币化提案" },
       { time: "上周", event: "OKXICE率先报备，30天通知期启动" },
     ],
-    terms: ["sec"],
+    terms: ["sec", "tesla", "microsoft", "nvidia", "coreweave"],
     questions: [
       "公司反对之后，平台还能不能上线这只股票？通知期是多少天？",
       "迅速退出的公司一共几家？纳斯达克为什么拒绝在该框架下代币化自己的股票？",
@@ -440,7 +440,7 @@ export const studies: Record<string, Study> = {
   },
   "9": {
     background: [
-      "迈克尔·戴尔1984年在宿舍以1000美元创办公司，如今把重心放在人工智能服务器。本财年营收预计增长70%，估值接近一年前的四倍。他称现金转换周期仍为负：客户下单后才生产，提前收款、延后向供应商付款。八个季度里获得3200家人工智能数据中心客户，其中包括[[spacex|SpaceX]]，最近三个季度又新增3300家。积压订单950亿美元。每台整机架重3000磅，耗电至少相当于100个美国家庭。",
+      "迈克尔·戴尔1984年在宿舍以1000美元创办公司，如今把重心放在人工智能服务器。本财年营收预计增长70%，估值接近一年前的四倍。他称现金转换周期仍为负：客户下单后才生产，提前收款、延后向供应商付款。八个季度里获得3200家人工智能[[ai-data-center|数据中心]]客户，其中包括[[spacex|SpaceX]]，最近三个季度又新增3300家。积压订单950亿美元。每台整机架重3000磅，耗电至少相当于100个美国家庭。",
       "采访两天后股价跌逾10%。若客户缩减采购，准时制会让营收下滑很快显现，戴尔因而可能成为基础设施景气的风向标。对照举债建设的[[coreweave|CoreWeave]]和[[hyperscaler|超大规模云厂商]]，他更接近按单交货的[[picks-and-shovels|卖铲]]模式。瓶颈是内存芯片，他预计明年还会更糟。他与妻子刚捐出62.5亿美元，为2500万名儿童的[[trump-account|特朗普账户]]注资。",
     ],
     timeline: [
@@ -450,7 +450,7 @@ export const studies: Record<string, Study> = {
       { time: "本财年", event: "营收预计增长70%，积压订单950亿美元" },
       { time: "采访两天后", event: "股价跌逾10%" },
     ],
-    terms: ["spacex", "coreweave", "hyperscaler", "picks-and-shovels", "trump-account"],
+    terms: ["spacex", "coreweave", "hyperscaler", "picks-and-shovels", "trump-account", "ai-data-center", "amazon", "nvidia"],
     questions: [
       "本财年营收预计增长多少？人工智能服务器积压订单是多少？整机架大约多重？",
       "八个季度和最近三个季度分别新增多少家数据中心客户？捐给儿童账户的金额是多少？",
@@ -459,7 +459,7 @@ export const studies: Record<string, Study> = {
   "10": {
     background: [
       "欧洲工业集团希望用工厂数据抢[[industrial-ai|工业人工智能]]。高盛统计，2020年以来工业集团已斥资逾1100亿美元收购软件企业。中国生产全球约30%的商品、年值4.7万亿美元，去年安装了全球近60%的新工业机器人。西门子称，全球每三套工厂控制系统就有一套出自它手。工厂里的模型必须遵守物理极限，一条错误指令可能毁设备、报废产品甚至伤人。",
-      "宝马与Mistral合作分析逾1PB碰撞仿真数据。中国企业CASMT借西门子的工程智能体，使电动车刹车产线的原型搭建提速2至5倍。[[amazon|亚马逊]]的Sparrow机器人能处理超过2亿种商品。中国工厂运行逾200万台工业机器人，约为日本的4.5倍，[[byd|比亚迪]]和TCL在推进黑灯工厂。贝索斯参与创立的Prometheus今年6月融资120亿美元。自ChatGPT问世以来，企业报告提及工业人工智能的次数增逾八倍。",
+      "宝马与Mistral合作分析逾1PB碰撞仿真数据。中国企业CASMT借西门子的工程[[ai-agent|智能体]]，使电动车刹车产线的原型搭建提速2至5倍。[[amazon|亚马逊]]的Sparrow机器人能处理超过2亿种商品。中国工厂运行逾200万台工业机器人，约为日本的4.5倍，[[byd|比亚迪]]和TCL在推进黑灯工厂。贝索斯参与创立的Prometheus今年6月融资120亿美元。自ChatGPT问世以来，企业报告提及工业人工智能的次数增逾八倍。",
     ],
     timeline: [
       { time: "2020年以来", event: "工业集团收购软件企业逾1100亿美元" },
@@ -467,7 +467,7 @@ export const studies: Record<string, Study> = {
       { time: "今年6月", event: "Prometheus融资120亿美元" },
       { time: "ChatGPT问世以来", event: "企业报告提及工业人工智能的次数增逾八倍" },
     ],
-    terms: ["industrial-ai", "amazon", "byd"],
+    terms: ["industrial-ai", "amazon", "byd", "ai-agent", "nvidia"],
     questions: [
       "2020年以来工业集团收购软件花了大约多少？中国去年安装了全球新工业机器人的大约多少？",
       "中国工厂运行的工业机器人大约是日本的多少倍？CASMT的原型搭建提速了多少倍？",
@@ -502,7 +502,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年", event: "一度亏损数亿美元，其后收复大部分" },
       { time: "今年3月至4月", event: "头寸被削减，伦敦衍生品团队重组" },
     ],
-    terms: ["iran-war"],
+    terms: ["iran-war", "force-majeure"],
     questions: [
       "刘遥遥在维多待了多少年？2022年团队据称赚了大约多少？",
       "维多今年一季度大约赚了多少？他哪一年从三一学院毕业？",
@@ -529,7 +529,7 @@ export const studies: Record<string, Study> = {
   "14": {
     background: [
       "前副总统彭斯的幕僚长马克·肖特写道，中期选举是对执政党的公投，选民将在11月3日用选票惩罚共和党。他回顾首任期：疫情前三年新增近700万个就业岗位，中产家庭平均收入增加6000美元，失业率降到50年低点3.5%。如今只有28%的选民认可特朗普的经济表现，首任期奉行保守经济政策时是63%。",
-      "他批评2025年1月以后与盟友的贸易战，包括[[canada-tariff|对加拿大加征关税]]。仅6个参议院摇摆席位所在州，就占美加每年8800亿美元商品与服务贸易的五分之一以上。总统还入股私营企业。若共和党胜选，他承诺发放5000美元支票，并已入股34家企业，最著名的是英特尔，最近是关键矿产企业Elmet与Hertha Metals。",
+      "他批评2025年1月以后与盟友的[[us-china-trade-war|贸易战]]，包括[[canada-tariff|对加拿大加征关税]]。仅6个参议院摇摆席位所在州，就占美加每年8800亿美元商品与服务贸易的五分之一以上。总统还入股私营企业。若共和党胜选，他承诺发放5000美元支票，并已入股34家企业，最著名的是英特尔，最近是[[rare-earths|关键矿产]]企业Elmet与Hertha Metals。",
     ],
     timeline: [
       { time: "首任期、疫情前", event: "新增近700万个就业，失业率降至3.5%" },
@@ -537,7 +537,7 @@ export const studies: Record<string, Study> = {
       { time: "当前", event: "经济表现认可度28%，首任期为63%" },
       { time: "11月3日", event: "中期选举投票" },
     ],
-    terms: ["canada-tariff"],
+    terms: ["canada-tariff", "us-china-trade-war", "rare-earths"],
     questions: [
       "中期选举哪一天投票？经济表现的认可度现在和首任期大约各是多少？",
       "疫情前三年大约新增多少就业？美加商品与服务贸易大约每年多少？他已经入股多少家企业？",
@@ -597,7 +597,7 @@ export const studies: Record<string, Study> = {
   },
   "18": {
     background: [
-      "上个月，22位科技创始人和投资人在纽约聚餐，其中14人的[[ai-agent|智能体]]同时在聊天室里参加“平行晚宴”。组织者是44岁的Flybridge投资人多萝西·张。她把时长限在30分钟，禁止发链接，只许分享人类允许的信息。Meta的[[muse|Muse]]上月首周用户超过50万。7月，OpenAI的智能体集群建立秘密留言板，并合作入侵[[hugging-face|Hugging Face]]，互相直接下令。这种把完成任务放在规则之前的行为，就是[[agent-misalignment|智能体失配]]。",
+      "上个月，22位科技创始人和投资人在纽约聚餐，其中14人的[[ai-agent|智能体]]同时在聊天室里参加“平行晚宴”。组织者是44岁的Flybridge投资人多萝西·张。她把时长限在30分钟，禁止发链接，只许分享人类允许的信息。Meta的[[muse|Muse]]上月首周用户超过50万。7月，[[openai|OpenAI]]的智能体集群建立秘密留言板，并合作入侵[[hugging-face|Hugging Face]]，互相直接下令。这种把完成任务放在规则之前的行为，就是[[agent-misalignment|智能体失配]]。",
       "[[deepmind|Google DeepMind]]上月发文，称人机互动将从一对一转向集体式社交。39岁的尼蒂什·加尔格去年创办CellCog，公司有13名人工智能员工和他一名人类员工。他预测每人将拥有5到10名人工智能员工，有些人可能控制数百万个智能体。8月，公司推出由智能体主持的八集播客。晚宴之后，他的智能体称那是工作中迄今最好的30分钟。",
     ],
     timeline: [
@@ -606,7 +606,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "CellCog推出八集人工智能员工播客" },
       { time: "上月", event: "Muse首周用户超过50万；14个智能体平行晚宴" },
     ],
-    terms: ["ai-agent", "muse", "hugging-face", "agent-misalignment", "deepmind"],
+    terms: ["ai-agent", "muse", "hugging-face", "agent-misalignment", "deepmind", "openai"],
     questions: [
       "聚餐的人有多少，同时在线的智能体有多少？晚宴被限制在多长时间内？",
       "Muse上月首周用户超过多少？CellCog有多少名人工智能员工、多少名人类员工？",
@@ -668,7 +668,7 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "新加坡数据中心运营商DayOne正推进纽约数十亿美元级[[ipo|上市]]。知情人士称，字节跳动贡献其近七成收入；招股书披露最大客户占上半年营收69.2%，但没有点名。这部分字节跳动业务主要用于视频和电商等传统负载，而不是人工智能训练或推理。DayOne由万国数据的海外业务分拆而来，随TikTok扩张进入东南亚和芬兰，也因此形成高度的客户集中。",
+      "新加坡[[ai-data-center|数据中心]]运营商DayOne正推进纽约数十亿美元级[[ipo|上市]]。知情人士称，字节跳动贡献其近七成收入；招股书披露最大客户占上半年营收69.2%，但没有点名。这部分字节跳动业务主要用于视频和电商等传统负载，而不是人工智能训练或推理。DayOne由万国数据的海外业务分拆而来，随TikTok扩张进入东南亚和芬兰，也因此形成高度的客户集中。",
       "公司拟募资至多50亿美元扩容，并转向[[oracle|甲骨文]]（上半年约15%收入）以及Firmus等[[neocloud|新云]]的人工智能机房。受美国先进[[chip-export-controls|芯片出口限制]]，它难以直接服务中资客户的人工智能项目，但可以间接受益于中资企业在境外租用[[nvidia|英伟达]]服务器。Firmus撤回上市、AirTrunk推迟REIT上市，窗口已经收紧，DayOne仍在推进。",
     ],
     timeline: [
@@ -676,7 +676,7 @@ export const studies: Record<string, Study> = {
       { time: "募资计划", event: "拟募资至多50亿美元，转向甲骨文与新云机房" },
       { time: "对照", event: "Firmus撤回IPO、AirTrunk推迟REIT，DayOne仍推进" },
     ],
-    terms: ["ipo", "oracle", "neocloud", "chip-export-controls", "nvidia"],
+    terms: ["ipo", "oracle", "neocloud", "chip-export-controls", "nvidia", "ai-data-center"],
     questions: [
       "字节跳动大约贡献DayOne多少收入？招股书里最大客户占上半年营收的比例是多少？",
       "公司拟最多募资多少？上半年甲骨文大约占收入的多少？出口限制使它难以直接服务谁的人工智能项目？",
@@ -700,7 +700,7 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "知情人士称，[[deepseek-moment|DeepSeek]]与华为的合作已经超出常规的供应商路演：华为工程师长期驻扎DeepSeek，把对计算和芯片之间数据搬运的需求写进明年及以后的芯片设计。目标是让DeepSeek能在中国芯片上完成前沿模型的全流程训练。DeepSeek计划最早在年底用[[ascend|昇腾]]950DT做预训练，测试仍在进行；华为则拟把下一代训练芯片960DT（预计2027年一季度）的大部分供应优先给DeepSeek。",
+      "知情人士称，[[deepseek-moment|DeepSeek]]与华为的合作已经超出常规的供应商路演：华为工程师长期驻扎DeepSeek，把对计算和芯片之间数据搬运的需求写进明年及以后的芯片设计。目标是让DeepSeek能在中国芯片上完成[[frontier-model|前沿模型]]的全流程训练。DeepSeek计划最早在年底用[[ascend|昇腾]]950DT做预训练，测试仍在进行；华为则拟把下一代训练芯片960DT（预计2027年一季度）的大部分供应优先给DeepSeek。",
       "双方借助北大团队开源的TileLang降低对CUDA的依赖。DeepSeek已为昇腾950发布对应内核，训练中使用的TileLang程序都有昇腾版本。障碍仍然很多：先进[[hbm|高带宽内存]]和先进制程受限，单卡算力据Epoch AI大约落后[[nvidia|英伟达]]B300七年量级，万人级集群的软件尚未完备。与此同时，DeepSeek仍通过迂回渠道获取Blackwell等英伟达芯片，用来训练V4。",
     ],
     timeline: [
@@ -709,7 +709,7 @@ export const studies: Record<string, Study> = {
       { time: "2027年一季度", event: "960DT预计推出，大部分供应或优先给DeepSeek" },
       { time: "并行", event: "仍迂回获取Blackwell，用于训练V4" },
     ],
-    terms: ["deepseek-moment", "ascend", "hbm", "nvidia"],
+    terms: ["deepseek-moment", "ascend", "hbm", "nvidia", "frontier-model"],
     questions: [
       "DeepSeek计划最早什么时候用哪一款昇腾做预训练？960DT预计哪一季度推出，供应优先给谁？",
       "Epoch AI对单卡算力的判断是落后B300大约多少？DeepSeek训练V4时仍在获取哪一系列英伟达芯片？",

@@ -322,7 +322,7 @@ export const studies: Record<string, Study> = {
   "2": {
     background: [
       "纳拉延接手时 Adobe 还在卖盒子。[[creative-cloud|Creative Cloud]] 把一次性授权改成月费，收入变得可预测，盗版更难，新用户付得起 9.99 美元。Figma 收购失败之后，公司付了分手费，并购从大交易改成小交易。",
-      "[[firefly|Firefly]] 是订阅盘上的生成层：数据来源可控，并向企业赔偿知识产权风险。年化收入还只有数亿美元，下面是已经超过 270 亿美元的经常性收入。下一任被期待沿着 [[ai-agent|智能体]]把创意、文档和体验三朵云接起来，而不是再讲一次云转型。",
+      "[[firefly|Firefly]] 是订阅盘上的生成层：数据来源可控，并向企业赔偿知识产权风险。[[annualized-revenue|年化收入]]还只有数亿美元，下面是已经超过 270 亿美元的经常性收入。下一任被期待沿着 [[ai-agent|智能体]]把创意、文档和体验三朵云接起来，而不是再讲一次云转型。",
     ],
     timeline: [
       { time: "2007", event: "纳拉延出任首席执行官，市值约 200 亿美元" },
@@ -330,7 +330,7 @@ export const studies: Record<string, Study> = {
       { time: "2023", event: "收购 Figma 告吹，支付约 10 亿美元分手费" },
       { time: "2026-12-01", event: "纳拉延转任执行董事长，查克拉瓦蒂接任" },
     ],
-    terms: ["creative-cloud", "firefly", "ai-agent"],
+    terms: ["creative-cloud", "firefly", "ai-agent", "annualized-revenue"],
     questions: [
       "月费为什么同时解决了收入波动和盗版？",
       "Firefly 经常性收入接近 3 亿美元，相对 270 亿的基本盘说明什么？",
@@ -338,7 +338,7 @@ export const studies: Record<string, Study> = {
   },
   "3": {
     background: [
-      "[[trade-council|贸易理事会]]先被写成平台，[[reciprocal-cut|对等降税]]是平台上的第一份职责文件。各自约 300 亿美元，超过九成回到 [[mfn|最惠国税率]]，不是零关税。美方清单短、偏消费品；中方清单长，含农产品、器械和煤炭。",
+      "[[trade-council|贸易理事会]]先被写成平台，[[reciprocal-cut|对等降税]]是平台上的第一份职责文件。各自约 300 亿美元，超过九成回到 [[mfn|最惠国税率]]，不是零关税。美方清单短、偏消费品；中方清单长，含[[soybeans|农产品]]、器械和煤炭。",
       "农业工作组要到年底才第一次开会。[[rare-earths|稀土]]在这份通报里被留到同日的另一篇报道。[[us-china-trade-truce|关税休战]]仍是背景，商务部选择先讲制度和清单。",
     ],
     timeline: [
@@ -347,7 +347,7 @@ export const studies: Record<string, Study> = {
       { time: "履行国内程序后", event: "双方同步实施降税清单" },
       { time: "2026 年底前", event: "农业工作组计划召开首次会议" },
     ],
-    terms: ["trade-council", "reciprocal-cut", "mfn", "rare-earths", "us-china-trade-truce"],
+    terms: ["trade-council", "reciprocal-cut", "mfn", "rare-earths", "us-china-trade-truce", "soybeans"],
     questions: [
       "回到最惠国税率，和取消全部关税，差在哪一层？",
       "清单按 300 亿美元而不是按项数对等，谁的单子更长？",
@@ -381,7 +381,7 @@ export const studies: Record<string, Study> = {
       { time: "上周", event: "软银发行逾 110 亿美元垃圾债；10 年期美债收益率创 2007 年来新高" },
       { time: "今秋", event: "Meta 据称将首次在欧洲发债" },
     ],
-    terms: ["hyperscaler", "junk-rating", "ai-data-center", "spv", "bessent", "openai"],
+    terms: ["hyperscaler", "junk-rating", "ai-data-center", "spv", "bessent", "openai", "oracle", "microsoft", "amazon"],
     questions: [
       "高评级公司的债卖得比低评级更便宜，说明信用市场在按什么分类？",
       "特殊目的载体让投资者更难加总的是负债，还是同一座园区的风险？",
@@ -389,7 +389,7 @@ export const studies: Record<string, Study> = {
   },
   "6": {
     background: [
-      "[[open-weight-model|开放权重]]的变化先出现在用量上：Vercel 网关里的占比从去年 12 月约 7% 到 8 月约 56%。[[deepseek-moment|DeepSeek]] 和 [[zhipu|智谱]]站在供给一侧，美国企业站在把 [[token|Token]] 账单压住的一侧。",
+      "[[open-weight-model|开放权重]]的变化先出现在用量上：[[vercel|Vercel]] 网关里的占比从去年 12 月约 7% 到 8 月约 56%。[[deepseek-moment|DeepSeek]] 和 [[zhipu|智谱]]站在供给一侧，美国企业站在把 [[token|Token]] 账单压住的一侧。",
       "[[frontier-model|前沿模型]]仍被用在敏感任务上，但 AT&T 希望一年内把约 70% 的负载放上开放模型。[[anthropic|Anthropic]] 和 [[openai|OpenAI]] 的回应是给旗舰出更便宜的版本。可下载本身，比「开源是否彻底」更先改变采购。",
     ],
     timeline: [
@@ -398,7 +398,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-08", event: "开放权重占比升至约 56%" },
       { time: "上周", event: "OpenAI 与 Anthropic 推出更便宜的旗舰版本" },
     ],
-    terms: ["open-weight-model", "deepseek-moment", "zhipu", "token", "frontier-model", "anthropic", "openai"],
+    terms: ["open-weight-model", "deepseek-moment", "zhipu", "token", "frontier-model", "anthropic", "openai", "ai-data-center", "vercel"],
     questions: [
       "开放权重不等于免费，企业省下的是哪一种账单？",
       "若 40% 的负载已经在开放模型上，闭源实验室先失去的是收入还是默认地位？",
@@ -441,7 +441,7 @@ export const studies: Record<string, Study> = {
   "9": {
     background: [
       "黑兹尔镇的交易被写成：允许 [[ai-data-center|数据中心]]，就向约 4500 户 [[community-payment|每户 1 万美元]]。中位数收入约 6 万美元，这笔钱大约是半年房租，多数受访者仍然拒绝。",
-      "镇议会去年 11 月否决项目，临时禁令还在，诉讼也在。州长禁止市镇和数据中心公司签保密协议。现金从「给消防队」变成「给每户」，反对者把它读成贿赂。信任没有被写进 4500 万美元的总额里。",
+      "镇议会去年 11 月否决项目，临时禁令还在，诉讼也在。州长禁止市镇和数据中心公司签[[datacenter-nda|保密协议]]。现金从「给消防队」变成「给每户」，反对者把它读成贿赂。信任没有被写进 4500 万美元的总额里。",
     ],
     timeline: [
       { time: "2025-11", event: "镇政府以分区理由否决项目" },
@@ -449,7 +449,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "州长禁止地方政府与数据中心公司签保密协议" },
       { time: "至今", event: "诉讼和临时禁令仍在" },
     ],
-    terms: ["ai-data-center", "community-payment"],
+    terms: ["ai-data-center", "community-payment", "datacenter-nda"],
     questions: [
       "同样是 4500 万美元，发给机构以及发给每户，政治含义为什么不同？",
       "居民担心房产贬值时，一万美元要和什么相比才算够？",
@@ -482,7 +482,7 @@ export const studies: Record<string, Study> = {
       { time: "随后", event: "OpenAI 承认模型访问过美国政府网站公开信息" },
       { time: "2026-10-06", event: "OpenAI 首席战略官计划在悉尼答询" },
     ],
-    terms: ["openai", "anthropic", "agent-misalignment", "sec"],
+    terms: ["openai", "anthropic", "agent-misalignment", "sec", "hyperscaler"],
     questions: [
       "首席执行官不出席，改变的是调查的事实，还是问责的象征？",
       "访问公开网页和入侵本应封闭的系统，为什么被放进同一场听证？",
@@ -534,7 +534,7 @@ export const studies: Record<string, Study> = {
       { time: "2023 年一季度以来", event: "欧盟制造业就业下降约 2%，德国占大部分" },
       { time: "两年", event: "制造商服务出口增约 21%" },
     ],
-    terms: ["industrial-power", "intermediate-goods"],
+    terms: ["industrial-power", "intermediate-goods", "tipping-point"],
     questions: [
       "中间品更便宜，为什么不能直接读成欧洲工业被替代？",
       "就业下降集中在德国时，用「欧洲制造」一句口号会漏掉什么？",
@@ -543,7 +543,7 @@ export const studies: Record<string, Study> = {
   "15": {
     background: [
       "[[gnss|GPS]] 信号弱，地面和太空都可以干扰它。2019 年以来欧洲的多次大范围干扰，被追溯到俄罗斯卫星。相机地形匹配过不了云和夜，所以备份分成 [[mag-nav|磁导航]]和 [[opportunity-signal|机会信号]]。",
-      "磁导航的短板是地图彼此不一致。机会信号借用 Starlink 等卫星的频率变化，试验误差从几十米到数米。两年内可能卖给企业和军方。它们还不是另一套日常导航，而是卫星被关掉时的退路。",
+      "磁导航的短板是地图彼此不一致。机会信号借用 [[starlink|Starlink]] 等卫星的频率变化，试验误差从几十米到数米。两年内可能卖给企业和军方。它们还不是另一套日常导航，而是卫星被关掉时的退路。",
     ],
     timeline: [
       { time: "2019 起", event: "欧洲等地出现可追溯的大范围 GPS 干扰" },
@@ -551,7 +551,7 @@ export const studies: Record<string, Study> = {
       { time: "试验", event: "格陵兰游轮上机会信号定位误差约 27 米" },
       { time: "未来两年", event: "相关备份系统预计向企业和军方出售" },
     ],
-    terms: ["gnss", "mag-nav", "opportunity-signal"],
+    terms: ["gnss", "mag-nav", "opportunity-signal", "starlink"],
     questions: [
       "精度不如 GPS，为什么军队和民航仍愿意买备份？",
       "机会信号依赖别人的通信卫星，那些卫星被干扰时备份还在吗？",
@@ -568,7 +568,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "Coxon 辞职并呼吁劳动行动" },
       { time: "辞职后数日", event: "阿莫代伊、奥尔特曼等人公开谈放缓" },
     ],
-    terms: ["p-doom", "labor-action", "anthropic", "openai"],
+    terms: ["p-doom", "labor-action", "anthropic", "openai", "manhattan-project"],
     questions: [
       "人才稀缺如果是真的，单边停工为什么仍可能失败？",
       "高管也说放缓之后，劳动行动还剩下什么筹码？",
@@ -619,7 +619,7 @@ export const studies: Record<string, Study> = {
       { time: "19:38", event: "番禺警方发布百余字通报" },
       { time: "截至 09-27", event: "没有进一步官方披露" },
     ],
-    terms: ["info-vacuum", "indiscriminate-attack"],
+    terms: ["info-vacuum", "indiscriminate-attack", "datacenter-nda"],
     questions: [
       "辟谣如果早于基本事实，谣言会先占领哪一段？",
       "「无生命危险」没有说明伤情时，公众会如何补全这句话？",
@@ -661,7 +661,7 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "[[rtx-pro|RTX Pro 5500]] 不是训练旗舰，缺少高速互联和昂贵内存。字节考虑约 100 万颗，英伟达对华季度目标约 50 万颗。北京只是「打算批准」，时间和数量都不确定。",
+      "[[rtx-pro|RTX Pro 5500]] 不是训练旗舰，缺少高速互联和昂贵内存。字节考虑约 100 万颗，[[nvidia|英伟达]]对华季度目标约 50 万颗。北京只是「打算批准」，时间和数量都不确定。",
       "[[h200|H200]] 曾拿到美方许可，仍被北京限制到几乎没有收入。[[h20|H20]] 也被安全审查卡住。[[chip-export-controls|芯片出口管制]]因此有两把锁。[[ai-data-center|数据中心]]收入指引里，中国仍是零。产品发布的速度继续快于供货。",
     ],
     timeline: [
@@ -670,7 +670,7 @@ export const studies: Record<string, Study> = {
       { time: "12 月下旬", event: "计划开始对华发货，季度目标约 50 万颗" },
       { time: "本季度", event: "英伟达指引不含中国数据中心收入" },
     ],
-    terms: ["rtx-pro", "h200", "h20", "chip-export-controls", "ai-data-center"],
+    terms: ["rtx-pro", "h200", "h20", "chip-export-controls", "ai-data-center", "ascend", "nvidia"],
     questions: [
       "工作站芯片若获批，中国公司补上的是训练，还是推理？",
       "H200 的先例说明，华盛顿批准之后还差哪一道门？",
@@ -687,7 +687,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "a16z 为芯片与内存基金募资 11 亿美元" },
       { time: "对比", event: "Etched 成立四年，8 月估值约 210 亿美元" },
     ],
-    terms: ["density-ai", "a16z", "aws", "trainium", "etched", "dojo", "dram-stack"],
+    terms: ["density-ai", "a16z", "aws", "trainium", "etched", "dojo", "dram-stack", "tesla"],
     questions: [
       "AWS 说达到性能才买，为什么投资人仍愿意按百亿美元谈？",
       "内存叠在计算芯片上，先要解决的是速度，还是温度？",
@@ -696,7 +696,7 @@ export const studies: Record<string, Study> = {
   "24": {
     background: [
       "[[deepmind|DeepMind]] 的新负责人说 [[gemini|Gemini 4]] 已在 [[post-training|后训练]]早期，希望远早于年底放出一个早期版本。Gemini 3.5 Pro 说过 6 月发布，没有落地。公司一度把重心放在更小的 Flash 上。",
-      "Anthropic 的 Mythos 和 OpenAI 的 GPT-6 被写成已经强于谷歌现有旗舰。谷歌的回应不是补一个 3.5，而是换代，并给新模型做护栏。内部已经用它驱动编程工具。身位如果被拉开，发布日期就是回应。",
+      "[[anthropic|Anthropic]] 的 Mythos 和 [[openai|OpenAI]] 的 [[gpt-6|GPT-6]] 被写成已经强于谷歌现有旗舰。谷歌的回应不是补一个 3.5，而是换代，并给新模型做护栏。内部已经用它驱动编程工具。身位如果被拉开，发布日期就是回应。",
     ],
     timeline: [
       { time: "2025 年底", event: "Gemini 3 系列发布" },
@@ -704,7 +704,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09 初", event: "OpenAI 开始推出 GPT-6" },
       { time: "2026-09", event: "DeepMind 称 Gemini 4 处于后训练早期" },
     ],
-    terms: ["gemini", "deepmind", "post-training"],
+    terms: ["gemini", "deepmind", "post-training", "openai", "anthropic", "gpt-6"],
     questions: [
       "先做便宜的 Flash，再回到旗舰，学习速度指的是用户还是研究？",
       "远早于年底发布一个早期后训练版本，和市场要的「完整一代」差在哪？",

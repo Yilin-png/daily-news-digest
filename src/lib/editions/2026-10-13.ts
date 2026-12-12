@@ -332,7 +332,7 @@ export const studies: Record<string, Study> = {
   },
   "2": {
     background: [
-      "9月30日，国能、国开能源、华润、华能、中广核、华电、国电投等9家央企在广西的售电分公司联名上书，称全年售电行业将预亏50亿元。这是年内第二次：4月14日多家民营售电公司已称行业走到生死临界点。2026年广西所有售电公司全年陷入亏损，1–8月行业亏损超20亿元，9月单月亏损超10亿元，头部单个公司年亏损超10亿元、约为注册资本近5倍。",
+      "9月30日，国能、国开能源、华润、华能、中广核、华电、国电投等9家央企在广西的售电分公司联名上书，称全年售电行业将预亏50亿元。这是年内第二次：4月14日多家民营售电公司已称行业走到生死[[tipping-point|临界点]]。2026年广西所有售电公司全年陷入亏损，1–8月行业亏损超20亿元，9月单月亏损超10亿元，头部单个公司年亏损超10亿元、约为注册资本近5倍。",
       "亏损来自批零倒挂。2025年底与用户签约时，售电公司与上游中长期签约均价0.337元/千瓦时，与下游一口价签约均价仅0.26元/千瓦时。公司预判全年现货均价约0.16元，但2026年2月底[[iran-war|美伊战事]]推高国际一次能源价格，5月底山西矿难后煤炭产量同比下滑；4月日前现货均价达0.368元、9月飙至0.395元。9家央企售电公司市场份额约70%，一口价低至0.23–0.24元。广西曾把利润上限设为0.008元/千瓦时，4月第一次上书后取消上限。",
     ],
     timeline: [
@@ -344,7 +344,7 @@ export const studies: Record<string, Study> = {
       { time: "9月", event: "单月亏损超10亿元；日前现货均价0.395元" },
       { time: "9月30日", event: "9家央企售电分公司联名上书，预亏50亿元" },
     ],
-    terms: ["iran-war"],
+    terms: ["iran-war", "tipping-point"],
     questions: [
       "上游中长期签约均价和下游一口价签约均价各是多少？预判的全年现货均价是多少，4月和9月的日前现货均价实际到了多少？",
       "9家央企售电公司的市场份额大约是多少？一口价低到什么区间，它们为什么可以在售电亏损时仍于集团层面盈利？",
@@ -370,7 +370,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "2026年10月8日，[[openai|OpenAI]]向投资者披露截至9月底[[annualized-revenue|年化营收]]约500亿美元，低于市场流传的约700亿美元，触发科技股抛售。差异来自口径：此前部分投资者为与Anthropic比较，把云合作伙伴毛收入纳入；OpenAI采用净收入口径。第三季度年化营收增长率仍达77%，企业业务更达107%。[[nvidia|英伟达]]跌约3%，甲骨文跌逾5%，CoreWeave等云算力公司跌幅近8%；纳斯达克跌约1.25%–1.4%。",
+      "2026年10月8日，[[openai|OpenAI]]向投资者披露截至9月底[[annualized-revenue|年化营收]]约500亿美元，低于市场流传的约700亿美元，触发科技股抛售。差异来自口径：此前部分投资者为与[[anthropic|Anthropic]]比较，把云合作伙伴毛收入纳入；OpenAI采用净收入口径。第三季度年化营收增长率仍达77%，企业业务更达107%。[[nvidia|英伟达]]跌约3%，[[oracle|甲骨文]]跌逾5%，[[coreweave|CoreWeave]]等云算力公司跌幅近8%；纳斯达克跌约1.25%–1.4%。",
       "30年期国债拍卖需求强劲，10年期收益率自高点回落数个基点；CCC级债券收益率上行，投资级相对稳定。AI与科技相关权重约占标普近半数。布伦特原油创阶段新高，2027年12月远期合约亦刷新高点；[[copper-demand|铜价]]同步改善。标普在7700–7800点附近看跌期权支撑显现。作者周子衡的结论是：这是预期与口径差异引发的流动性冲击，增长本身并未消失，但市场对AI变现速度的容忍度已经降低。",
     ],
     timeline: [
@@ -379,7 +379,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年10月8日", event: "科技股抛售；纳斯达克跌约1.25%–1.4%" },
       { time: "同日债市", event: "30年期国债拍卖需求强劲，10年期收益率回落数个基点" },
     ],
-    terms: ["openai", "annualized-revenue", "nvidia", "copper-demand"],
+    terms: ["openai", "annualized-revenue", "nvidia", "copper-demand", "anthropic", "aws", "oracle", "coreweave"],
     questions: [
       "OpenAI披露的年化营收和市场流传数字各约多少？口径差别是什么，第三季度年化营收增长率和企业业务增长率各是多少？",
       "闪崩当天英伟达、甲骨文和云算力公司大约跌了多少？作者把这次下跌定性成基本面恶化，还是口径差异带来的流动性冲击？",
@@ -395,7 +395,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年", event: "美国《AI行动计划》把AI写成战略能力" },
       { time: "2026年9月29日", event: "第14434号行政命令要求官方表述改用超级智能" },
     ],
-    terms: ["superintelligence", "agi", "chip-export-controls", "ai-narrative"],
+    terms: ["superintelligence", "agi", "chip-export-controls", "ai-narrative", "ai-data-center"],
     questions: [
       "第14434号行政命令要求用哪个词替换人工智能的官方表述？中国官方通常如何区分AI、通用人工智能和超级智能？",
       "作者列出的四股推动力量是什么？他把最大风险放在超级智能本身，还是放在各国相信突破即将出现？",
@@ -531,7 +531,7 @@ export const studies: Record<string, Study> = {
       { time: "声明之后", event: "28位菲尔兹奖得主的声明获逾8000名研究者背书" },
       { time: "10月6日", event: "释放719篇论文，覆盖至少372个开放问题" },
     ],
-    terms: ["openai", "navier-stokes", "millennium-prize"],
+    terms: ["openai", "navier-stokes", "millennium-prize", "anthropic"],
     questions: [
       "OpenAI称用多少小时解决纳维－斯托克斯问题？10月6日释放了多少篇论文、覆盖至少多少个开放问题？",
       "《自然》那项对4130万篇论文的分析里，主题范围和科学家彼此参与度分别变化了多少？谷歌调查中，认为人工智能让自己能做更投机工作的比例是多少？",
@@ -572,7 +572,7 @@ export const studies: Record<string, Study> = {
   },
   "16": {
     background: [
-      "密歇根州民主党参议员提名人、医生阿卜杜勒·埃尔－萨耶德周二呼吁禁止[[superintelligence|超级智能]]，设立内阁级机构监管人工智能，并禁止用人工智能开发更复杂模型的递归自我改进。他把这称为时代的[[p-doom|生存危机]]。在《纽约时报》与[[times-siena|锡耶纳大学]]近期民调中，就“谁更擅长处理人工智能数据中心”，他领先共和党对手迈克·罗杰斯11个百分点。",
+      "密歇根州民主党参议员提名人、医生阿卜杜勒·埃尔－萨耶德周二呼吁禁止[[superintelligence|超级智能]]，设立内阁级机构监管人工智能，并禁止用人工智能开发更复杂模型的[[recursive-self-improvement|递归自我改进]]。他把这称为时代的[[p-doom|生存危机]]。在《纽约时报》与[[times-siena|锡耶纳大学]]近期民调中，就“谁更擅长处理人工智能[[ai-data-center|数据中心]]”，他领先共和党对手迈克·罗杰斯11个百分点。",
       "罗杰斯曾警告人工智能构成国家安全威胁，并誓言把监管列为优先，但尚未发布人工智能政策平台。约一个月前，研究者警告技术或构成潜在生存威胁；[[anthropic|Anthropic]]首席执行官达里奥·阿莫代伊称担心人工智能或在明年内接管互联网。埃尔－萨耶德追随伯尼·桑德斯，后者亦呼吁暂停发展并禁止超级智能。民调显示选民对哪一党更有能力应对人工智能意见分裂。",
     ],
     timeline: [
@@ -580,7 +580,7 @@ export const studies: Record<string, Study> = {
       { time: "本周末", event: "桑德斯与特洛伊·杰克逊同台，把人工智能监管放进演讲" },
       { time: "周二", event: "埃尔－萨耶德发布禁止超级智能与递归自我改进的政纲" },
     ],
-    terms: ["superintelligence", "p-doom", "times-siena", "anthropic"],
+    terms: ["superintelligence", "p-doom", "times-siena", "anthropic", "ai-data-center", "recursive-self-improvement"],
     questions: [
       "埃尔－萨耶德呼吁禁止的两件事是什么？在数据中心问题上，他领先罗杰斯多少个百分点？",
       "阿莫代伊的警告具体是什么时间尺度？罗杰斯有没有已经发布人工智能政策平台？",
@@ -654,7 +654,7 @@ export const studies: Record<string, Study> = {
       { time: "2024年", event: "《Kairos》获国际布克奖" },
       { time: "今年9月", event: "亚洲之行，末站香港" },
     ],
-    terms: [],
+    terms: ["tipping-point"],
     questions: [
       "《Kairos》获得的是哪一年的什么奖？卡塔琳娜和汉斯相遇时各多大，故事设在哪一年？",
       "汉斯原型的档案揭示了什么身份？艾彭碧把这个事实放在书的什么位置？朔伊布勒如何描述两德统一？",
@@ -681,7 +681,7 @@ export const studies: Record<string, Study> = {
   "22": {
     background: [
       "[[saas-apocalypse|SaaS末日]]并没有把Workday彻底换掉，但[[ai-agent|人工智能代理]]已在挤压增长。部分客户用[[anthropic|Anthropic]]、[[microsoft|微软]]等外部代理直接拉取雇佣与财务数据，不再打开Workday。与超过2000家客户合作的五位顾问称，许多已付费购买Workday自有人工智能的客户并未经常使用。NinjaOne优先用Anthropic自建代理，从Workday、Salesforce拉取数据。顾问Raphaëlle D’Ornano认为发薪、报税、审计这些记录系统难以被跳过，记录之上的分析层仍可能被掏空。",
-      "一家服务逾400家北美客户的咨询公司称，约一半客户签署了含按用量计费人工智能功能的新协议，真正活跃使用的仅约10%–20%；这400多家客户中尚无人使用3月上线的Sana Enterprise。Workday自今年5月至明年2月豁免API超额费用。公司称7月财季使用自有人工智能代理的客户环比增35%，达约5500家（总客户约11500）。8月称人工智能代理与Sana年化收入有望达6亿美元，但整体营收增速已放缓至7月财季12.8%，华尔街预期2027年1月财季进一步降至约9.7%。市值约450亿美元。联合创始人David Duffield与首席执行官Aneel Bhusri合计持有约69%投票权。2月裁约400人，上月末再裁约500人（约2.5%员工）。",
+      "一家服务逾400家北美客户的咨询公司称，约一半客户签署了含按用量计费人工智能功能的新协议，真正活跃使用的仅约10%–20%；这400多家客户中尚无人使用3月上线的Sana Enterprise。Workday自今年5月至明年2月豁免API超额费用。公司称7月财季使用自有人工智能代理的客户环比增35%，达约5500家（总客户约11500）。8月称人工智能代理与Sana[[annualized-revenue|年化收入]]有望达6亿美元，但整体营收增速已放缓至7月财季12.8%，华尔街预期2027年1月财季进一步降至约9.7%。市值约450亿美元。联合创始人David Duffield与首席执行官Aneel Bhusri合计持有约69%投票权。2月裁约400人，上月末再裁约500人（约2.5%员工）。",
     ],
     timeline: [
       { time: "3月", event: "Sana Enterprise上线；400多家样本客户中尚无人使用" },
@@ -690,7 +690,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "人工智能代理与Sana年化收入有望达6亿美元；曾有银湖考虑私有化的报道" },
       { time: "2月 / 上月末", event: "先后裁约400人和约500人" },
     ],
-    terms: ["saas-apocalypse", "ai-agent", "anthropic", "microsoft"],
+    terms: ["saas-apocalypse", "ai-agent", "anthropic", "microsoft", "openai", "annualized-revenue", "copilot"],
     questions: [
       "那家咨询公司的客户里，签署用量计费人工智能协议的大约一半中，真正活跃使用的比例是多少？Sana Enterprise在这400多家客户中的使用情况如何？",
       "7月财季使用自有代理的客户约多少家，总客户约多少？营收增速是多少，华尔街对2027年1月财季的预期是多少？两位创始人合计投票权约多少？",
@@ -698,8 +698,8 @@ export const studies: Record<string, Study> = {
   },
   "23": {
     background: [
-      "[[microsoft|微软]]与Meta正推动员工少用[[anthropic|Anthropic]]的Claude。微软高管今年早些时候预计内部使用Anthropic技术的年支出至少10亿美元，此后因要求员工少用Claude、更多用微软自研人工智能，该预期已下调逾三分之一。云与人工智能事业群逾6万人的单人月度人工智能预算，由约10万美元降至多数情况下约1万美元。Azure云负责人Scott Guthrie和开发者工具负责人Jay Parikh要求优先非Anthropic模型；经GitHub [[copilot|Copilot]]的“auto”模式多数默认走OpenAI。",
-      "Meta的[[coding-agent|Claude Code]]内部用户近期约3万人，早些时候约6万人。8月起对外测试的Muse Code近期有逾6000名员工使用，仅限内部的MetaCode逾3万用户。面向消费者的[[muse|Muse]]在开发阶段曾用Claude，上月正式产品已改用自有模型。近28天Meta在Claude Code上支出仍超1.05亿美元。管理层6月承诺用预算、[[token|token]]限额和监控仪表盘加强管控。微软向客户提供Copilot功能时向Anthropic的采购年化曾至少约20亿美元，客户侧支出上升大体抵消了内部削减。Anthropic据报7月年化收入已超650亿美元；去年近四分之一收入依赖这两大客户。",
+      "[[microsoft|微软]]与Meta正推动员工少用[[anthropic|Anthropic]]的Claude。微软高管今年早些时候预计内部使用Anthropic技术的年支出至少10亿美元，此后因要求员工少用Claude、更多用微软自研人工智能，该预期已下调逾三分之一。云与人工智能事业群逾6万人的单人月度人工智能预算，由约10万美元降至多数情况下约1万美元。Azure云负责人Scott Guthrie和开发者工具负责人Jay Parikh要求优先非Anthropic模型；经GitHub [[copilot|Copilot]]的“auto”模式多数默认走[[openai|OpenAI]]。",
+      "Meta的[[coding-agent|Claude Code]]内部用户近期约3万人，早些时候约6万人。8月起对外测试的Muse Code近期有逾6000名员工使用，仅限内部的MetaCode逾3万用户。面向消费者的[[muse|Muse]]在开发阶段曾用Claude，上月正式产品已改用自有模型。近28天Meta在Claude Code上支出仍超1.05亿美元。管理层6月承诺用预算、[[token|token]]限额和监控仪表盘加强管控。微软向客户提供Copilot功能时向Anthropic的采购年化曾至少约20亿美元，客户侧支出上升大体抵消了内部削减。Anthropic据报7月[[annualized-revenue|年化收入]]已超650亿美元；去年近四分之一收入依赖这两大客户。",
     ],
     timeline: [
       { time: "今年早些时候", event: "微软内部Anthropic支出预期至少10亿美元；Meta的Claude Code用户约6万" },
@@ -709,7 +709,7 @@ export const studies: Record<string, Study> = {
       { time: "7月", event: "Anthropic据报年化收入已超650亿美元" },
       { time: "近28天", event: "Meta在Claude Code上支出仍超1.05亿美元" },
     ],
-    terms: ["microsoft", "anthropic", "copilot", "coding-agent", "muse", "token"],
+    terms: ["microsoft", "anthropic", "copilot", "coding-agent", "muse", "token", "openai", "annualized-revenue", "nvidia"],
     questions: [
       "微软内部Anthropic年支出预期从至少多少下调了多少？云与人工智能事业群的单人月度预算从大约多少降到多少？",
       "Meta的Claude Code用户从大约多少降到多少？Muse Code和MetaCode的用户大约各是多少？近28天Claude Code支出仍超多少？",
@@ -717,8 +717,8 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "前白宫人工智能顾问斯里兰·克里希南（Sriram Krishnan）6月离任后，正筹备一只聚焦人工智能的风险投资基金，目标募资约5亿美元，投资成长期与后期公司。他将担任唯一普通合伙人。基金侧重推进美国技术领导力的美国人工智能企业，优先国家安全与网络安全。基金仍处成形阶段，一人称计划今年底前开始投资。他此前任职微软、Twitter，后任[[a16z|Andreessen Horowitz]]普通合伙人并参与开设伦敦办公室；在白宫隶属David Sacks，参与推动2025年7月发布的人工智能行动计划。",
-      "Sacks 3月离任后，其Craft Ventures正筹备约10亿美元新基金。科技政策办公室的Sihao Huang近日加盟[[anthropic|Anthropic]]负责前沿算力战略，国家网络主任办公室顾问Thomas Lind加入[[openai|OpenAI]]国家安全团队。克里希南2021年加入a16z，曾参与该机构对Twitter的4亿美元投资。Anthropic 4月公布Mythos模型后，财政部长Scott Bessent等因人工智能网络能力介入，白宫转向部署前自愿测试框架，克里希南在此政策再定位中离任。",
+      "前白宫人工智能顾问斯里兰·克里希南（Sriram Krishnan）6月离任后，正筹备一只聚焦人工智能的风险投资基金，目标募资约5亿美元，投资成长期与后期公司。他将担任唯一普通合伙人。基金侧重推进美国技术领导力的美国人工智能企业，优先国家安全与网络安全。基金仍处成形阶段，一人称计划今年底前开始投资。他此前任职[[microsoft|微软]]、Twitter，后任[[a16z|Andreessen Horowitz]]普通合伙人并参与开设伦敦办公室；在白宫隶属David Sacks，参与推动2025年7月发布的人工智能行动计划。",
+      "Sacks 3月离任后，其Craft Ventures正筹备约10亿美元新基金。科技政策办公室的Sihao Huang近日加盟[[anthropic|Anthropic]]负责前沿算力战略，国家网络主任办公室顾问Thomas Lind加入[[openai|OpenAI]]国家安全团队。克里希南2021年加入a16z，曾参与该机构对Twitter的4亿美元投资。Anthropic 4月公布Mythos模型后，财政部长Scott [[bessent|Bessent]]等因人工智能网络能力介入，白宫转向部署前[[voluntary-commitments|自愿测试框架]]，克里希南在此政策再定位中离任。",
     ],
     timeline: [
       { time: "2007年 / 2016年", event: "自印度移民；2016年入籍" },
@@ -729,7 +729,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年4月", event: "Anthropic公布Mythos后，白宫转向部署前自愿测试" },
       { time: "2026年6月", event: "克里希南离任，随后筹备约5亿美元基金" },
     ],
-    terms: ["a16z", "anthropic", "openai"],
+    terms: ["a16z", "anthropic", "openai", "bessent", "ai-data-center", "voluntary-commitments", "microsoft"],
     questions: [
       "这只基金的目标规模是多少？克里希南在基金里担任什么角色，优先投哪两类公司？",
       "他在a16z参与的Twitter投资是多少？Sacks离任后Craft Ventures在筹备多大规模的新基金？Mythos公布之后，白宫的监管框架转向了什么？",

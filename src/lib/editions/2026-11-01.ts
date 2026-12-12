@@ -372,6 +372,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "ai-agent",
       "stablecoin",
+      "openai",
     ],
     questions: [
       "Visa 2026财年净营收和同比增速是多少？四季度支付总交易量是多少？",
@@ -457,6 +458,7 @@ export const studies: Record<string, Study> = {
       "hormuz",
       "patriot",
       "tomahawk",
+      "ai-data-center",
     ],
     questions: [
       "开战以来美军损失或受损飞机多少架、死亡多少人？爱国者拦截弹库存从战前多少枚降到多少？",
@@ -618,6 +620,7 @@ export const studies: Record<string, Study> = {
       "spacex",
       "wealth-tax",
       "tesla",
+      "sec",
     ],
     questions: [
       "Anthropic创始人团队合计维持多少投票权？扎克伯格若出售有投票权股份偿税，投票权或从多少降到多少？",
@@ -627,7 +630,7 @@ export const studies: Record<string, Study> = {
   9: {
     background: [
       "科技股权重高的纳斯达克周五跌2.9%，录得自2025年3月以来最差单月表现。为[[ai-data-center|数据中心]]与芯片采购融资的贷款人要求更高收益率；[[coreweave|CoreWeave]]等举债的[[neocloud|新云]]公司股价与债价暴跌。与CoreWeave挂钩的看跌期权本月升至有记录以来最高。最受欢迎的押注包括2028年到期、若股价跌至35美元即赔付的合约，而该股本周约在55美元附近。",
-      "据Solve，过去一个月对亚马逊、Alphabet、微软、Meta与[[oracle|甲骨文]]等[[hyperscaler|超大规模云厂商]]债务违约的保护成本升至可追溯至2021年以来最高，甲骨文CDS利差扩大超过1个百分点。[[nvidia|英伟达]]B300芯片时租价今年已飙升约56%至每小时7.56美元。Jump例如可约定价格跌至每小时4美元时买入。预测市场[[kalshi|Kalshi]]上已有关于新罕布什尔、密歇根、缅因等州2028年前是否叫停新建数据中心的薄量交易。",
+      "据Solve，过去一个月对[[amazon|亚马逊]]、Alphabet、[[microsoft|微软]]、Meta与[[oracle|甲骨文]]等[[hyperscaler|超大规模云厂商]]债务违约的保护成本升至可追溯至2021年以来最高，甲骨文CDS利差扩大超过1个百分点。[[nvidia|英伟达]]B300芯片时租价今年已飙升约56%至每小时7.56美元。Jump例如可约定价格跌至每小时4美元时买入。[[prediction-market|预测市场]][[kalshi|Kalshi]]上已有关于新罕布什尔、密歇根、缅因等州2028年前是否叫停新建数据中心的薄量交易。",
     ],
     timeline: [
       {
@@ -663,6 +666,9 @@ export const studies: Record<string, Study> = {
       "hyperscaler",
       "nvidia",
       "kalshi",
+      "microsoft",
+      "amazon",
+      "prediction-market",
     ],
     questions: [
       "纳斯达克周五跌了多少？CoreWeave本周大约在什么价位，2028年看跌期权的行权价是多少美元？",
@@ -671,7 +677,7 @@ export const studies: Record<string, Study> = {
   },
   10: {
     background: [
-      "民调与预测市场目前显示，共和党大概率失去众议院控制权，参议院结果更不确定。民主党横扫或加强对人工智能产业与[[ai-data-center|数据中心]]建设的审视；共和党守住则政策延续性更强。Rayliant的菲利普·伍尔称，若下周民主党横扫，相关担忧可能再掀人工智能股回调。Lombard Odier指出，分裂政府可通过抑制财政扩张、压低美债收益率，间接支撑股市。",
+      "民调与[[prediction-market|预测市场]]目前显示，共和党大概率失去众议院控制权，参议院结果更不确定。民主党横扫或加强对人工智能产业与[[ai-data-center|数据中心]]建设的审视；共和党守住则政策延续性更强。Rayliant的菲利普·伍尔称，若下周民主党横扫，相关担忧可能再掀人工智能股回调。Lombard Odier指出，分裂政府可通过抑制财政扩张、压低美债收益率，间接支撑股市。",
       "观察标的包括台积电、三星电子、SK海力士、鸿海、广达、爱德万测试、台达电。对中国[[clean-investment|清洁能源]]与电动车，伍尔认为民主党横扫或改善[[catl|宁德时代]]、[[byd|比亚迪]]、阳光电源、隆基绿能、晶科能源的情绪。名古屋资本的村松一之称，特朗普暗示选后美军可能恢复对伊朗打击，油价或再冲至每桶120美元。西太平洋银行的弗拉努洛维奇称，民主党横扫下美元近期涨势或逆转。",
     ],
     timeline: [
@@ -701,6 +707,7 @@ export const studies: Record<string, Study> = {
       "clean-investment",
       "catl",
       "byd",
+      "prediction-market",
     ],
     questions: [
       "民调与预测市场目前认为共和党更可能失去哪一院？村松警告油价或再冲到每桶多少美元？",
@@ -976,8 +983,8 @@ export const studies: Record<string, Study> = {
   },
   18: {
     background: [
-      "中期选战收官阶段，共和党把叙事放在保卫芝士蛋糕工厂：奥巴马调侃特朗普整修白宫“像萨达姆开了家芝士蛋糕工厂”后，财长斯科特·贝森特在该店午餐后受访。作者认为，谁代表亿万富翁已经清楚：全球首富马斯克几乎单枪匹马资助得州参议员候选人肯·帕克斯顿。与此同时，民主党人把矛头对准超富和[[ai-data-center|数据中心]]。两年前遭加密货币资金助攻落败的谢罗德·布朗，或因这股怒火而有望在俄亥俄翻盘。",
-      "2024年，特朗普在低收入选民中扩张，哈里斯赢得年入超20万美元群体。选后Navigator民调中，56%摇摆选区受访者认为民主党不关照劳动者。《纽约时报》与锡耶纳9月民调中，认为共和党更“精英主义”的高出10个百分点。全国共和党参院委员会内部备忘录称，数据中心是整个选举周期的“潜伏议题”。罗布·弗莱厄蒂的超级PAC Tomorrow Together委托民调显示，宾州第八选区对数据中心强烈反感达51%、强烈好感仅5%。",
+      "中期选战收官阶段，共和党把叙事放在保卫芝士蛋糕工厂：奥巴马调侃特朗普整修白宫“像萨达姆开了家芝士蛋糕工厂”后，财长[[bessent|斯科特·贝森特]]在该店午餐后受访。作者认为，谁代表亿万富翁已经清楚：全球首富马斯克几乎单枪匹马资助得州参议员候选人[[paxton|肯·帕克斯顿]]。与此同时，民主党人把矛头对准超富和[[ai-data-center|数据中心]]。两年前遭加密货币资金助攻落败的谢罗德·布朗，或因这股怒火而有望在俄亥俄翻盘。",
+      "2024年，特朗普在低收入选民中扩张，哈里斯赢得年入超20万美元群体。选后Navigator民调中，56%摇摆选区受访者认为民主党不关照劳动者。《纽约时报》与[[times-siena|锡耶纳]]9月民调中，认为共和党更“精英主义”的高出10个百分点。全国共和党参院委员会内部备忘录称，数据中心是整个选举周期的“潜伏议题”。罗布·弗莱厄蒂的超级PAC Tomorrow Together委托民调显示，宾州第八选区对数据中心强烈反感达51%、强烈好感仅5%。",
     ],
     timeline: [
       {
@@ -1007,6 +1014,11 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "ai-data-center",
+      "bessent",
+      "superintelligence",
+      "times-siena",
+      "talarico",
+      "paxton",
     ],
     questions: [
       "9月民调里，认为共和党更“精英主义”的领先多少个百分点？Navigator民调中认为民主党不关照劳动者的比例是多少？",
@@ -1206,6 +1218,7 @@ export const studies: Record<string, Study> = {
       "vera-rubin",
       "gigawatt",
       "residual-insurance",
+      "coreweave",
     ],
     questions: [
       "Monarch首栋机房的功率和合约金额分别是多少？按1吉瓦外壳120亿美元估算，信贷支持规模料超多少亿美元？",
@@ -1214,8 +1227,8 @@ export const studies: Record<string, Study> = {
   },
   24: {
     background: [
-      "成立仅两年的Crosby周四递交意向书，拟收购突然决定清盘的Weil, Gotshal & Manges的部分资产，包括内部数据、商标与品牌，并希望聘用该所约1200名律师中的一部分。Weil以高风险并购、破产与诉讼著称，曾处理2008年雷曼兄弟破产、微软2023年收购动视暴雪的反垄断辩护，并代表苹果起诉[[openai|OpenAI]]。尽管仍在盈利，合伙人接连出走，9月Michael Aiello团队转投Cravath为高峰。据《华尔街日报》，Weil已聘Davis Polk协助重组。",
-      "律所握有并购协议等合同在不同谈判阶段的模板，可供Crosby定制或微调模型。该公司智能体由OpenAI、[[anthropic|Anthropic]]与谷歌的模型驱动。Crosby去年入选《The Information》“50家最有前途初创公司”，已从Lux Capital、Index Ventures、红杉资本与Bain Capital Ventures等融资逾8000万美元，最近一轮估值4亿美元，现有逾50名律师审校人工智能辅助成果。谷歌以及Mercor、Micro1近几个月曾竞购破产航司Spirit Airlines的内部业务数据与软件代码。",
+      "成立仅两年的Crosby周四递交意向书，拟收购突然决定清盘的Weil, Gotshal & Manges的部分资产，包括内部数据、商标与品牌，并希望聘用该所约1200名律师中的一部分。Weil以高风险并购、破产与诉讼著称，曾处理2008年雷曼兄弟破产、[[microsoft|微软]]2023年收购动视暴雪的[[antitrust|反垄断]]辩护，并代表苹果起诉[[openai|OpenAI]]。尽管仍在盈利，合伙人接连出走，9月Michael Aiello团队转投Cravath为高峰。据《华尔街日报》，Weil已聘Davis Polk协助重组。",
+      "律所握有并购协议等合同在不同谈判阶段的模板，可供Crosby定制或微调模型。该公司[[ai-agent|智能体]]由OpenAI、[[anthropic|Anthropic]]与谷歌的模型驱动。Crosby去年入选《The Information》“50家最有前途初创公司”，已从Lux Capital、Index Ventures、红杉资本与Bain Capital Ventures等融资逾8000万美元，最近一轮估值4亿美元，现有逾50名律师审校人工智能辅助成果。谷歌以及Mercor、Micro1近几个月曾竞购破产航司Spirit Airlines的内部业务数据与软件代码。",
     ],
     timeline: [
       {
@@ -1246,6 +1259,9 @@ export const studies: Record<string, Study> = {
     terms: [
       "openai",
       "anthropic",
+      "ai-agent",
+      "antitrust",
+      "microsoft",
     ],
     questions: [
       "Weil大约有多少名律师？Crosby累计融资超过多少万美元，最近一轮估值是多少亿美元？",

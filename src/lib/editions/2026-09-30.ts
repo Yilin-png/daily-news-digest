@@ -312,7 +312,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-29", event: "亚洲愿景论坛创新峰会在新加坡开幕" },
       { time: "2026-09-30", event: "Chang、从永俭、张影、谭世博讨论转化" },
     ],
-    terms: ["synthetic-biology", "dbtl"],
+    terms: ["synthetic-biology", "dbtl", "peptide"],
     questions: [
       "模型能筛出数千个分子之后，实验为什么不会变少？",
       "自己跑完链条和与化工龙头合作，差在利润还是差在能不能卖出去？",
@@ -347,7 +347,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-03", event: "Resolution 完成土地置换，获准进入勘探" },
       { time: "2026-09-09", event: "铜价触及约 6.89 美元/磅" },
     ],
-    terms: ["copper-demand", "simandou"],
+    terms: ["copper-demand", "simandou", "rare-earths"],
     questions: [
       "净零路径上的铜，为什么不能靠现有矿山加开一条产线？",
       "西芒杜的合作，改变的是股权，还是把工程能力算进工期？",
@@ -363,7 +363,7 @@ export const studies: Record<string, Study> = {
       { time: "周二", event: "特朗普与实验室和英伟达高管午餐，称他们答应与社区合作" },
       { time: "周三", event: "联盟准备公布能源成本和本地招聘等承诺" },
     ],
-    terms: ["ai-data-center", "a16z", "aiic"],
+    terms: ["ai-data-center", "a16z", "aiic", "openai", "anthropic", "microsoft", "nvidia"],
     questions: [
       "成员答应承担能源成本之后，电价还会不会进候选人的演讲？",
       "暂停一年和取消补贴，哪一个直接改变在建项目的现金流？",
@@ -439,7 +439,7 @@ export const studies: Record<string, Study> = {
   "9": {
     background: [
       "[[datacenter-nda|保密协议]]让居民在投票和听证会之前看不见用电、用水和税收条款。Raskin 的信把 [[ai-data-center|数据中心]] 从地方规划抬到国会监督。",
-      "亚马逊说已经不再与政府合作方签这种协议。公司仍需要在谈判时隐藏买家身份，以免承包商抬价。62% 的选民支持暂停，说明透明度承诺和政治时间表撞在一起：选举在 11 月，机房的电费在之后。",
+      "[[amazon|亚马逊]]说已经不再与政府合作方签这种协议。公司仍需要在谈判时隐藏买家身份，以免承包商抬价。62% 的选民支持暂停，说明透明度承诺和政治时间表撞在一起：选举在 11 月，机房的电费在之后。",
     ],
     timeline: [
       { time: "2026-08", event: "宾夕法尼亚州禁止官员签署此类协议" },
@@ -447,7 +447,7 @@ export const studies: Record<string, Study> = {
       { time: "周二", event: "Raskin 致信四家公司" },
       { time: "近期民调", event: "62% 选民支持暂停数据中心开发" },
     ],
-    terms: ["ai-data-center", "datacenter-nda"],
+    terms: ["ai-data-center", "datacenter-nda", "oracle", "amazon"],
     questions: [
       "不签保密协议之后，承包商抬价的问题怎么处理？",
       "众议院 417 比 3 通过的能源成本版本，为什么民主党仍说它太弱？",
@@ -465,7 +465,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "新 Siri 在 iPhone、iPad 和 Mac 上线" },
       { time: "2026-10-13", event: "计划发布中枢、HomePod mini 和 Apple TV" },
     ],
-    terms: ["home-hub", "siri-ai"],
+    terms: ["home-hub", "siri-ai", "amazon"],
     questions: [
       "固定在墙上的设备为什么把人脸识别做得比手机弱，还要手机来确认？",
       "HomePod 在 2018 年没有卖开，这次多出来的是屏幕，还是终于可用的助手？",
@@ -482,7 +482,7 @@ export const studies: Record<string, Study> = {
       { time: "三季度", event: "新订单同比降 2%，托管服务订单约降 15%" },
       { time: "2026-10-14", event: "战略日讨论前景" },
     ],
-    terms: ["labor-pyramid", "anthropic"],
+    terms: ["labor-pyramid", "anthropic", "iran-war"],
     questions: [
       "培训 4500 万小时之后，投资者为什么还在问人是不是太多？",
       "托管服务订单下降，被归咎于中东冲突。人工智能收入若还没加速，这两件事如何分开看？",
@@ -499,7 +499,7 @@ export const studies: Record<string, Study> = {
       { time: "2024", event: "八名前员工投诉并在加州起诉" },
       { time: "2026 夏", event: "上市募资 850 亿美元，空缺约 2500 个" },
     ],
-    terms: ["spacex", "us-person-rule", "ipo", "ai-data-center"],
+    terms: ["spacex", "us-person-rule", "ipo", "ai-data-center", "orbital-datacenter"],
     questions: [
       "只雇公民和绿卡，省下的是哪一类合规，又把哪一类候选人排除在外？",
       "软件岗薪资高于行业、工程岗低于行业，股权在这张表里补偿的是哪一边？",
@@ -517,7 +517,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-26", event: "特朗普拒绝重开海峡七天；快艇在阿曼外海被探测到" },
       { time: "2026-09-28", event: "阿美邀请中国炼厂竞标下月装船" },
     ],
-    terms: ["hormuz", "iran-war", "houthi", "diesel-export-ban"],
+    terms: ["hormuz", "iran-war", "houthi", "diesel-export-ban", "spot-brent"],
     questions: [
       "出口回到 1700 万桶/日，为什么期货价格没有回到 6 月？",
       "国有油轮过得了海峡，为什么官员仍说这种方式不能持续？",
@@ -550,7 +550,7 @@ export const studies: Record<string, Study> = {
       { time: "未来两个月", event: "乌方官员称俄计划用掉库存的无人机和弹道导弹" },
       { time: "11 月前", event: "官员预期动摇首都的努力达到峰值" },
     ],
-    terms: ["patriot", "jet-uav"],
+    terms: ["patriot", "jet-uav", "ai-data-center"],
     questions: [
       "拦截弹变少之后，廉价无人机和弹道导弹哪一种更改变日常风险？",
       "数据中心起火如果没有关掉网络，轰炸的政治效果还剩什么？",
@@ -576,7 +576,7 @@ export const studies: Record<string, Study> = {
   "17": {
     background: [
       "[[ieepa|国际紧急经济权力法]]上的全球关税已经被最高法院挡住，并触发大额退税。政府改用 [[section-301|第301条]]，一次覆盖 86 国，税率却挤在很窄的区间。",
-      "这一条本身允许对不公平贸易征税，两党都用过。诉讼攻击的是调查和「一刀切」：强迫劳动的记录差得很远的国家，被收进同一档。贝森特说过税率会回到原来的地方，原告把这句话当作政策意图，而不是口误。",
+      "这一条本身允许对不公平贸易征税，两党都用过。诉讼攻击的是调查和「一刀切」：强迫劳动的记录差得很远的国家，被收进同一档。[[bessent|贝森特]]说过税率会回到原来的地方，原告把这句话当作政策意图，而不是口误。",
     ],
     timeline: [
       { time: "2025", event: "贸易法院判定依紧急状态法加征的关税越权" },
@@ -584,7 +584,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-07", event: "依第 301 条对 86 国征税" },
       { time: "2026-09-30", event: "国际贸易法院审理第三起重大挑战" },
     ],
-    terms: ["section-301", "ieepa"],
+    terms: ["section-301", "ieepa", "bessent"],
     questions: [
       "换一条法律之后，法院要审的是总统有没有这件工具，还是这件工具被用成了原来的全球关税？",
       "对单个国家使用第 301 条的先例，为什么盖不住对 86 国统一税率的质疑？",
@@ -592,7 +592,7 @@ export const studies: Record<string, Study> = {
   },
   "18": {
     background: [
-      "[[midterm-convention|中期党代会]]在公开叙事里是特朗普的庆祝，也是帕克斯顿的主场。录音里他说大会期间数字掉了，而且不是他一个人。",
+      "[[midterm-convention|中期党代会]]在公开叙事里是特朗普的庆祝，也是[[paxton|帕克斯顿]]的主场。录音里他说大会期间数字掉了，而且不是他一个人。",
       "顾问否认，并拿出领先 3 点的民调。特朗普会后说大会帮了帕克斯顿。公开绑定和私下归因可以同时存在：初选靠的是总统支持，大选的对手和时钟已经换成 11 月。",
     ],
     timeline: [
@@ -601,7 +601,7 @@ export const studies: Record<string, Study> = {
       { time: "上周四", event: "私人筹款会上谈及民调下滑" },
       { time: "会后", event: "特朗普称大会帮了帕克斯顿；距大选约五周" },
     ],
-    terms: ["midterm-convention"],
+    terms: ["midterm-convention", "party-congress", "paxton"],
     questions: [
       "录音听不清「他」指谁的时候，回答里的「每个人的数字都掉了」还说明什么？",
       "公开民调没有显示显著冲击，为什么这句话仍然改变竞选团队要否认的内容？",
@@ -618,7 +618,7 @@ export const studies: Record<string, Study> = {
       { time: "2023", event: "深圳职业技术学院升格为职业技术大学" },
       { time: "2024 届", event: "高职受雇就业比例降至 58.5%" },
     ],
-    terms: ["vocational-ceiling"],
+    terms: ["vocational-ceiling", "byd", "tencent"],
     questions: [
       "分数超过本科线，改变的是入学选择，还是用人单位看第一学历的方式？",
       "99% 的就业率若来自实习盖章，学生和统计各拿到了什么？",
@@ -636,7 +636,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-05-05", event: "「海鹰加科」号下水" },
       { time: "2026-06 初", event: "仍无公开的科考合作或出海纪录" },
     ],
-    terms: ["ccz", "dark-oxygen", "polymetallic-nodule"],
+    terms: ["ccz", "dark-oxygen", "polymetallic-nodule", "rare-earths"],
     questions: [
       "科研船时缺口有 50 艘，为什么第一艘民营船仍然接不到项目？",
       "把结核写成电池金属，和把它写成暗氧的来源，差在哪一种不确定性？",
@@ -660,15 +660,15 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "[[gmi|GMI Cloud]] 按英伟达的整套规格建设施，并用信贷换以后的收入分成。6.68 亿美元里，股权 2.23 亿、信贷 4.45 亿，结构本身说明 [[neocloud|neocloud]] 的扩张同时靠投资人和银行。",
-      "每天约 1 万亿个推理 [[token|Token]]，是六个月前的 20 倍。中国客户收入占比要从近 30% 降到约 10%，是客户地理在变，不是芯片来源在变。合约年化收入超过 6 亿美元，估值没有披露。",
+      "[[gmi|GMI Cloud]] 按[[nvidia|英伟达]]的整套规格建设施，并用信贷换以后的收入分成。6.68 亿美元里，股权 2.23 亿、信贷 4.45 亿，结构本身说明 [[neocloud|neocloud]] 的扩张同时靠投资人和银行。",
+      "每天约 1 万亿个推理 [[token|Token]]，是六个月前的 20 倍。中国客户收入占比要从近 30% 降到约 10%，是客户地理在变，不是芯片来源在变。合约[[annualized-revenue|年化收入]]超过 6 亿美元，估值没有披露。",
     ],
     timeline: [
       { time: "六个月前", event: "推理量约为现在的二十分之一" },
       { time: "2026-09-30", event: "宣布 6.68 亿美元股权与债务融资" },
       { time: "明年", event: "公司称中国客户收入占比将降到约 10%" },
     ],
-    terms: ["gmi", "neocloud", "token"],
+    terms: ["gmi", "neocloud", "token", "annualized-revenue", "nvidia"],
     questions: [
       "信贷额度大于股权，风险更多在银行的抵押品上，还是在未来的云收入分成上？",
       "完全按英伟达规格建设，和自研芯片的云厂商，锁住的是哪一种客户？",
@@ -677,7 +677,7 @@ export const studies: Record<string, Study> = {
   "23": {
     background: [
       "[[openai|OpenAI]] 想在 [[ipo|IPO]] 之前再拿 300 亿美元，估值谈到约 1.4 万亿美元，条款清单还没有签。驱动方被写成投资者的兴趣，不是公司已经缺一笔指定用途的钱。",
-      "年化收入接近 700 亿美元，增速高于季度初。短讯没有写稀释、治理和这笔钱相对于算力承诺的比例。上市若在 2027 年，这一轮是私人市场最后一次大规模定价。",
+      "[[annualized-revenue|年化收入]]接近 700 亿美元，增速高于季度初。短讯没有写稀释、治理和这笔钱相对于算力承诺的比例。上市若在 2027 年，这一轮是私人市场最后一次大规模定价。",
     ],
     timeline: [
       { time: "第三季度初", event: "收入增速的对照点" },
@@ -685,7 +685,7 @@ export const studies: Record<string, Study> = {
       { time: "洽谈中", event: "目标 300 亿美元，估值约 1.4 万亿美元" },
       { time: "2027", event: "市场预期的上市年份" },
     ],
-    terms: ["openai", "ipo"],
+    terms: ["openai", "ipo", "annualized-revenue"],
     questions: [
       "没有条款清单的洽谈，为什么仍然足以改变市场对上市估值的锚？",
       "收入增速很高的时候募资，买的是增长，还是上市前的流动性？",
@@ -694,7 +694,7 @@ export const studies: Record<string, Study> = {
   "24": {
     background: [
       "[[anthropic|Anthropic]] 对 [[spacex|SpaceX]] 的算力支付上限写成 845 亿美元，高于早先每月 12.5 亿美元、三年合计近 450 亿美元的披露。两份文件都允许提前 90 天取消。",
-      "未来十年基础设施支出至少 5180 亿美元，SpaceX 只是其中一条。其余包括谷歌、亚马逊、微软等 [[hyperscaler|超大规模云厂商]]。可取消意味着承诺的上限不是已经花出去的现金。",
+      "未来十年基础设施支出至少 5180 亿美元，SpaceX 只是其中一条。其余包括谷歌、[[amazon|亚马逊]]、[[microsoft|微软]]等 [[hyperscaler|超大规模云厂商]]。可取消意味着承诺的上限不是已经花出去的现金。",
     ],
     timeline: [
       { time: "2026-05", event: "Anthropic 宣布向 SpaceX 租赁算力" },
@@ -702,7 +702,7 @@ export const studies: Record<string, Study> = {
       { time: "周二", event: "路透报道招股书中的 845 亿美元上限" },
       { time: "2029 年前", event: "协议覆盖的支付窗口" },
     ],
-    terms: ["anthropic", "spacex", "hyperscaler"],
+    terms: ["anthropic", "spacex", "hyperscaler", "microsoft", "amazon", "nvidia"],
     questions: [
       "提前 90 天可以取消，845 亿美元改变的是义务，还是谈判里的上限？",
       "同一笔算力既出现在火箭公司的上市文件里，也出现在实验室的招股书里，投资人各自看到的风险是什么？",

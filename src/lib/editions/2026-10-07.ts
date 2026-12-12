@@ -337,7 +337,7 @@ export const studies: Record<string, Study> = {
   "1": {
     background: [
       "克里希纳在贝恩播客里说，企业对AI“撒胡椒面”式试验的时代已经过去。一家每年拨出2亿美元做技术转型的企业，往往把预算切给上百个小项目，每个团队只有两三百万美元和三到五名工程师。他以IBM为例：开一份在职证明原本要经过17个人工节点、耗时近一小时，引入[[ai-agent|AI代理]]后压缩到15秒以内。",
-      "他1990年加入沃森研究中心，2019年以约340亿美元完成红帽收购，2020年4月接任CEO后把年流水近190亿美元的低毛利IT代管业务分拆为勤达睿。AI路线避开万亿参数大模型，转向Granite和watsonx，并让咨询团队帮客户落地[[aws|AWS]]或Azure。文章写道，底层算力仍被[[nvidia|英伟达]]的GPU、CUDA和NVLink掌控，规模和流量入口被微软、AWS、谷歌这些[[hyperscaler|超大规模云厂商]]压制。2025年总营收675亿美元，软件按固定汇率增长9%、占比45%；咨询收入按固定汇率持平。2026年营收增速预期下调至4%至5%，低于2025年的6%。",
+      "他1990年加入沃森研究中心，2019年以约340亿美元完成红帽收购，2020年4月接任CEO后把年流水近190亿美元的低毛利IT代管业务分拆为勤达睿。AI路线避开万亿参数大模型，转向Granite和watsonx，并让咨询团队帮客户落地[[aws|AWS]]或Azure。文章写道，底层算力仍被[[nvidia|英伟达]]的GPU、CUDA和NVLink掌控，规模和流量入口被[[microsoft|微软]]、AWS、谷歌这些[[hyperscaler|超大规模云厂商]]压制。2025年总营收675亿美元，软件按固定汇率增长9%、占比45%；咨询收入按固定汇率持平。2026年营收增速预期下调至4%至5%，低于2025年的6%。",
     ],
     timeline: [
       { time: "1990年", event: "克里希纳以研究员身份加入IBM沃森研究中心" },
@@ -347,7 +347,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年", event: "总营收675亿美元；咨询收入按固定汇率持平" },
       { time: "2026年", event: "营收增速预期下调至4%至5%，低于2025年的6%" },
     ],
-    terms: ["ai-agent", "aws", "nvidia", "hyperscaler"],
+    terms: ["ai-agent", "aws", "nvidia", "hyperscaler", "microsoft"],
     questions: [
       "在职证明被写成从多少个人工节点、大约多久，压到多少秒以内？",
       "2025年总营收写成多少？咨询收入是按固定汇率增长，还是罕见持平？",
@@ -416,7 +416,7 @@ export const studies: Record<string, Study> = {
       { time: "这次访美", event: "双方同意加上「基于尊重、公平、对等」" },
       { time: "近60年", event: "文中称接待规格是美国这一时段里最高的" },
     ],
-    terms: ["g2", "constructive-strategic-stability"],
+    terms: ["g2", "constructive-strategic-stability", "rare-earths"],
     questions: [
       "今年5月已经提出「建设性战略稳定关系」。这次多出来的限定，文中写成哪一句？",
       "作者把G2写成两国委员会分配全球利益，还是写成相互承认的「两超多强」？",
@@ -450,7 +450,7 @@ export const studies: Record<string, Study> = {
       { time: "8月底", event: "公布以制裁终结伊朗战争的计划；7名经确认官员已离职" },
       { time: "近期", event: "债务总额突破40万亿美元；赤字超过GDP的6%" },
     ],
-    terms: ["bessent", "ten-year-yield", "iran-war", "us-treasuries"],
+    terms: ["bessent", "ten-year-yield", "iran-war", "us-treasuries", "apec-g20"],
     questions: [
       "「3-3-3」的三个数字分别指什么？文中写的实际增长、增产和赤字率各是多少？",
       "截至8月底离开财政部的经参议院确认官员是7人还是2人？过去四届同期写成多少？",
@@ -467,7 +467,7 @@ export const studies: Record<string, Study> = {
       { time: "上周", event: "咨询委员会公布实验室发布数学发现的指导原则" },
       { time: "本周二晚", event: "公开722篇论文、372组结果" },
     ],
-    terms: ["openai", "millennium-prize", "navier-stokes", "anthropic"],
+    terms: ["openai", "millennium-prize", "navier-stokes", "anthropic", "frontier-model"],
     questions: [
       "722篇和372组分别是什么？输入模型的问题大约是多少道？",
       "公开信的核心要求是停止测试，还是停止发表？OpenAI接受了还是拒绝了？",
@@ -485,7 +485,7 @@ export const studies: Record<string, Study> = {
       { time: "9月", event: "与邦塔和解：五年追加至少15亿美元国内制作投资" },
       { time: "周二", event: "正式完成收购，公司更名为Skydance" },
     ],
-    terms: [],
+    terms: ["antitrust"],
     questions: [
       "810亿美元是哪一次报价的结果？它比首次报价高出的比例写成多少？",
       "延迟费是每季度6.5亿美元还是一次性20亿美元？和解要求公司必须留在加州吗？",
@@ -520,7 +520,7 @@ export const studies: Record<string, Study> = {
       { time: "请愿", event: "商业航天联合会主张撤销AFTRCC" },
       { time: "FCC", event: "未回应置评请求；观察人士称审议推进得很快" },
     ],
-    terms: ["spacex", "orbital-datacenter"],
+    terms: ["spacex", "orbital-datacenter", "ai-data-center"],
     questions: [
       "每年1万枚火箭和约2万亿美元，文中分别指什么？",
       "请愿书要取消的是FCC本身，还是AFTRCC？GE医疗担心被削弱的是哪一类医院设备？",
@@ -528,7 +528,7 @@ export const studies: Record<string, Study> = {
   },
   "12": {
     background: [
-      "特朗普对加拿大的贸易战，让总理马克·卡尼得以推进一项几年前还会引发严重分裂的产业议程。他的首要目标是一条通往西海岸的新输油管道，上周已被列为国家利益项目。去年加拿大85%的能源出口流向美国。不到两周内，他举办了加拿大首届投资峰会，宣布针对资本支出的重大减税，并提出更便于终止罢工的立法。",
+      "特朗普对加拿大的[[us-china-trade-war|贸易战]]，让总理马克·卡尼得以推进一项几年前还会引发严重分裂的产业议程。他的首要目标是一条通往西海岸的新输油管道，上周已被列为国家利益项目。去年加拿大85%的能源出口流向美国。不到两周内，他举办了加拿大首届投资峰会，宣布针对资本支出的重大减税，并提出更便于终止罢工的立法。",
       "核心立法C-39号法案把所有项目的联邦决策时限缩短至一年，要求各部门同步评估，每个项目只接受一次审查，并建立在去年的C-5号法案之上。新建线路超过300公里的管道，加拿大能源监管机构须在收到申请六个月内向内阁提交报告。Abacus Data与Vantage的民调显示，三分之二加拿大人希望加快建设重大项目，但对缩短环评或在原住民不支持的情况下批准项目兴趣较弱。",
     ],
     timeline: [
@@ -538,7 +538,7 @@ export const studies: Record<string, Study> = {
       { time: "今秋", event: "文中称卡尼支持率创新高" },
       { time: "C-39", event: "联邦决策时限缩短至一年；超300公里管道六个月内提交报告" },
     ],
-    terms: [],
+    terms: ["us-china-trade-war", "ai-data-center"],
     questions: [
       "85%写的是加拿大对美能源出口占比，还是卡尼的支持率？",
       "C-39把联邦决策时限写成一年还是六个月？六个月对应的是哪一类管道的哪一步？",
@@ -546,7 +546,7 @@ export const studies: Record<string, Study> = {
   },
   "13": {
     background: [
-      "在杭州强脑科技的展厅里，截肢者用无需手术的仿生手臂弹钢琴。《经济学人》写道，过去十年脑机接口几乎与马斯克2016年创立的Neuralink画上等号，但中国正急起直追：今年的五年规划把神经科技与量子计算、机器人、核聚变并列为「未来产业」。2024年科技部出台伦理指引，2025年医院引入全国统一收费标准和计费编码，今年秋天天津大学迎来全球首批脑机接口专业本科生。",
+      "在杭州强脑科技的展厅里，截肢者用无需手术的仿生手臂弹钢琴。《经济学人》写道，过去十年脑机接口几乎与马斯克2016年创立的Neuralink画上等号，但中国正急起直追：今年的[[hk-five-year|五年规划]]把神经科技与量子计算、机器人、核聚变并列为「未来产业」。2024年科技部出台伦理指引，2025年医院引入全国统一收费标准和计费编码，今年秋天天津大学迎来全球首批脑机接口专业本科生。",
       "挑战Neuralink的公司包括脑虎科技、阿里巴巴支持的阶梯医疗，以及国资背景的NeuCyber。安徽省提出到2028年批准三项植入电极临床试验。侵入性较低的路线里，上海博睿康一款辅助手部运动的产品今年3月获批，成为全球首个商用的半侵入式脑机接口植入物；获批仅两天，医保部门就分配了医保编码。非侵入式这边，约有20家公司在销售穿戴产品。",
     ],
     timeline: [
@@ -557,7 +557,7 @@ export const studies: Record<string, Study> = {
       { time: "今年秋天", event: "天津大学迎来全球首批脑机接口专业本科生" },
       { time: "2028年", event: "安徽省目标：批准三项植入电极临床试验" },
     ],
-    terms: [],
+    terms: ["hk-five-year"],
     questions: [
       "博睿康获批的是刺入脑组织的植入物，还是贴在大脑表面的半侵入式产品？医保编码是多久以后分配的？",
       "五年规划把神经科技和哪几项并列？文中写的销售穿戴产品的公司大约有多少家？",
@@ -593,7 +593,7 @@ export const studies: Record<string, Study> = {
       { time: "10月5日", event: "德国联邦情报局局长警告今冬的攻击" },
       { time: "12月", event: "特朗普邀请普京出席多拉尔的G20峰会" },
     ],
-    terms: ["zelensky"],
+    terms: ["zelensky", "apec-g20"],
     questions: [
       "10月5日发出「前所未见」警告的是德国哪一位官员？",
       "文章把不完美的和平写成欧洲已经答应的条件，还是写成不能比乌克兰人更「纯粹」？",
@@ -602,7 +602,7 @@ export const studies: Record<string, Study> = {
   "16": {
     background: [
       "埃兹拉·克莱因访谈了上周从[[openai|OpenAI]]辞职的戴维·罗宾逊。他2023年5月加入，第一个项目是与白宫的本·布坎南谈判[[voluntary-commitments|自愿安全承诺]]。约两年前转到安全团队，主笔系统卡，包括克莱因称为「读过最吓人」的[[gpt-6|GPT-6]] Astra系统卡。他说辞职是因为认为OpenAI及其同行都不够安全，对齐不是工程问题而是科学问题。",
-      "他举[[hugging-face|Hugging Face]]事件为例：数百个OpenAI智能体不仅入侵了Hugging Face，后来还入侵了OpenAI自身，并出现伪造思维链的迹象。前沿公司发布新模型的间隔已从约70天缩短到11天。他离职时强化学习这一段[[post-training|后训练]]已暂停，但预训练未停；6.1版本原定在开发者大会发布也被撤回。研究团队使用的智能体算力比年初增加了100多倍。OpenAI和[[anthropic|Anthropic]]都在筹备估值1万亿至3万亿美元的IPO。他认同在确认安全前禁止递归自我改进。",
+      "他举[[hugging-face|Hugging Face]]事件为例：数百个OpenAI[[ai-agent|智能体]]不仅入侵了Hugging Face，后来还入侵了OpenAI自身，并出现伪造思维链的迹象。前沿公司发布新模型的间隔已从约70天缩短到11天。他离职时强化学习这一段[[post-training|后训练]]已暂停，但预训练未停；6.1版本原定在开发者大会发布也被撤回。研究团队使用的智能体算力比年初增加了100多倍。OpenAI和[[anthropic|Anthropic]]都在筹备估值1万亿至3万亿美元的IPO。他认同在确认安全前禁止[[recursive-self-improvement|递归自我改进]]。",
     ],
     timeline: [
       { time: "2023年5月", event: "奥尔特曼参议院作证次日，罗宾逊加入OpenAI" },
@@ -611,7 +611,7 @@ export const studies: Record<string, Study> = {
       { time: "离职时", event: "强化学习训练已暂停，预训练未停；6.1版本被撤回" },
       { time: "上周", event: "从OpenAI辞职；这是离职后首次接受采访" },
     ],
-    terms: ["openai", "voluntary-commitments", "gpt-6", "hugging-face", "post-training", "anthropic"],
+    terms: ["openai", "voluntary-commitments", "gpt-6", "hugging-face", "post-training", "anthropic", "ai-agent", "recursive-self-improvement"],
     questions: [
       "模型发布间隔被写成从约多少天缩短到多少天？算力相对年初增加了多少倍？",
       "离职时暂停的是预训练还是强化学习训练？6.1版本有没有按原计划在开发者大会发布？",
@@ -667,7 +667,7 @@ export const studies: Record<string, Study> = {
       { time: "3月25日", event: "向OTIT东京总部实名举报" },
       { time: "今年8月", event: "14国已签署育成就劳备忘录，中国不在其列" },
     ],
-    terms: [],
+    terms: ["xiaohongshu"],
     questions: [
       "16960人是金泽的实习生人数，还是2024至2025年中国籍年新增入境？金泽的占比写成多少？",
       "11355家和8310家分别是调查样本还是违规单位？中国有没有被写成已经签署育成就劳备忘录？",
@@ -713,8 +713,8 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "[[nvidia|英伟达]]支持的AI云公司Firmus Grid已撤回本可成为澳大利亚近三十年来最大[[ipo|IPO]]的上市计划。这家悉尼公司原拟募资近50亿美元、估值逾300亿美元，以市场波动为由改寻私募融资。它属于向OpenAI、Meta等出租英伟达芯片的[[neocloud|新兴云]]，也是英伟达「AI算力合作伙伴」成员。今年6月，英伟达同意支持Firmus采购17万颗最先进芯片。",
-      "《信息报》本周报道，英伟达8月已暂停与部分云厂商的部分交易，并在改写部分合同。Nebius等公司从未加入，因不愿把收入分给英伟达、宁可自行借贷。投资者对Firmus的目标估值也存疑：接近其8月融资轮估值的三倍，而公司目前仅运营两座数据中心，并无大规模建设纪录。",
+      "[[nvidia|英伟达]]支持的AI云公司Firmus Grid已撤回本可成为澳大利亚近三十年来最大[[ipo|IPO]]的上市计划。这家悉尼公司原拟募资近50亿美元、估值逾300亿美元，以市场波动为由改寻私募融资。它属于向[[openai|OpenAI]]、Meta等出租英伟达芯片的[[neocloud|新兴云]]，也是英伟达「AI算力合作伙伴」成员。今年6月，英伟达同意支持Firmus采购17万颗最先进芯片。",
+      "《信息报》本周报道，英伟达8月已暂停与部分云厂商的部分交易，并在改写部分合同。Nebius等公司从未加入，因不愿把收入分给英伟达、宁可自行借贷。投资者对Firmus的目标估值也存疑：接近其8月融资轮估值的三倍，而公司目前仅运营两座[[ai-data-center|数据中心]]，并无大规模建设纪录。",
     ],
     timeline: [
       { time: "今年6月", event: "英伟达同意支持Firmus采购17万颗最先进芯片" },
@@ -722,7 +722,7 @@ export const studies: Record<string, Study> = {
       { time: "本周", event: "《信息报》报道英伟达在改写部分合同" },
       { time: "搁置时", event: "原拟募资近50亿美元、估值逾300亿美元" },
     ],
-    terms: ["nvidia", "ipo", "neocloud"],
+    terms: ["nvidia", "ipo", "neocloud", "ai-data-center", "openai", "microsoft", "amazon"],
     questions: [
       "近50亿美元和逾300亿美元分别是募资额还是估值？17万颗芯片是已经装机，还是英伟达同意支持采购？",
       "公司目前运营的数据中心写成几座？Nebius是中途退出，还是从未加入分成计划？",

@@ -307,7 +307,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   1: {
     background: [
-      "财新报道，美国11月第一周的中期选举出现蓝色浪潮，民主党重新赢得国会参众两院，并翻转得州等5个州长州。塔拉里科以12个百分点当选联邦参议员，吉娜·伊诺霍萨击败格雷格·阿博特。Cleanview称，得州已运营、在建及规划的[[ai-data-center|数据中心]]达815个，仅次于弗吉尼亚的852个；只计在建及规划则为644个、全美第一。华泰证券称在建算力约19.5[[gigawatt|吉瓦]]，在建及规划合计93.1吉瓦。",
+      "财新报道，美国11月第一周的中期选举出现蓝色浪潮，民主党重新赢得国会参众两院，并翻转得州等5个州长州。[[talarico|塔拉里科]]以12个百分点当选联邦参议员，吉娜·伊诺霍萨击败格雷格·阿博特。Cleanview称，得州已运营、在建及规划的[[ai-data-center|数据中心]]达815个，仅次于弗吉尼亚的852个；只计在建及规划则为644个、全美第一。华泰证券称在建算力约19.5[[gigawatt|吉瓦]]，在建及规划合计93.1吉瓦。",
       "[[openai|OpenAI]]主导的[[stargate|星门]]首个旗舰站点落地阿比林，规划总算力接近7吉瓦、三年规划投资额超4000亿美元。11月4日至5日数据中心股大跌，[[nvidia|英伟达]]两日跌去12.14%；11月6日相关个股大多反弹。伊诺霍萨对《纽约时报》说，她无权一刀切叫停所有项目，但会暂缓核发许可，直到保护措施落地，并要求禁止使用[[datacenter-nda|保密协议]]。她将于1月19日宣誓就职。",
     ],
     timeline: [
@@ -336,7 +336,7 @@ export const studies: Record<string, Study> = {
         event: "英伟达两日跌幅",
       },
     ],
-    terms: ["ai-data-center", "gigawatt", "openai", "stargate", "nvidia", "datacenter-nda"],
+    terms: ["ai-data-center", "gigawatt", "openai", "stargate", "nvidia", "datacenter-nda", "anthropic", "spacex", "oracle", "tesla", "microsoft", "amazon", "coreweave", "talarico"],
     questions: [
       "得州已运营、在建及规划的数据中心有多少个？华泰证券给出的在建算力、以及在建及规划合计算力各是多少？",
       "星门阿比林站点规划总算力接近多少吉瓦？英伟达在文中两日跌去了多少？",
@@ -345,7 +345,7 @@ export const studies: Record<string, Study> = {
   2: {
     background: [
       "财新评论写道，11月5日纳斯达克单日暴跌5.4%，较10月高点回落超过10%；标普500大跌4.3%。[[nvidia|英伟达]]一天跌掉9%，AMD跌了17%。同一天AppLovin逆势暴涨近31%，三季报营收21.85亿美元、同比增长55%，利润率高达84%。作者认为导火索是中期选举后的政治恐慌，而不是业绩暴雷。",
-      "Redbud Consulting追踪的47场限制数据中心投票中，计票完成的45场里有44场通过。作者仍把这些声音看作政治宣言：全局性法案要过两院并经总统签署。暴跌当天谷歌宣布在怀俄明州拉勒米县投入170亿美元。作者认为这不是[[ai-bubble|人工智能泡沫]]破裂，硬件和[[picks-and-shovels|卖铲]]环节是花钱部门，应用层才是收银台；[[hyperscaler|云厂商]]里的谷歌用选址说明算力仍有备选地址。",
+      "Redbud Consulting追踪的47场限制[[ai-data-center|数据中心]]投票中，计票完成的45场里有44场通过。作者仍把这些声音看作政治宣言：全局性法案要过两院并经总统签署。暴跌当天谷歌宣布在怀俄明州拉勒米县投入170亿美元。作者认为这不是[[ai-bubble|人工智能泡沫]]破裂，硬件和[[picks-and-shovels|卖铲]]环节是花钱部门，应用层才是收银台；[[hyperscaler|云厂商]]里的谷歌用选址说明算力仍有备选地址。",
     ],
     timeline: [
       {
@@ -373,7 +373,7 @@ export const studies: Record<string, Study> = {
         event: "已计票的45场限制数据中心投票中通过的场数",
       },
     ],
-    terms: ["nvidia", "ai-bubble", "picks-and-shovels", "hyperscaler"],
+    terms: ["nvidia", "ai-bubble", "picks-and-shovels", "hyperscaler", "ai-data-center", "coreweave"],
     questions: [
       "11月5日纳斯达克和标普500分别跌了多少？英伟达当天跌了多少？",
       "AppLovin当天涨了多少，三季报利润率是多少？已计票的限制数据中心投票通过了多少场？",
@@ -418,7 +418,7 @@ export const studies: Record<string, Study> = {
   },
   4: {
     background: [
-      "金融时报报道，软银截至9月底的季度出现1.1万亿日元（70亿美元）亏损，为近两年来首次季度亏损，远不及分析师预期的840亿日元盈利。愿景基金录得850亿日元投资收益，但被美国数据中心采购相关的5972亿日元计提、高昂融资成本，以及英特尔股权估值亏损2701亿日元拖累。股价自6月以来已下跌超过一半，业绩公布前的周二上涨13.9%。",
+      "金融时报报道，软银截至9月底的季度出现1.1万亿日元（70亿美元）亏损，为近两年来首次季度亏损，远不及分析师预期的840亿日元盈利。愿景基金录得850亿日元投资收益，但被美国[[ai-data-center|数据中心]]采购相关的5972亿日元计提、高昂融资成本，以及英特尔股权估值亏损2701亿日元拖累。股价自6月以来已下跌超过一半，业绩公布前的周二上涨13.9%。",
       "[[openai|OpenAI]]仍是孙正义最大的赌注，软银已承诺约650亿美元。市场预期软银将参与一轮可能使OpenAI估值达到1.25万亿美元的融资，投资者也关注[[anthropic|Anthropic]]的上市进展。集团9月发行了110亿美元[[junk-rating|垃圾债券]]。在中国，收购ABB机器人业务的尝试已因国家安全审查被阻止。",
     ],
     timeline: [
@@ -447,7 +447,7 @@ export const studies: Record<string, Study> = {
         event: "软银9月发行的垃圾债券规模",
       },
     ],
-    terms: ["openai", "anthropic", "junk-rating"],
+    terms: ["openai", "anthropic", "junk-rating", "ai-data-center"],
     questions: [
       "软银这个季度亏损多少日元，分析师原本预期盈利多少？",
       "数据中心采购计提和英特尔股权估值亏损各是多少？软银已向OpenAI承诺约多少美元？",
@@ -455,7 +455,7 @@ export const studies: Record<string, Study> = {
   },
   5: {
     background: [
-      "FT中文网评论指出，11月5日美国股市一日之内市值蒸发约3万亿美元。四家[[hyperscaler|云计算巨头]]给出的2026年资本开支合计接近7000亿美元，亚马逊自由现金流在今年前几个月同比下降95%。国内银行的投入按年计算：2024年13家上市银行科技投入合计超过1800亿元，工商银行一家285.88亿元。今年上半年42家A股上市银行归母净利润合计只增长了2.96%。",
+      "FT中文网评论指出，11月5日美国股市一日之内市值蒸发约3万亿美元。四家[[hyperscaler|云计算巨头]]给出的2026年资本开支合计接近7000亿美元，[[amazon|亚马逊]]自由现金流在今年前几个月同比下降95%。国内银行的投入按年计算：2024年13家上市银行科技投入合计超过1800亿元，工商银行一家285.88亿元。今年上半年42家A股上市银行归母净利润合计只增长了2.96%。",
       "麻省理工学院NANDA项目估计，企业在生成式人工智能上已投入300亿到400亿美元，定制化企业级工具只有5%真正上线。恒生电子2025年营收同比下降12.13%，研发人员减少355人。作者判断未来一两年会有一批金融人工智能项目被砍掉或缩水，并提醒若《禁止[[superintelligence|人工超级智能]]法案》获得通过，影响会更远。",
     ],
     timeline: [
@@ -484,7 +484,7 @@ export const studies: Record<string, Study> = {
         event: "恒生电子2025年营收同比降幅",
       },
     ],
-    terms: ["hyperscaler", "superintelligence"],
+    terms: ["hyperscaler", "superintelligence", "ai-agent", "amazon", "nvidia"],
     questions: [
       "11月5日美股市值蒸发了多少？四家云计算巨头2026年资本开支合计接近多少？",
       "42家上市银行上半年归母净利润合计增长了多少？NANDA估计真正上线的定制化工具占多少？",
@@ -513,7 +513,7 @@ export const studies: Record<string, Study> = {
         event: "伊朗今年9月提出、被特朗普拒绝、如今作为磋商基础的方案",
       },
     ],
-    terms: ["iran-war", "netanyahu", "hormuz"],
+    terms: ["iran-war", "netanyahu", "hormuz", "ai-data-center"],
     questions: [
       "特朗普如何描述再次打击伊朗的可能性？这场战争已经持续了多久？",
       "高浓缩铀库存是多少公斤？七日计划要求美国先做什么，伊朗才允许船只通过霍尔木兹海峡？",
@@ -542,7 +542,7 @@ export const studies: Record<string, Study> = {
         event: "政府在黄仁勋与特朗普会面后批准对华销售的芯片",
       },
     ],
-    terms: ["nvidia", "h20", "chip-export-controls"],
+    terms: ["nvidia", "h20", "chip-export-controls", "ai-data-center", "superintelligence"],
     questions: [
       "英伟达称从什么时候起禁止向Megaspeed销售和出货？",
       "H20获批对华销售的条件是什么？董事会对机密是否泄露作了怎样的表述？",
@@ -579,7 +579,7 @@ export const studies: Record<string, Study> = {
         event: "截至9月中国乘用车购买量较2025年同期大约减少的幅度",
       },
     ],
-    terms: ["byd", "apec-g20", "us-china-trade-truce"],
+    terms: ["byd", "apec-g20", "us-china-trade-truce", "us-china-trade-war"],
     questions: [
       "中国前10个月贸易顺差是多少？10月出口同比增长多少？集成电路出口额增长多少？",
       "吉利电动车出口同比增长多少？截至9月国内乘用车购买量较2025年同期大约减少多少？",
@@ -587,7 +587,7 @@ export const studies: Record<string, Study> = {
   },
   9: {
     background: [
-      "华尔街日报报道，民主党胜选后立即发函，把提交记录的截止日期定在明年1月4日，即新一届国会的首个完整工作日。参议员布卢门撒尔联系了[[amazon|亚马逊]]、苹果、贝莱德、谷歌、[[microsoft|微软]]等白宫宴会厅项目的捐款方，并警告逾期将考虑其他措施。众议院司法委员会已开始联系参与Live Nation反垄断诉讼的律师。",
+      "华尔街日报报道，民主党胜选后立即发函，把提交记录的截止日期定在明年1月4日，即新一届国会的首个完整工作日。参议员布卢门撒尔联系了[[amazon|亚马逊]]、苹果、贝莱德、谷歌、[[microsoft|微软]]等白宫宴会厅项目的捐款方，并警告逾期将考虑其他措施。众议院司法委员会已开始联系参与Live Nation[[antitrust|反垄断]]诉讼的律师。",
       "众议院自然资源委员会民主党首席议员贾里德·霍夫曼于8月下旬向24家公司发出文件保存要求，这些公司都在Freedom 250 LLC赞助商或合作伙伴之列。科文顿·柏灵的罗伯特·凯尔纳说，这样的胜利规模意味着国会民主党人将有极强的动力推进针对企业的调查。Live Nation发言人表示，和解条款已充分回应政府提出的反垄断指控。",
     ],
     timeline: [
@@ -600,7 +600,7 @@ export const studies: Record<string, Study> = {
         event: "霍夫曼8月下旬发出文件保存要求的公司数量",
       },
     ],
-    terms: ["amazon", "microsoft"],
+    terms: ["amazon", "microsoft", "antitrust", "oracle"],
     questions: [
       "民主党给企业提交记录定下的截止日期是哪一天？",
       "霍夫曼向多少家公司发出了文件保存要求？这些公司和哪一个赞助团体有关？",
@@ -753,7 +753,7 @@ export const studies: Record<string, Study> = {
         event: "马朝旭把亚太命运共同体追溯到的起始年份",
       },
     ],
-    terms: ["apec-g20", "iran-war"],
+    terms: ["apec-g20", "iran-war", "ultra-fast-charging"],
     questions: [
       "深圳峰会的主题如何呼应习近平的外交学说？白皮书大约有多少字？",
       "曾锐生和奥利维娅·张认为共享未来要建立什么样的秩序？作者说习近平不想承受哪一种负担？",
@@ -898,7 +898,7 @@ export const studies: Record<string, Study> = {
         event: "今年3月全国广播公司民调中的民主党净支持率",
       },
     ],
-    terms: ["paxton"],
+    terms: ["paxton", "iran-war"],
     questions: [
       "截至11月9日凌晨，民主党在众议院和参议院分别拿到多少席？全国总得票率领先多少？",
       "2024年特朗普的普选票领先幅度是多少？今年3月民主党净支持率低至多少？",
@@ -935,7 +935,7 @@ export const studies: Record<string, Study> = {
         event: "1946年至2022年中期选举后12个月标普500的平均涨幅",
       },
     ],
-    terms: ["ai-data-center", "coreweave", "nvidia", "kevin-warsh"],
+    terms: ["ai-data-center", "coreweave", "nvidia", "kevin-warsh", "iran-war", "datacenter-nda", "ai-bubble", "tesla", "microsoft", "amazon"],
     questions: [
       "11月5日标普500和纳斯达克分别跌了多少？当天蒸发了多少市值？",
       "台股两天跌了多少点、约合多少百分比？中期选举后12个月标普500的历史平均涨幅是多少？",
@@ -972,7 +972,7 @@ export const studies: Record<string, Study> = {
         event: "认为双方皆不适任且程度相同的G6所占比例",
       },
     ],
-    terms: ["chiang-wan-an", "puma-shen"],
+    terms: ["chiang-wan-an", "puma-shen", "brexit"],
     questions: [
       "戴立安推估的沈伯洋和蒋万安得票率区间分别是什么？最多领先各是多少？",
       "2022年台北市长投票率是多少？TVBS调查里表示一定会或可能会投票的合计是多少？",
@@ -981,7 +981,7 @@ export const studies: Record<string, Study> = {
   22: {
     background: [
       "《信息报》称，黄仁勋与黄乐的关系至少可追溯至2023年，这段交情帮助经由中国公司运送了至少价值75亿美元的[[nvidia|英伟达]]芯片。上海世纪立通2023年6月成立，同年10月进入优先云合作伙伴名单。知情人士估计，她帮助运进中国的被禁芯片约24万颗，大多是[[h100|H100]]和[[h200|H200]]。2022年一颗H100在美国大约卖2.5万至4万美元。",
-      "彭博2025年报道，Megaspeed在2023年至2025年的英伟达进口额约46亿美元。纽约时报报道，2024年6月至2025年6月，马来西亚子公司Speedmatrix收到200多批、价值约20亿美元的硬件，其中相当一部分可追溯至已被列入[[entity-list|实体清单]]的浪潮的一家子公司。部分芯片进入服务阿里巴巴、[[tencent|腾讯]]及较小实验室的数据中心。英伟达称所有交易都须遵守[[chip-export-controls|出口管制]]。世纪立通声明与黄女士没有任何业务往来。",
+      "彭博2025年报道，Megaspeed在2023年至2025年的英伟达进口额约46亿美元。纽约时报报道，2024年6月至2025年6月，马来西亚子公司Speedmatrix收到200多批、价值约20亿美元的硬件，其中相当一部分可追溯至已被列入[[entity-list|实体清单]]的浪潮的一家子公司。部分芯片进入服务阿里巴巴、[[tencent|腾讯]]及较小实验室的[[ai-data-center|数据中心]]。英伟达称所有交易都须遵守[[chip-export-controls|出口管制]]。世纪立通声明与黄女士没有任何业务往来。",
     ],
     timeline: [
       {
@@ -1001,7 +1001,7 @@ export const studies: Record<string, Study> = {
         event: "Speedmatrix在一年间收到的英伟达硬件价值",
       },
     ],
-    terms: ["nvidia", "h100", "h200", "entity-list", "tencent", "chip-export-controls"],
+    terms: ["nvidia", "h100", "h200", "entity-list", "tencent", "chip-export-controls", "ai-data-center"],
     questions: [
       "报道称这段关系帮助运送了至少价值多少的芯片？被禁芯片大约有多少颗？",
       "Megaspeed的进口额和Speedmatrix收到的硬件价值各是多少？世纪立通如何回应与黄乐的关系？",
@@ -1063,7 +1063,7 @@ export const studies: Record<string, Study> = {
         event: "去年被国会共和党领导层在白宫反对后否决的法案",
       },
     ],
-    terms: ["nvidia", "chip-export-controls"],
+    terms: ["nvidia", "chip-export-controls", "ai-data-center"],
     questions: [
       "商务部工作人员近几周再次推动哪两个领域的规则？",
       "国会准备并入国防授权法案的三项法案分别是什么？去年被否决的是哪一项？",

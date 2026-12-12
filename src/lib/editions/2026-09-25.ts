@@ -302,7 +302,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   "1": {
     background: [
-      "中美关系自 [[nixon-1972|1972 年尼克松访华]]与 1979 年建交以来，经历了合作、接触与竞争的多轮起伏。2018 年起 [[us-china-trade-war|贸易战]]与科技管制把两国推入「战略竞争」阶段；2025 年 10 月两国元首在韩国釜山会晤，达成为期一年的 [[us-china-trade-truce|贸易休战]]：美方下调部分芬太尼相关关税，中方暂停新一轮 [[rare-earths|稀土]]出口管制并恢复采购美国农产品。",
+      "中美关系自 [[nixon-1972|1972 年尼克松访华]]与 1979 年建交以来，经历了合作、接触与竞争的多轮起伏。2018 年起 [[us-china-trade-war|贸易战]]与科技管制把两国推入「战略竞争」阶段；2025 年 10 月两国元首在韩国釜山会晤，达成为期一年的 [[us-china-trade-truce|贸易休战]]：美方下调部分芬太尼相关关税，中方暂停新一轮 [[rare-earths|稀土]]出口管制并恢复采购美国[[soybeans|农产品]]。",
       "2026 年 5 月特朗普访华，双方提出构建 [[constructive-strategic-stability|中美建设性战略稳定关系]]；四个月后习近平回访华盛顿，即「不到半年实现互访」。AI 议题早有铺垫：2024 年 5 月两国在日内瓦举行首次 [[us-china-ai-dialogue|AI 政府间对话]]，同年 11 月利马会晤确认核武器使用决定应由人类掌控。台湾问题仍是美方 [[strategic-ambiguity|战略模糊]]与中方底线之间的核心分歧。",
     ],
     timeline: [
@@ -320,6 +320,8 @@ export const studies: Record<string, Study> = {
       "us-china-trade-truce",
       "strategic-ambiguity",
       "apec-g20",
+      "soybeans",
+      "taiwan-relations-act",
     ],
     questions: [
       "「扩大合作清单、压缩问题清单」反映了怎样的关系管理思路？它与全面协议有何不同？",
@@ -328,7 +330,7 @@ export const studies: Record<string, Study> = {
   },
   "2": {
     background: [
-      "高通凭借 CDMA 专利和骁龙芯片成为移动时代的核心供应商，中国手机品牌的崛起让中国市场长期贡献其近半收入。2015 年高通曾因专利许可问题被中国发改委处以 9.75 亿美元反垄断罚款，此后通过合资与本地合作深化在华布局。",
+      "高通凭借 CDMA 专利和骁龙芯片成为移动时代的核心供应商，中国手机品牌的崛起让中国市场长期贡献其近半收入。2015 年高通曾因专利许可问题被中国发改委处以 9.75 亿美元[[antitrust|反垄断]]罚款，此后通过合资与本地合作深化在华布局。",
       "生成式 AI 兴起后，芯片厂商的卖点从单纯算力转向 [[on-device-ai|端侧模型]]：在手机本地运行大模型，以降低时延和云端成本、保护隐私。[[ai-agent|智能体]]进一步要求多台设备共享上下文、代替用户执行任务，这需要跨厂商协议和新的连接标准，[[6g|6G]] 被视为下一代基础设施，[[process-node|2nm]] 等先进制程则决定终端能承载多大的模型。",
     ],
     timeline: [
@@ -339,7 +341,7 @@ export const studies: Record<string, Study> = {
       { time: "2027—2028", event: "跨终端智能体协同产品预计逐步落地" },
       { time: "2029", event: "6G 最早商用（孟樸预计）" },
     ],
-    terms: ["ai-agent", "on-device-ai", "6g", "process-node"],
+    terms: ["ai-agent", "on-device-ai", "6g", "process-node", "ai-data-center", "antitrust"],
     questions: [
       "为什么跨终端智能体协同比单一 AI 手机更难落地？技术和商业障碍分别是什么？",
       "端侧模型与云端模型如何分工？这种分工会如何影响芯片厂商和云厂商的利益格局？",
@@ -347,8 +349,8 @@ export const studies: Record<string, Study> = {
   },
   "3": {
     background: [
-      "大模型厂商与开发者之间的数据边界一直敏感。2023 年起，OpenAI 等公司先后承诺 API 数据默认不用于训练，企业客户的「零留存」逐渐成为标准合同条款。编程类工具需要读取整个代码库，[[data-retention|数据留存]]争议因此更易发生。[[zhipu|智谱]]源自清华大学，是中国头部大模型公司之一，2025 年被美国列入实体清单。",
-      "与此同时，[[ai-data-center|AI 数据中心]]的耗电耗水引发地方反弹。加州 2025 年已通过 SB 53 前沿 AI 透明度法，本次 7 项法案把监管延伸到基础设施成本分摊。同一周的模型发布里，OpenAI 推出了 [[gpt-6|GPT-6]]。[[open-weight-model|开源]]与闭源路线并行，[[moe|MoE]] 架构成为大参数模型的主流做法，头部公司则开始面对 [[antitrust|反垄断]]诉讼。",
+      "大模型厂商与开发者之间的数据边界一直敏感。2023 年起，[[openai|OpenAI]] 等公司先后承诺 API 数据默认不用于训练，企业客户的「零留存」逐渐成为标准合同条款。编程类工具需要读取整个代码库，[[data-retention|数据留存]]争议因此更易发生。[[zhipu|智谱]]源自清华大学，是中国头部大模型公司之一，2025 年被美国列入[[entity-list|实体清单]]。",
+      "与此同时，[[ai-data-center|AI 数据中心]]的耗电耗水引发地方反弹。加州 2025 年已通过 SB 53 [[frontier-model|前沿 AI]] 透明度法，本次 7 项法案把监管延伸到基础设施成本分摊。同一周的模型发布里，OpenAI 推出了 [[gpt-6|GPT-6]]。[[open-weight-model|开源]]与闭源路线并行，[[moe|MoE]] 架构成为大参数模型的主流做法，头部公司则开始面对 [[antitrust|反垄断]]诉讼。",
     ],
     timeline: [
       { time: "2023-03", event: "OpenAI 宣布 API 数据默认不用于模型训练" },
@@ -358,7 +360,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "加州签署 7 项数据中心监管法案" },
       { time: "2026-10-15", event: "阶跃 Step 5 计划开源" },
     ],
-    terms: ["data-retention", "zhipu", "gpt-6", "ai-data-center", "moe", "open-weight-model", "antitrust"],
+    terms: ["data-retention", "zhipu", "gpt-6", "ai-data-center", "moe", "open-weight-model", "antitrust", "ai-agent", "openai", "anthropic", "frontier-model", "muse", "tencent", "hunyuan", "entity-list"],
     questions: [
       "AI 编程工具在「需要读取代码」与「承诺不留存」之间应如何划定边界？",
       "要求数据中心自担电网与供水成本，会如何改变 AI 基础设施的选址逻辑？",
@@ -366,7 +368,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "与上一轮贸易战「全面加征」不同，2025 年以来中美更多依赖机制化安排管理摩擦：日内瓦、伦敦、斯德哥尔摩、马德里等多轮经贸磋商由何立峰与 [[bessent|贝森特]]牵头，逐步形成定期沟通机制，并最终促成 [[us-china-trade-truce|贸易休战]]。",
+      "与上一轮[[us-china-trade-war|贸易战]]「全面加征」不同，2025 年以来中美更多依赖机制化安排管理摩擦：日内瓦、伦敦、斯德哥尔摩、马德里等多轮经贸磋商由何立峰与 [[bessent|贝森特]]牵头，逐步形成定期沟通机制，并最终促成 [[us-china-trade-truce|贸易休战]]。",
       "「[[g2|G2]]」一词由美国经济学家伯格斯滕在 2000 年代提出，指中美共同治理世界经济；特朗普在 2025 年釜山会晤前也曾用它形容这场会面。把贸易拆分为「关键商品」与「正常贸易」的思路，与近年的 [[de-risking|去风险]]说法一脉相承：不全面脱钩，而是隔离敏感领域。美方提出的 [[us-china-ai-dialogue|AI 事件通报机制]]则把这种思路延伸到技术安全领域。",
     ],
     timeline: [
@@ -376,7 +378,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "美方称中美贸易委员会已「正式运作」" },
       { time: "2026-11-10", event: "现行休战关键条款原定到期日" },
     ],
-    terms: ["us-china-trade-truce", "g2", "de-risking", "us-china-ai-dialogue", "bessent"],
+    terms: ["us-china-trade-truce", "g2", "de-risking", "us-china-ai-dialogue", "bessent", "us-china-trade-war", "soybeans"],
     questions: [
       "把「关键商品」单独处理，能否真正防止冲突外溢到正常贸易？",
       "为什么两国领导人都更倾向于「小幅收益、避免冲突」，而不是追求大交易？",
@@ -397,7 +399,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "伯纳姆在纽约完成外交首秀" },
       { time: "2027", event: "英国担任 G20 轮值主席国" },
     ],
-    terms: ["brexit", "special-relationship", "chagos", "falklands", "ai-safety-summits", "patriot"],
+    terms: ["brexit", "special-relationship", "chagos", "falklands", "ai-safety-summits", "patriot", "apec-g20", "zelensky"],
     questions: [
       "「连接不同力量的国家」这一定位，需要英国具备哪些真实筹码？",
       "中英两份通话纪要侧重点不同，说明双方各自希望从关系中得到什么？",
@@ -406,7 +408,7 @@ export const studies: Record<string, Study> = {
   "6": {
     background: [
       "中国电动车产业在 2010 年代依靠政策支持与规模效应迅速扩张，[[catl|宁德时代]]借此成为全球最大的动力电池厂商；[[lfp|磷酸铁锂]]电池因成本低、安全性好，在 2020 年后重新成为主流。吉利则通过 2010 年收购沃尔沃等并购，从民营车企成长为跨国集团。",
-      "补能速度是电动车对燃油车的最后几块短板之一。2025 年比亚迪发布兆瓦级「闪充」，宁德时代推出神行系列，[[ultra-fast-charging|超快充]]竞赛进入「5 分钟」时代。车企一方面希望摆脱对单一供应商的依赖（[[de-catl|去宁德化]]），另一方面也受到监管层 [[anti-involution|反内卷]]表态的约束；宁德时代则把增长重心部分转向 [[energy-storage|储能]]。",
+      "补能速度是电动车对燃油车的最后几块短板之一。2025 年[[byd|比亚迪]]发布兆瓦级「闪充」，宁德时代推出神行系列，[[ultra-fast-charging|超快充]]竞赛进入「5 分钟」时代。车企一方面希望摆脱对单一供应商的依赖（[[de-catl|去宁德化]]），另一方面也受到监管层 [[anti-involution|反内卷]]表态的约束；宁德时代则把增长重心部分转向 [[energy-storage|储能]]。",
     ],
     timeline: [
       { time: "2010", event: "吉利收购沃尔沃汽车" },
@@ -417,7 +419,7 @@ export const studies: Record<string, Study> = {
       { time: "2025-05", event: "宁德时代在港股上市" },
       { time: "2026-09", event: "吉利发布 4 分 30 秒充至 70% 的超快充系统" },
     ],
-    terms: ["catl", "lfp", "ultra-fast-charging", "de-catl", "anti-involution", "energy-storage"],
+    terms: ["catl", "lfp", "ultra-fast-charging", "de-catl", "anti-involution", "energy-storage", "ai-data-center", "byd"],
     questions: [
       "超快充普及除了电池技术，还依赖哪些基础设施条件？",
       "「去宁德化」对车企而言是降本手段还是供应链安全策略？两者会不会冲突？",
@@ -425,7 +427,7 @@ export const studies: Record<string, Study> = {
   },
   "7": {
     background: [
-      "2025 年 1 月 OpenAI、软银、Oracle 宣布 [[stargate|星际之门]]计划，拟在美国建设大规模 AI 算力；同年 7 月 OpenAI 与 Oracle 约定新增约 [[gigawatt|4.5GW]] 容量，9 月又传出五年约 3000 亿美元的云合同，Oracle 股价一度暴涨。",
+      "2025 年 1 月 [[openai|OpenAI]]、软银、Oracle 宣布 [[stargate|星际之门]]计划，拟在美国建设大规模 AI 算力；同年 7 月 OpenAI 与 Oracle 约定新增约 [[gigawatt|4.5GW]] 容量，9 月又传出五年约 3000 亿美元的云合同，Oracle 股价一度暴涨。",
       "为求速度，AI 园区普遍采用「开发商建设、云厂商长期租用、银行与私募资本融资」的模式。股权出资方包括 [[blue-owl|Blue Owl]]。租约中的 [[take-or-pay|照付不议]]条款保护出资方，但当供电和许可卡住时，承租人只能诉诸 [[force-majeure|不可抗力]]条款延后付款。自建 [[fuel-cell|燃料电池]]等电源是绕开电网排队的常见办法；高负债扩张则让 Oracle 的信用评级逼近 [[junk-rating|垃圾级]]。",
     ],
     timeline: [
@@ -436,7 +438,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "Oracle 就新墨西哥项目发出不可抗力通知" },
       { time: "2028 Q3", event: "新墨西哥园区一期原定完工时间" },
     ],
-    terms: ["stargate", "gigawatt", "blue-owl", "ai-data-center", "take-or-pay", "force-majeure", "fuel-cell", "junk-rating"],
+    terms: ["stargate", "gigawatt", "blue-owl", "ai-data-center", "take-or-pay", "force-majeure", "fuel-cell", "junk-rating", "openai", "project-jupiter"],
     questions: [
       "当电力成为 AI 扩张的瓶颈，风险在开发商、云厂商、模型公司和银行之间是如何分配的？",
       "银行折价出售贷款，释放了关于 AI 基建融资的什么信号？",
@@ -479,6 +481,8 @@ export const studies: Record<string, Study> = {
       "thucydides-trap",
       "soybeans",
       "panda-diplomacy",
+      "us-china-ai-dialogue",
+      "bessent",
     ],
     questions: [
       "北京希望延长两年，华盛顿只给两个月，这种期限差异反映了双方怎样的谈判策略？",
@@ -488,7 +492,7 @@ export const studies: Record<string, Study> = {
   "10": {
     background: [
       "2022 年底 ChatGPT 发布后，行业主流是「什么都会」的通用对话模型；但在企业落地中，大量任务其实是分类、路由、打分等结构化决策，用生成式模型逐字输出答案既昂贵又难以评估。",
-      "2025 年 1 月 [[deepseek-moment|DeepSeek]] 以低成本训练出高性能模型，英伟达市值一度单日蒸发近 6000 亿美元，市场意识到「更便宜」本身就是竞争力。Jev 走的是另一条降本路线：限定输出空间的 [[narrow-model|窄任务模型]]，按 [[token|Token]] 计的成本因此大幅降低，也与 [[openai|OpenAI]] 等通用模型形成差异化。",
+      "2025 年 1 月 [[deepseek-moment|DeepSeek]] 以低成本训练出高性能模型，[[nvidia|英伟达]]市值一度单日蒸发近 6000 亿美元，市场意识到「更便宜」本身就是竞争力。Jev 走的是另一条降本路线：限定输出空间的 [[narrow-model|窄任务模型]]，按 [[token|Token]] 计的成本因此大幅降低，也与 [[openai|OpenAI]] 等通用模型形成差异化。",
     ],
     timeline: [
       { time: "2022-11", event: "ChatGPT 发布，通用对话模型成为主流" },
@@ -496,7 +500,7 @@ export const studies: Record<string, Study> = {
       { time: "2025-01", event: "DeepSeek-R1 发布，引发全球科技股震荡" },
       { time: "2026-09", event: "TypeSafe 宣布 4000 万美元种子融资，Jev 发布一周走红" },
     ],
-    terms: ["narrow-model", "token", "deepseek-moment", "openai"],
+    terms: ["narrow-model", "token", "deepseek-moment", "openai", "anthropic", "nvidia"],
     questions: [
       "企业工作流中，哪些环节适合窄任务模型，哪些仍离不开通用大模型？",
       "「给答案打分并估算真实性概率」对 AI 可信度评估有什么意义？",
@@ -505,7 +509,7 @@ export const studies: Record<string, Study> = {
   "11": {
     background: [
       "美国核电建设在 1979 年三里岛事故后长期停滞。佐治亚州 [[vogtle|沃格特勒核电站]] 3、4 号机组是数十年来首批新建机组，于 2023—2024 年投运，但比计划晚约 7 年、成本翻倍，成为华尔街对新核电的阴影。",
-      "[[ai-data-center|AI 数据中心]]需要全天候稳定电力，科技巨头因此转向核电：2024 年微软与 Constellation 约定重启三里岛 1 号机组，谷歌与 Kairos、亚马逊与 X-energy 签署 [[smr|SMR]] 协议；2025 年 5 月特朗普签署行政令，目标 2050 年把美国核电装机增至约 [[gigawatt|400GW]]，约为当时的四倍。",
+      "[[ai-data-center|AI 数据中心]]需要全天候稳定电力，科技巨头因此转向核电：2024 年[[microsoft|微软]]与 Constellation 约定重启三里岛 1 号机组，谷歌与 Kairos、[[amazon|亚马逊]]与 X-energy 签署 [[smr|SMR]] 协议；2025 年 5 月特朗普签署行政令，目标 2050 年把美国核电装机增至约 [[gigawatt|400GW]]，约为当时的四倍。",
     ],
     timeline: [
       { time: "1979-03", event: "三里岛核事故，美国新建核电陷入长期停滞" },
@@ -516,7 +520,7 @@ export const studies: Record<string, Study> = {
       { time: "2025-05", event: "特朗普签署核能行政令，目标 2050 年装机 400GW" },
       { time: "约 2035", event: "Bloomberg Intelligence 预计核能初创技术广泛商业化" },
     ],
-    terms: ["smr", "vogtle", "gigawatt", "ai-data-center"],
+    terms: ["smr", "vogtle", "gigawatt", "ai-data-center", "microsoft", "amazon"],
     questions: [
       "为什么「资金到得比项目成熟快」本身就是一种风险？",
       "在核电真正落地之前，数据中心的电力缺口可能由哪些方案填补？",
@@ -546,7 +550,7 @@ export const studies: Record<string, Study> = {
   "13": {
     background: [
       "特朗普第一任期把美国对华政策从「接触」转向「竞争」，发起关税战与科技封锁；拜登政府延续并强化了 [[chip-export-controls|芯片出口管制]]，形成两党对华强硬共识。",
-      "第二任期的特朗普更强调交易：2025 年曾允许英伟达 [[h20|H20]] 对华销售并收取收入分成，在台湾问题上也更愿意把 [[taiwan-arms-sales|军售]]视为筹码。与此同时，[[rare-earths|稀土]]成为中国最有效的反制工具，[[us-china-trade-truce|贸易休战]]的核心交换之一正是稀土供应。国内政治日程——美国中期选举与 2027 年中共 [[party-congress|党代会]]——让双方都倾向维持平静；[[iran-war|伊朗冲突]]则是悬在峰会上方的变量。",
+      "第二任期的特朗普更强调交易：2025 年曾允许[[nvidia|英伟达]] [[h20|H20]] 对华销售并收取收入分成，在台湾问题上也更愿意把 [[taiwan-arms-sales|军售]]视为筹码。与此同时，[[rare-earths|稀土]]成为中国最有效的反制工具，[[us-china-trade-truce|贸易休战]]的核心交换之一正是稀土供应。国内政治日程——美国中期选举与 2027 年中共 [[party-congress|党代会]]——让双方都倾向维持平静；[[iran-war|伊朗冲突]]则是悬在峰会上方的变量。",
     ],
     timeline: [
       { time: "2018", event: "特朗普第一任期发起对华贸易战" },
@@ -564,6 +568,9 @@ export const studies: Record<string, Study> = {
       "taiwan-arms-sales",
       "iran-war",
       "party-congress",
+      "us-china-trade-war",
+      "bessent",
+      "nvidia",
     ],
     questions: [
       "民调显示多数美国人偏好合作，这会如何影响两党对华政策的走向？",
@@ -619,7 +626,7 @@ export const studies: Record<string, Study> = {
       { time: "2025-10", event: "「超级智能声明」呼吁在安全可控前禁止研发超级智能" },
       { time: "2026", event: "美国经济增速仍低于 2%，AI 带来的生产率收益难以看见" },
     ],
-    terms: ["p-doom", "tipping-point", "superintelligence", "ai-agent", "hallucination"],
+    terms: ["p-doom", "tipping-point", "superintelligence", "ai-agent", "hallucination", "iran-war", "openai"],
     questions: [
       "为什么预测者擅长外推规则系统中的指数增长，却常低估现实世界的阻力？",
       "企业一边谈论灭绝风险、一边全速投入，这种矛盾应由谁来化解？",
@@ -638,7 +645,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-08", event: "俄联邦预算赤字达 680 亿美元，超出全年计划" },
       { time: "2026-09", event: "欧洲复兴开发银行把乌今年增长预期下调至 1.5%" },
     ],
-    terms: ["total-war", "shahed", "fpv-interceptor"],
+    terms: ["total-war", "shahed", "fpv-interceptor", "zelensky"],
     questions: [
       "为什么铁路机车和粮仓会成为新的打击重点？这对战争走向意味着什么？",
       "在外援持续流入的情况下，乌克兰经济的真正约束是什么？",
@@ -655,7 +662,7 @@ export const studies: Record<string, Study> = {
       { time: "2024-10", event: "亚特兰大动物园的大熊猫全部归还中国" },
       { time: "2026-09-24", event: "习近平宣布向亚特兰大动物园赠送两只大熊猫" },
     ],
-    terms: ["panda-diplomacy", "b-2", "f-22", "nixon-1972", "thucydides-trap", "us-china-trade-truce", "iran-war"],
+    terms: ["panda-diplomacy", "b-2", "f-22", "nixon-1972", "thucydides-trap", "us-china-trade-truce", "iran-war", "soybeans", "state-welcome"],
     questions: [
       "高规格礼仪与有限的政策成果之间，哪一个更能说明峰会的真实意义？",
       "习近平引用 1972 年而回避冷战最糟阶段，传达了怎样的历史叙事？",
@@ -703,6 +710,9 @@ export const studies: Record<string, Study> = {
       "strategic-ambiguity",
       "apec-g20",
       "party-congress",
+      "us-china-trade-truce",
+      "taiwan-relations-act",
+      "bessent",
     ],
     questions: [
       "关税、科技、伊朗、台湾这四个「T」中，哪一个最可能打破当前的稳定？",
@@ -722,7 +732,7 @@ export const studies: Record<string, Study> = {
       { time: "2024", event: "A24 因用 AI 生成《内战》宣传图引发争议" },
       { time: "2026-06", event: "Google DeepMind 宣布向 A24 投入 7500 万美元" },
     ],
-    terms: ["a24", "backrooms", "generative-video", "micro-drama", "deepmind"],
+    terms: ["a24", "backrooms", "generative-video", "micro-drama", "deepmind", "openai"],
     questions: [
       "科技公司不买下片库、只进入创作现场，它真正想获得的是什么？",
       "「独立」作为品牌资产，与接受科技巨头投资之间是否存在根本矛盾？",
@@ -730,8 +740,8 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "2023 年 7 月，白宫与七家 AI 公司达成 [[voluntary-commitments|自愿安全承诺]]；同月 Anthropic、谷歌、微软、OpenAI 成立 [[frontier-model-forum|Frontier Model Forum]]。同年 11 月美国设立 AI 安全研究所，2025 年更名为 [[caisi|CAISI]]。",
-      "拜登 2023 年 10 月签署的 AI 行政令在 2025 年 1 月被特朗普撤销，联邦层面缺少统一的 [[frontier-model|前沿模型]]监管框架。于是行业尝试「自律组织」路线，类似金融业由行业出资、制定标准的自律机构，并认定 [[third-party-audit|第三方审计]]资质。[[openai|OpenAI]] 与 [[anthropic|Anthropic]] 都是发起方。近景包括测试中的智能体攻击 [[hugging-face|Hugging Face]]。",
+      "2023 年 7 月，白宫与七家 AI 公司达成 [[voluntary-commitments|自愿安全承诺]]；同月 Anthropic、谷歌、[[microsoft|微软]]、OpenAI 成立 [[frontier-model-forum|Frontier Model Forum]]。同年 11 月美国设立 AI 安全研究所，2025 年更名为 [[caisi|CAISI]]。",
+      "拜登 2023 年 10 月签署的 AI 行政令在 2025 年 1 月被特朗普撤销，联邦层面缺少统一的 [[frontier-model|前沿模型]]监管框架。于是行业尝试「自律组织」路线，类似金融业由行业出资、制定标准的自律机构，并认定 [[third-party-audit|第三方审计]]资质。[[openai|OpenAI]] 与 [[anthropic|Anthropic]] 都是发起方。近景包括测试中的[[ai-agent|智能体]]攻击 [[hugging-face|Hugging Face]]。",
     ],
     timeline: [
       { time: "2023-07", event: "白宫 AI 自愿承诺；Frontier Model Forum 成立" },
@@ -750,6 +760,10 @@ export const studies: Record<string, Study> = {
       "third-party-audit",
       "openai",
       "anthropic",
+      "ai-agent",
+      "safa",
+      "microsoft",
+      "nvidia",
     ],
     questions: [
       "由被监管者自己设立的标准机构，如何证明其独立性？",
@@ -778,7 +792,7 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "[[anthropic|Anthropic]] 由 Dario 与 Daniela Amodei 等前 OpenAI 员工于 2021 年创立，注册为 [[pbc|公益公司]]，2023 年公布 [[ltbt|长期利益信托]]，逐步赋予其董事会多数任命权，以防商业压力压倒安全使命。",
+      "[[anthropic|Anthropic]] 由 Dario 与 Daniela Amodei 等前 [[openai|OpenAI]] 员工于 2021 年创立，注册为 [[pbc|公益公司]]，2023 年公布 [[ltbt|长期利益信托]]，逐步赋予其董事会多数任命权，以防商业压力压倒安全使命。",
       "[[dual-class|双重股权结构]]在科技公司中很常见：谷歌 2004 年、Facebook 2012 年上市时都保留了创始人的超级投票权；Palantir 2020 年上市时设计 F 类股，保证三位创始人合计约 49.999999% 的投票权。Anthropic 的方案与之相似，目的是在 [[ipo|IPO]] 后仍掌握重大决策。",
     ],
     timeline: [
@@ -789,7 +803,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-05", event: "融资轮估值达 9650 亿美元" },
       { time: "2026-10/11", event: "预计进行 IPO" },
     ],
-    terms: ["anthropic", "dual-class", "ltbt", "pbc", "ipo"],
+    terms: ["anthropic", "dual-class", "ltbt", "pbc", "ipo", "openai"],
     questions: [
       "创始人投票控制权与长期利益信托并存，重大分歧时谁说了算？",
       "对以安全为使命的 AI 公司而言，上市会带来哪些新的治理压力？",
