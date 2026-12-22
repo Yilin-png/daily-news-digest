@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EditionHome } from "@/components/edition-home";
-import { editions, getEdition } from "@/lib/news";
+import { editionBalanceLabel, editions, getEdition } from "@/lib/news";
 
 export function generateStaticParams() {
   return editions.map((edition) => ({ date: edition.date }));
@@ -14,14 +14,7 @@ export async function generateMetadata({
   const edition = getEdition(date);
   if (!edition) return { title: "未找到这一期" };
   const briefCount = edition.articles.filter((article) => article.brief).length;
-  const sourceCount = new Set(edition.articles.map((article) => article.source)).size;
-  const balanced =
-    sourceCount > 0 &&
-    [...new Set(edition.articles.map((article) => article.source))].every(
-      (id) => edition.articles.filter((article) => article.source === id).length === 3,
-    );
-  const balanceLabel =
-    balanced && sourceCount === 8 ? "八源各 3 篇" : balanced && sourceCount === 7 ? "七源各 3 篇" : null;
+  const balanceLabel = editionBalanceLabel(edition.articles);
   return {
     title: edition.label,
     description:

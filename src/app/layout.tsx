@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: `%s｜${SITE_NAME}`,
   },
   description:
-    "八家国际与华文媒体每日各选三篇，中文深度总结按日期归档，可切换阅读。",
+    "九家国际与华文媒体每日各选三篇，中文深度总结按日期归档，可切换阅读。",
 };
 
 export const viewport: Viewport = {

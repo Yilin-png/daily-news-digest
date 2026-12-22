@@ -5,7 +5,7 @@ import { FooterSourceLinks } from "@/components/footer-sources";
 import { HeaderNav } from "@/components/header-nav";
 import { ReadingMenu } from "@/components/reading-menu";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { editions } from "@/lib/news";
+import { editionBalanceLabel, editions, latestEdition } from "@/lib/news";
 import { SITE_NAME } from "@/lib/site";
 
 export function SiteHeader() {
@@ -51,12 +51,9 @@ export function SiteFooter() {
             {SITE_NAME}
           </p>
           <p>
-            {editions.every(
-              (edition) =>
-                edition.articles.length === editions[0]?.articles.length &&
-                edition.articles.every((article) => !article.brief),
-            )
-              ? `已收录 ${editions.length} 期 · 每期 ${editions[0]?.articles.length ?? 0} 条 · 八源各 3 篇 · 标题全中文 · 全文深度总结`
+            {latestEdition.articles.every((article) => !article.brief) &&
+            editionBalanceLabel(latestEdition.articles)
+              ? `已收录 ${editions.length} 期 · 每期 ${latestEdition.articles.length} 条 · ${editionBalanceLabel(latestEdition.articles)} · 标题全中文 · 全文深度总结`
               : `已收录 ${editions.length} 期 · 标题全中文 · 全文深度总结`}
           </p>
           <p>按日期切换阅读，往期内容会保留。</p>
