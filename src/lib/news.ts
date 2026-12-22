@@ -98,7 +98,8 @@ export type SourceId =
   | "economist"
   | "nyt"
   | "initium"
-  | "information";
+  | "information"
+  | "barrons";
 
 export type Topic =
   | "中美峰会"
@@ -159,7 +160,23 @@ export const sources: Source[] = [
   { id: "nyt", name: "纽约时报", en: "The New York Times", color: "#111827" },
   { id: "initium", name: "端传媒", en: "Initium Media", color: "#0f766e" },
   { id: "information", name: "The Information", en: "The Information", color: "#2563eb" },
+  { id: "barrons", name: "巴伦周刊", en: "Barron's", color: "#9a3412" },
 ];
+
+const SOURCE_COUNT_WORDS = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十"];
+
+/** Label such as「八源各 3 篇」when every source in the edition has exactly 3 articles. */
+export function editionBalanceLabel(
+  articles: ReadonlyArray<Pick<Article, "source">>,
+): string | null {
+  const sourceIds = [...new Set(articles.map((article) => article.source))];
+  const balanced =
+    sourceIds.length > 0 &&
+    sourceIds.every((id) => articles.filter((article) => article.source === id).length === 3);
+  if (!balanced) return null;
+  const word = SOURCE_COUNT_WORDS[sourceIds.length];
+  return word ? `${word}源各 3 篇` : null;
+}
 
 export const topics: Topic[] = [
   "中美峰会",

@@ -10,6 +10,7 @@ import { conceptMentionCount } from "@/lib/knowledge";
 import {
   INFORMATION_BRIEF_DISCLAIMER,
   articleHref,
+  editionBalanceLabel,
   editions,
   getSource,
   readingMinutes,
@@ -22,12 +23,7 @@ export function EditionHome({ edition }: { edition: Edition }) {
   const lead = edition.articles[0];
   const briefCount = edition.articles.filter((article) => article.brief).length;
   const fullCount = edition.articles.length - briefCount;
-  const sourceIds = [...new Set(edition.articles.map((article) => article.source))];
-  const balanced =
-    sourceIds.length > 0 &&
-    sourceIds.every((id) => edition.articles.filter((article) => article.source === id).length === 3);
-  const balanceLabel =
-    balanced && sourceIds.length === 8 ? "八源各 3 篇" : balanced && sourceIds.length === 7 ? "七源各 3 篇" : null;
+  const balanceLabel = editionBalanceLabel(edition.articles);
   const hubs = [...concepts]
     .map((concept) => ({ concept, n: conceptMentionCount(concept.id) }))
     .sort((a, b) => b.n - a.n)
