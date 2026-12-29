@@ -314,7 +314,7 @@ export const studies: Record<string, Study> = {
       { time: "11月24日", event: "戴尔营收549亿美元；截至10月30日人工智能服务器在手订单1323亿美元" },
       { time: "全年指引", event: "戴尔营收调至2020亿美元，人工智能服务器收入调至780亿美元" },
     ],
-    terms: ["ai-data-center", "gigawatt", "hyperscaler", "neocloud", "hbm"],
+    terms: ["ai-data-center", "gigawatt", "hyperscaler", "neocloud", "hbm", "ai-agent"],
     questions: [
       "戴尔第三财季营收、人工智能服务器收入，以及截至10月30日的在手订单分别是多少？",
       "戴尔和慧与分别把内存等零部件的供应紧张看到哪一年？当季602亿美元订单做了哪些审核？",
@@ -322,8 +322,8 @@ export const studies: Record<string, Study> = {
   },
   2: {
     background: [
-      "财新报道，Hunterbrook Capital于11月19日宣布建立AMD空头仓位后，首席执行官苏姿丰没有出来逐条反驳。她1969年11月7日生于台南，2012年1月加入AMD，2014年10月成为公司第一位女性首席执行官。当时服务器份额被英特尔压在5%以下，她把研发集中到Zen；2017年3月第一代Ryzen上市，同年发布EPYC，此后x86服务器份额从个位数回到两成以上。2022年2月，公司以490亿美元完成对赛灵思的收购。2026年第三季度数据中心收入85亿美元，同比增长97%，占总营收64%，一年前还是47%；客户端与游戏合计37亿美元，同比下降8%，其中游戏跌40%。当季净利润24.28亿美元，同比增长95%，毛利率54%。指引第四季度营收170亿美元、上下浮动3%，并预计2027年营收增长80%以上，数据中心占八成。",
-      "机架级系统Helios走开放标准，客户可以自选交换机；[[nvidia|英伟达]]的GB200和GB300则是从图形处理器到整机柜的封闭系统。微软、Meta、甲骨文和[[openai|OpenAI]]愿意分批采购，图的是能议价、不被一家锁死。支撑交付的代价，是算力租赁担保、云容量兜底和低价认股权证，合计约280亿美元[[off-balance|表外承诺]]。做空报告问订单里有多少真实需求、有多少是融资安排“创造”的。公司没有否认承诺，只拒绝“需求被人为扭曲”的判断。软件仍是短板：CUDA已积累近20年，自定义算子一写，迁移成本就显现。她更能拿下的是推理、智能体、微调和科学计算；最前沿的[[frontier-model|基础模型]]预训练仍留在英伟达。2026年，英伟达在人工智能加速器上的收入仍是AMD的数倍。[[hyperscaler|超大规模]]客户要的，是一个可以切换的第二供应商。",
+      "财新报道，Hunterbrook Capital于11月19日宣布建立AMD空头仓位后，首席执行官苏姿丰没有出来逐条反驳。她1969年11月7日生于台南，2012年1月加入AMD，2014年10月成为公司第一位女性首席执行官。当时服务器份额被英特尔压在5%以下，她把研发集中到Zen；2017年3月第一代Ryzen上市，同年发布EPYC，此后x86服务器份额从个位数回到两成以上。2022年2月，公司以490亿美元完成对赛灵思的收购。2026年第三季度[[ai-data-center|数据中心]]收入85亿美元，同比增长97%，占总营收64%，一年前还是47%；客户端与游戏合计37亿美元，同比下降8%，其中游戏跌40%。当季净利润24.28亿美元，同比增长95%，毛利率54%。指引第四季度营收170亿美元、上下浮动3%，并预计2027年营收增长80%以上，数据中心占八成。",
+      "机架级系统Helios走开放标准，客户可以自选交换机；[[nvidia|英伟达]]的GB200和GB300则是从图形处理器到整机柜的封闭系统。[[microsoft|微软]]、Meta、[[oracle|甲骨文]]和[[openai|OpenAI]]愿意分批采购，图的是能议价、不被一家锁死。支撑交付的代价，是算力租赁担保、云容量兜底和低价认股权证，合计约280亿美元[[off-balance|表外承诺]]。做空报告问订单里有多少真实需求、有多少是融资安排“创造”的。公司没有否认承诺，只拒绝“需求被人为扭曲”的判断。软件仍是短板：CUDA已积累近20年，自定义算子一写，迁移成本就显现。她更能拿下的是推理、[[ai-agent|智能体]]、微调和科学计算；最前沿的[[frontier-model|基础模型]]预训练仍留在英伟达。2026年，英伟达在人工智能加速器上的收入仍是AMD的数倍。[[hyperscaler|超大规模]]客户要的，是一个可以切换的第二供应商。",
     ],
     timeline: [
       { time: "2012年1月、2014年10月", event: "苏姿丰加入AMD，并成为公司第一位女性首席执行官" },
@@ -332,7 +332,7 @@ export const studies: Record<string, Study> = {
       { time: "11月19日", event: "Hunterbrook宣布建立AMD空头仓位" },
       { time: "2026年第三季度", event: "数据中心收入85亿美元，占总营收64%；表外承诺约280亿美元" },
     ],
-    terms: ["nvidia", "openai", "off-balance", "frontier-model", "hyperscaler"],
+    terms: ["nvidia", "openai", "off-balance", "frontier-model", "hyperscaler", "ai-data-center", "ai-agent", "oracle", "microsoft"],
     questions: [
       "2026年第三季度数据中心收入是多少、占总营收多少？一年前这一比例是多少？",
       "约280亿美元的表外承诺包括哪三类安排？公司是否否认这些承诺存在？",
@@ -359,7 +359,7 @@ export const studies: Record<string, Study> = {
   4: {
     background: [
       "金融时报报道，偏重科技股的纳斯达克100指数本月下跌8%，有望录得自2022年12月以来最差的单月表现。存储公司Sandisk市值几乎腰斩，[[nvidia|英伟达]]、Marvell和美光均跌去逾四分之一。感恩节前的周三，指数盘中一度下跌近5%，收盘只略低。波动率指数VIX本月一度升至40点，超过10月低点的两倍。一组欧洲科技股11月已跌10%。高盛的Vincent Lin说，对冲基金客户通过增加空头变得更谨慎。Vanda的数据显示，散户11月买入了[[anthropic|Anthropic]]和英伟达，却以新冠疫情以来最快的速度撤离其余部分。道富托管数据显示，过去六周机构已把科技股相对基准的超配仓位减半。资金涌入国债，十年期[[ten-year-yield|美国国债收益率]]较10月高点回落0.5个百分点，降至4.9%以下。",
-      "新闻并没有解开定价困境。Anthropic上周的[[ipo|首次公开募股]]几天后跌破发行价。周一黄仁勋恢复首席执行官职务，涨势很快消退；不到两周前，市场还因其婚外情下跌，其中一名对象是正因涉嫌芯片走私接受调查的客户。Man Group的Kristina Hooper说，故事围绕的是人工智能资本开支，正由中期选举和利率驱动。抛售集中在半导体、[[picks-and-shovels|存储]]和能源。出租算力的Nebius和[[coreweave|CoreWeave]]本月分别下跌45%和22%，[[hyperscaler|超大规模]]云厂商相对无损：亚马逊和Meta大致持平，Alphabet仅跌2.4%。衡量全球科技股的MSCI指数，前瞻市盈率略低于13倍，大约只相当于1月的一半，为2012年以来最低。纳斯达克100指数在2026年仍上涨3%。对冲基金被挤出的仓位里，也包括[[neocloud|新型云服务商]]。",
+      "新闻并没有解开定价困境。Anthropic上周的[[ipo|首次公开募股]]几天后跌破发行价。周一黄仁勋恢复首席执行官职务，涨势很快消退；不到两周前，市场还因其婚外情下跌，其中一名对象是正因涉嫌芯片走私接受调查的客户。Man Group的Kristina Hooper说，故事围绕的是人工智能资本开支，正由中期选举和利率驱动。抛售集中在半导体、[[picks-and-shovels|存储]]和能源。出租算力的Nebius和[[coreweave|CoreWeave]]本月分别下跌45%和22%，[[hyperscaler|超大规模]]云厂商相对无损：[[amazon|亚马逊]]和Meta大致持平，Alphabet仅跌2.4%。衡量全球科技股的MSCI指数，前瞻市盈率略低于13倍，大约只相当于1月的一半，为2012年以来最低。纳斯达克100指数在2026年仍上涨3%。对冲基金被挤出的仓位里，也包括[[neocloud|新型云服务商]]。",
     ],
     timeline: [
       { time: "本月", event: "纳斯达克100下跌8%；VIX一度升至40点；欧洲科技股下跌10%" },
@@ -368,7 +368,7 @@ export const studies: Record<string, Study> = {
       { time: "周一", event: "黄仁勋复职带来的涨势很快消退" },
       { time: "估值", event: "全球科技股前瞻市盈率略低于13倍，为2012年以来最低" },
     ],
-    terms: ["nvidia", "anthropic", "ten-year-yield", "ipo", "picks-and-shovels", "coreweave", "hyperscaler", "neocloud"],
+    terms: ["nvidia", "anthropic", "ten-year-yield", "ipo", "picks-and-shovels", "coreweave", "hyperscaler", "neocloud", "ai-bubble", "us-treasuries", "amazon"],
     questions: [
       "纳斯达克100本月跌了多少？十年期美国国债收益率较10月高点回落了多少、现在在什么水平之下？",
       "Nebius、CoreWeave、Alphabet本月分别跌了多少？全球科技股前瞻市盈率降到了多少倍？",
@@ -440,7 +440,7 @@ export const studies: Record<string, Study> = {
       { time: "12月8日至9日", event: "投资者仍压倒性预期再次加息" },
       { time: "鲍曼的数字", event: "人工智能相关债务今年有望超过8000亿美元，表外承诺估计超过其三倍" },
     ],
-    terms: ["kevin-warsh", "pce", "second-round-effects", "nvidia", "bessent", "off-balance"],
+    terms: ["kevin-warsh", "pce", "second-round-effects", "nvidia", "bessent", "off-balance", "ai-data-center"],
     questions: [
       "10月剔除食品和能源的关键指标同比是多少，相比9月和2025年3月如何？",
       "鲍曼所说的人工智能相关债务和表外承诺各是什么规模？投资者预期下一次加息会议是哪两天？",
@@ -474,7 +474,7 @@ export const studies: Record<string, Study> = {
       { time: "近期订单", event: "一家中国航司同意购买50架目录价74亿美元的波音737 Max" },
       { time: "建议", event: "阻止认证C919在美国运营，并收紧对外国收购美国航空航天公司的审查" },
     ],
-    terms: ["chip-export-controls", "cfius", "china-exposure"],
+    terms: ["chip-export-controls", "cfius", "china-exposure", "nvidia"],
     questions: [
       "委员会点名的三家美国企业是哪些？它建议联邦航空管理局对C919做什么？",
       "那家中国航司同意购买多少架波音737 Max，目录价一共多少？空客为什么拿走了更大份额？",
@@ -518,8 +518,8 @@ export const studies: Record<string, Study> = {
   },
   13: {
     background: [
-      "《经济学人》报道，[[anthropic|Anthropic]]于11月19日上市的同一周，英国[[neocloud|新云]]公司[[nscale|Nscale]]仍被政府当成人工智能冠军。澳大利亚籍创始人Josh Payne十年前还在煤矿工作，如今向这场淘金热售卖[[picks-and-shovels|铁镐与铁锹]]。两年半里，已签署合同的价值从1亿美元跃升至1060亿美元。《时代》周刊把32岁的他列为最有影响力的人物之一。[[nvidia|英伟达]]的黄仁勋说，从未见过一家初创公司如此腾空而起。公司今年9月提交纽约证券交易所上市申请，据报寻求350亿美元估值。前身是可再生能源比特币矿工Arkon Energy，2023年开始改造在挪威买下的Glomfjord数据中心，随后把总部迁到英国。它还想掌握更多技术栈：自有土地和电力、一家提高任务效率的软件公司，以及[[embodied-ai|人形机器人]]公司Figure AI的股份。",
-      "2026年前九个月，公司只实现3.08亿美元收入，债务却膨胀至55亿美元。尚未履行的合同规模几乎与[[coreweave|CoreWeave]]相当，收入却只有后者的4%。Glomfjord扩建已经延期。英格兰东北部那个欧洲最大数据中心项目之一，因合作伙伴OpenAI以英国繁文缛节和能源成本高昂为由退出而告吹。与[[microsoft|微软]]合作的英国最强超级计算机，也在官员表示要到2030年代才能接入电网后关停。Anthropic已就Monarch的算力达成450亿美元协议，但招股书承认，无法保证能为计划在那里建造的超大数据中心筹到资金。微软与Anthropic合计占合同价值的五分之四以上。澳大利亚的Firmus在10月搁置上市，CoreWeave股价大跌。Gartner估计，到2030年80%的新云公司将不再作为独立实体存在。董事会里唯一的英国人是前副首相尼克·克莱格。在各国担忧[[tech-sovereignty|过度依赖美中技术]]时，一家英国公司看起来更中立，可它手里大多仍是尚未建成的机房和英伟达的芯片。",
+      "《经济学人》报道，[[anthropic|Anthropic]]于11月19日上市的同一周，英国[[neocloud|新云]]公司[[nscale|Nscale]]仍被政府当成人工智能冠军。澳大利亚籍创始人Josh Payne十年前还在煤矿工作，如今向这场淘金热售卖[[picks-and-shovels|铁镐与铁锹]]。两年半里，已签署合同的价值从1亿美元跃升至1060亿美元。《时代》周刊把32岁的他列为最有影响力的人物之一。[[nvidia|英伟达]]的黄仁勋说，从未见过一家初创公司如此腾空而起。公司今年9月提交纽约证券交易所上市申请，据报寻求350亿美元估值。前身是可再生能源比特币矿工Arkon Energy，2023年开始改造在挪威买下的Glomfjord[[ai-data-center|数据中心]]，随后把总部迁到英国。它还想掌握更多技术栈：自有土地和电力、一家提高任务效率的软件公司，以及[[embodied-ai|人形机器人]]公司Figure AI的股份。",
+      "2026年前九个月，公司只实现3.08亿美元收入，债务却膨胀至55亿美元。尚未履行的合同规模几乎与[[coreweave|CoreWeave]]相当，收入却只有后者的4%。Glomfjord扩建已经延期。英格兰东北部那个欧洲最大数据中心项目之一，因合作伙伴[[openai|OpenAI]]以英国繁文缛节和能源成本高昂为由退出而告吹。与[[microsoft|微软]]合作的英国最强超级计算机，也在官员表示要到2030年代才能接入电网后关停。Anthropic已就Monarch的算力达成450亿美元协议，但招股书承认，无法保证能为计划在那里建造的超大数据中心筹到资金。微软与Anthropic合计占合同价值的五分之四以上。澳大利亚的Firmus在10月搁置上市，CoreWeave股价大跌。Gartner估计，到2030年80%的新云公司将不再作为独立实体存在。董事会里唯一的英国人是前副首相尼克·克莱格。在各国担忧[[tech-sovereignty|过度依赖美中技术]]时，一家英国公司看起来更中立，可它手里大多仍是尚未建成的机房和英伟达的芯片。",
     ],
     timeline: [
       { time: "2023年", event: "开始改造挪威Glomfjord数据中心，随后把总部迁至英国" },
@@ -528,7 +528,7 @@ export const studies: Record<string, Study> = {
       { time: "11月19日", event: "Anthropic上市；Nscale已签合同价值1060亿美元" },
       { time: "2026年前九个月", event: "收入3.08亿美元，债务55亿美元" },
     ],
-    terms: ["anthropic", "neocloud", "nscale", "picks-and-shovels", "nvidia", "embodied-ai", "coreweave", "microsoft", "tech-sovereignty"],
+    terms: ["anthropic", "neocloud", "nscale", "picks-and-shovels", "nvidia", "embodied-ai", "coreweave", "microsoft", "tech-sovereignty", "ai-data-center", "openai"],
     questions: [
       "Nscale已签署合同的价值从多少跃升到多少？2026年前九个月的收入和债务分别是多少？",
       "微软和Anthropic合计占合同价值的多少？英格兰东北部的项目为什么告吹？",
@@ -573,7 +573,7 @@ export const studies: Record<string, Study> = {
   16: {
     background: [
       "纽约时报报道，密苏里州堪萨斯城市政委员会本月一致否决了在市中心建造一座20层[[ai-data-center|数据中心]]的方案。总部位于迈阿密的Revitalization Unlimited想在一所学校、一座卡巴莱剧院和一家餐厅附近，拆除建于1900年、已列入国家史迹名录的西部报业联盟大厦，盖一座砖石外立面的塔楼。设计方SOM构想的是384英尺高、14.1万平方英尺的建筑，高度将超过当地除少数几栋之外的所有建筑，一楼设零售，并包含冷却和发电。方案没有写“人工智能”，也没有点名租户。今年1月，该公司还说过要继续保护这座刚刚翻新的建筑。市长公开反对。今夏市政府收到400多封反对信。",
-      "皮尤的数据显示，全美已有3000多座数据中心在运营，截至今春另有1500多座在建或规划，绝大多数计划落在南部和中西部。纽约大学的报告称，逾97%位于城市核心及紧邻地带，其余平均距离城市边缘仅8.5英里；[[hyperscaler|谷歌和Meta]]在堪萨斯城北部就有占地数百英亩的设施。别处的高楼方案也在推进：Meta在新加坡有一座11层滨河机房，圣何塞一座11层正在审查，洛杉矶拟建13层，芝加哥计划改造一座99年历史的12层地标的一半，阿姆斯特丹的活动人士则冲进了计划建造三座高塔的微软工地。离岸、海底和[[orbital-datacenter|太空太阳能枢纽]]也被拿来讨论。批评者怀疑Revitalization更想用历史保护地役权做税收操作。首席执行官Steve Austin说最终并未就该物业作扣除，预计造价1.83亿美元，并称塔楼每年将创造1570万美元本地支出。公司表示正在“评估下一步”。",
+      "皮尤的数据显示，全美已有3000多座数据中心在运营，截至今春另有1500多座在建或规划，绝大多数计划落在南部和中西部。纽约大学的报告称，逾97%位于城市核心及紧邻地带，其余平均距离城市边缘仅8.5英里；[[hyperscaler|谷歌和Meta]]在堪萨斯城北部就有占地数百英亩的设施。别处的高楼方案也在推进：Meta在新加坡有一座11层滨河机房，圣何塞一座11层正在审查，洛杉矶拟建13层，芝加哥计划改造一座99年历史的12层地标的一半，阿姆斯特丹的活动人士则冲进了计划建造三座高塔的[[microsoft|微软]]工地。离岸、海底和[[orbital-datacenter|太空太阳能枢纽]]也被拿来讨论。批评者怀疑Revitalization更想用历史保护地役权做税收操作。首席执行官Steve Austin说最终并未就该物业作扣除，预计造价1.83亿美元，并称塔楼每年将创造1570万美元本地支出。公司表示正在“评估下一步”。",
     ],
     timeline: [
       { time: "1900年", event: "西部报业联盟大厦建成，现已列入国家史迹名录" },
@@ -582,7 +582,7 @@ export const studies: Record<string, Study> = {
       { time: "本月", event: "市政委员会一致否决20层方案" },
       { time: "全国存量", event: "已有3000多座在运营，另有1500多座在建或规划" },
     ],
-    terms: ["ai-data-center", "hyperscaler", "orbital-datacenter"],
+    terms: ["ai-data-center", "hyperscaler", "orbital-datacenter", "microsoft"],
     questions: [
       "被否决的塔楼高多少英尺、面积多少？开发商预计造价多少？",
       "纽约大学的报告称，百分之多少的数据中心位于城市核心及紧邻地带？全美已运营的大约有多少座？",
@@ -618,7 +618,7 @@ export const studies: Record<string, Study> = {
       { time: "自10月初", event: "Caplight看到人工智能初创的卖盘兴趣显著高于买盘" },
       { time: "周二", event: "Anthropic收于81.90美元，低于83美元发行价，较开始交易下跌27%" },
     ],
-    terms: ["anthropic", "ipo", "openai", "annualized-revenue"],
+    terms: ["anthropic", "ipo", "openai", "annualized-revenue", "ai-data-center", "nvidia"],
     questions: [
       "Anthropic周二的收盘价、发行价，以及较上周四开始交易的跌幅分别是多少？筹资大约多少？",
       "OpenAI本月融资的估值是多少？Higgsfield 9月的营收和计算花费分别接近多少？",
@@ -707,7 +707,7 @@ export const studies: Record<string, Study> = {
       { time: "第三季度", event: "对企业的销售翻了一番，已占营收的大部分" },
       { time: "近几周", event: "向部分客户表示正在开发Athena，但没有时间表和定价" },
     ],
-    terms: ["openai", "ai-agent", "anthropic"],
+    terms: ["openai", "ai-agent", "anthropic", "nvidia"],
     questions: [
       "Athena被比作哪一类数据工具，它要帮智能体区分哪些容易混淆的指标？",
       "布罗克曼说第三季度对企业的销售发生了什么变化？Frontier是什么时候推出的？",
@@ -716,7 +716,7 @@ export const studies: Record<string, Study> = {
   24: {
     background: [
       "《信息报》报道，黄仁勋在特朗普安排下回到[[nvidia|英伟达]]，工作可能比离职前更难。他曾就婚外情向部分高管撒谎，这是最初辞职的一个关键原因，行业分析师认为他需要重建与供应商和高管的信任。商务部和司法部仍在调查曾是大客户的Megaspeed，以及服务器机柜制造商超微电脑；据报道，[[sec|证券交易委员会]]也在调查公司。下周他将先在仍由共和党主导的委员会面前闭门作证，民主党1月掌权后听证还会加剧。耶鲁的Jeffrey Sonnenfeld问，他把大量时间花在证人席上，还怎么当首席执行官。周二盘前股价下跌5%，周一上涨31%的热情正在冷却。周一收于165美元，较10月初高点低了31%，周二早盘约157美元。",
-      "一位云业务高管说，最大的挑战是[[amazon|亚马逊]]、谷歌、[[microsoft|微软]]乃至[[openai|OpenAI]]越来越依赖自研芯片。Cantor的CJ Muse认为，为消除疑虑，他可能得调整董事会，包括11月12日刚被任命为首位董事长的哈维·琼斯；美国政府会希望看到一位敢于发声的独立董事长。另一重隐忧是对[[neocloud|新兴云厂商]]的财务支持：首席财务官科莱特·克雷斯在他短暂缺席期间任临时首席执行官，上周承诺会以更有纪律的方式提供融资。[[coreweave|CoreWeave]]等公司部分债券收益率已经飙升。华盛顿会继续分走注意力。伊丽莎白·沃伦称恢复职务“鲁莽”，她将出任参议院银行委员会主席。哈基姆·杰夫里斯称这次回归“站不住脚、不负责任、令人费解”。汤姆·科顿写道，与Megaspeed的争议只是冰山一角。商务部上周推进规则，限制中国企业经东南亚[[ai-data-center|数据中心]]获取先进芯片，周一又把Megaspeed列入[[entity-list|贸易黑名单]]。一名前官员担心，特朗普的力挺会让商务部在执行新规时退让。",
+      "一位云业务高管说，最大的挑战是[[amazon|亚马逊]]、谷歌、[[microsoft|微软]]乃至[[openai|OpenAI]]越来越依赖自研芯片。Cantor的CJ [[muse|Muse]]认为，为消除疑虑，他可能得调整董事会，包括11月12日刚被任命为首位董事长的哈维·琼斯；美国政府会希望看到一位敢于发声的独立董事长。另一重隐忧是对[[neocloud|新兴云厂商]]的财务支持：首席财务官科莱特·克雷斯在他短暂缺席期间任临时首席执行官，上周承诺会以更有纪律的方式提供融资。[[coreweave|CoreWeave]]等公司部分债券收益率已经飙升。华盛顿会继续分走注意力。伊丽莎白·沃伦称恢复职务“鲁莽”，她将出任参议院银行委员会主席。哈基姆·杰夫里斯称这次回归“站不住脚、不负责任、令人费解”。汤姆·科顿写道，与Megaspeed的争议只是冰山一角。商务部上周推进规则，限制中国企业经东南亚[[ai-data-center|数据中心]]获取先进芯片，周一又把Megaspeed列入[[entity-list|贸易黑名单]]。一名前官员担心，特朗普的力挺会让商务部在执行新规时退让。",
     ],
     timeline: [
       { time: "11月12日", event: "哈维·琼斯被任命为英伟达首位董事长" },
@@ -725,7 +725,7 @@ export const studies: Record<string, Study> = {
       { time: "周二盘前", event: "股价下跌5%，早盘约157美元" },
       { time: "下周、1月", event: "先在共和党主导的委员会闭门作证；民主党1月掌权后听证加剧" },
     ],
-    terms: ["nvidia", "sec", "amazon", "microsoft", "openai", "neocloud", "coreweave", "ai-data-center", "entity-list"],
+    terms: ["nvidia", "sec", "amazon", "microsoft", "openai", "neocloud", "coreweave", "ai-data-center", "entity-list", "chip-export-controls", "muse"],
     questions: [
       "周一收盘价是多少，较10月初高点低了多少？周二盘前又跌了多少？",
       "商务部、司法部和据报的证券交易委员会分别在查什么？Megaspeed周几被列入贸易黑名单？",

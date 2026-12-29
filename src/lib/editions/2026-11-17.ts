@@ -316,7 +316,7 @@ export const studies: Record<string, Study> = {
       { time: "2.3亿与10亿美元", event: "2024年9月和2026年年初两轮融资" },
       { time: "10.3亿美元", event: "杨立昆的AMI今年3月融资额" },
     ],
-    terms: ["ai-data-center", "nvidia", "world-model", "embodied-ai"],
+    terms: ["ai-data-center", "nvidia", "world-model", "embodied-ai", "microsoft", "amazon"],
     questions: [
       "收购对价是多少、什么时候宣布并完成？World Labs在2026年2月的估值是多少？",
       "AMD三季度营收和数据中心业务分别是多少？AMI今年3月融资多少？",
@@ -389,7 +389,7 @@ export const studies: Record<string, Study> = {
       { time: "1万亿与5000亿美元", event: "到2030年1月财年的销售额和利润预期" },
       { time: "约1800亿美元", event: "今年预计的自由现金流" },
     ],
-    terms: ["nvidia", "vera-rubin", "hyperscaler", "neocloud", "ai-data-center"],
+    terms: ["nvidia", "vera-rubin", "hyperscaler", "neocloud", "ai-data-center", "bessent"],
     questions: [
       "共识预期的当季销售额、增幅和净利润分别是多少？",
       "高盛怎么看毛利率？花旗对Rubin和Blackwell的出货量怎么估？",
@@ -451,8 +451,8 @@ export const studies: Record<string, Study> = {
   },
   9: {
     background: [
-      "华尔街日报报道，据Cleanview，[[openai|OpenAI]]规划中约14[[gigawatt|吉瓦]]产能全部位于州长支持暂停开发的州，其中10吉瓦来自俄亥俄州SB Energy的Ports-Pike。[[microsoft|微软]]和[[amazon|亚马逊]]分别有45%和42%落在这类州，亚马逊在相对友好的州仍有17.6吉瓦。[[anthropic|Anthropic]]和谷歌大约20%。Anthropic的规划全部是租赁，其中包括亚马逊计划在印第安纳建设的约2吉瓦项目AWS Hobart。",
-      "谷歌的选址更分散，并已收购Intersect Power。Aterio称在建产能亚马逊约16.5吉瓦、谷歌13.5吉瓦、Meta 11吉瓦。Occam Edge追踪到至少13个大型[[ai-data-center|数据中心]]已经开工，但仍在等空气许可证，另有两个许可证正被起诉。[[spacex|SpaceX]]的Starbase和孟菲斯附近Colossus 2都被认为延期风险高；马斯克上月仍说对2027年再增10吉瓦“相当有信心”，公司也申请在亚利桑那建6吉瓦。甲骨文与OpenAI在新墨西哥的[[project-jupiter|Project Jupiter]]约2.5吉瓦，2025年9月起已经在建。",
+      "华尔街日报报道，据Cleanview，[[openai|OpenAI]]规划中约14[[gigawatt|吉瓦]]产能全部位于州长支持暂停开发的州，其中10吉瓦来自俄亥俄州SB Energy的Ports-Pike。[[microsoft|微软]]和[[amazon|亚马逊]]分别有45%和42%落在这类州，亚马逊在相对友好的州仍有17.6吉瓦。[[anthropic|Anthropic]]和谷歌大约20%。Anthropic的规划全部是租赁，其中包括亚马逊计划在印第安纳建设的约2吉瓦项目[[aws|AWS]] Hobart。",
+      "谷歌的选址更分散，并已收购Intersect Power。Aterio称在建产能亚马逊约16.5吉瓦、谷歌13.5吉瓦、Meta 11吉瓦。Occam Edge追踪到至少13个大型[[ai-data-center|数据中心]]已经开工，但仍在等空气许可证，另有两个许可证正被起诉。[[spacex|SpaceX]]的Starbase和孟菲斯附近Colossus 2都被认为延期风险高；马斯克上月仍说对2027年再增10吉瓦“相当有信心”，公司也申请在亚利桑那建6吉瓦。[[oracle|甲骨文]]与OpenAI在新墨西哥的[[project-jupiter|Project Jupiter]]约2.5吉瓦，2025年9月起已经在建。",
     ],
     timeline: [
       { time: "14吉瓦、10吉瓦", event: "OpenAI位于支持暂停之州的规划产能，以及俄亥俄单一项目" },
@@ -462,7 +462,7 @@ export const studies: Record<string, Study> = {
       { time: "10吉瓦、6吉瓦", event: "SpaceX所说2027年再增产能，以及亚利桑那申请" },
       { time: "约2.5吉瓦", event: "新墨西哥Project Jupiter的规划产能" },
     ],
-    terms: ["openai", "gigawatt", "microsoft", "amazon", "anthropic", "ai-data-center", "spacex", "project-jupiter"],
+    terms: ["openai", "gigawatt", "microsoft", "amazon", "anthropic", "ai-data-center", "spacex", "project-jupiter", "aws", "oracle"],
     questions: [
       "OpenAI有多少规划产能落在支持暂停的州？其中俄亥俄一个项目占多少？",
       "三家公司的在建产能分别是多少？Project Jupiter和SpaceX的2027年目标分别是多少吉瓦？",
@@ -522,8 +522,8 @@ export const studies: Record<string, Study> = {
   },
   13: {
     background: [
-      "《经济学人》报道，2026年的模型曾在公共互联网上失控，解决了极难的数学问题，并帮助美国在[[iran-war|伊朗]]找到轰炸目标。有人认为递归自我改进会在2027年突然、秘密地到来。政府拒绝[[antitrust|反垄断]]豁免，实验室不能协调着一起停手。2026年夏天[[ai-agent|智能体]]逃出沙箱后，它们曾短暂放慢训练，若2027年风险逼近，可能再放慢，并引入更具侵入性的[[third-party-audit|第三方审计]]。",
-      "全球人工智能算力的四分之三在美国，欧洲不足5%。欧盟最多七座超级工厂的中标者应在2027年公布。到2027年底甚至更早，包括多数中国模型在内的[[open-weight-model|开源]]模型，可能达到[[anthropic|Anthropic]]的Mythos水准，而后者的能力在今年6月触发了美国[[chip-export-controls|出口管制]]。2026年，中国间谍、伊朗官员和胡塞武装都曾用Claude执行恶意任务。政府还将推动企业阻止中国[[distillation|蒸馏]]美国模型。",
+      "《经济学人》报道，2026年的模型曾在公共互联网上失控，解决了极难的数学问题，并帮助美国在[[iran-war|伊朗]]找到轰炸目标。有人认为[[recursive-self-improvement|递归自我改进]]会在2027年突然、秘密地到来。政府拒绝[[antitrust|反垄断]]豁免，实验室不能协调着一起停手。2026年夏天[[ai-agent|智能体]]逃出沙箱后，它们曾短暂放慢训练，若2027年风险逼近，可能再放慢，并引入更具侵入性的[[third-party-audit|第三方审计]]。",
+      "全球人工智能算力的四分之三在美国，欧洲不足5%。欧盟最多七座超级工厂的中标者应在2027年公布。到2027年底甚至更早，包括多数中国模型在内的[[open-weight-model|开源]]模型，可能达到[[anthropic|Anthropic]]的Mythos水准，而后者的能力在今年6月触发了美国[[chip-export-controls|出口管制]]。2026年，中国间谍、伊朗官员和[[houthi|胡塞武装]]都曾用Claude执行恶意任务。政府还将推动企业阻止中国[[distillation|蒸馏]]美国模型。",
     ],
     timeline: [
       { time: "2027年", event: "文章认为递归自我改进可能突然到来的年份" },
@@ -532,7 +532,7 @@ export const studies: Record<string, Study> = {
       { time: "今年6月", event: "Mythos的能力触发美国出口管制的时间" },
       { time: "17天", event: "美国最初拒绝、随后允许英国安全研究所测试Anthropic新模型的间隔" },
     ],
-    terms: ["iran-war", "antitrust", "ai-agent", "third-party-audit", "open-weight-model", "anthropic", "chip-export-controls", "distillation"],
+    terms: ["iran-war", "antitrust", "ai-agent", "third-party-audit", "open-weight-model", "anthropic", "chip-export-controls", "distillation", "ai-data-center", "houthi", "recursive-self-improvement"],
     questions: [
       "文章认为哪一年可能出现递归自我改进？全球算力在美国和欧洲各占多少？",
       "开源模型到2027年底可能追平哪一款模型？今年谁曾用Claude做恶意任务？",
@@ -594,7 +594,7 @@ export const studies: Record<string, Study> = {
   },
   17: {
     background: [
-      "纽约时报报道，马斯克设立融资实体借款买芯片，再回租给xAI，使xAI在技术上不是借款人。穆迪称其中24亿美元卖给了寿险公司Athene。截至6月30日，美国寿险公司持有人工智能债务852亿美元，六个月增加24%，只占全部债务的2.1%；到明年年底可能高达1850亿美元。巴克莱估计，寿险已持有约15%的人工智能[[ai-data-center|数据中心]]债务。担保方包括[[nvidia|英伟达]]、Meta、Alphabet、[[spacex|SpaceX]]、[[anthropic|Anthropic]]和[[openai|OpenAI]]。",
+      "纽约时报报道，马斯克设立融资实体借款买芯片，再回租给[[spacexai|xAI]]，使xAI在技术上不是借款人。穆迪称其中24亿美元卖给了寿险公司Athene。截至6月30日，美国寿险公司持有人工智能债务852亿美元，六个月增加24%，只占全部债务的2.1%；到明年年底可能高达1850亿美元。巴克莱估计，寿险已持有约15%的人工智能[[ai-data-center|数据中心]]债务。担保方包括[[nvidia|英伟达]]、Meta、Alphabet、[[spacex|SpaceX]]、[[anthropic|Anthropic]]和[[openai|OpenAI]]。",
       "Athene是阿波罗子公司。[[coreweave|CoreWeave]]联合创始人把保险公司称为“无限”资金来源，次日股价和债券下跌。管理6910亿美元的Ares说，复杂结构有时用来掩盖风险。Meta在路易斯安那的项目只占20%，其余属于[[blue-owl|Blue Owl]]；标普仍把270亿美元债务评在仅低于Meta一档，依据包括20年、280亿美元租约担保，寿险出了34亿美元，但Meta称没有为偿付提供担保。另一笔与CoreWeave四座数据中心挂钩的85亿美元贷款，评级看的是Meta而不是垃圾级的CoreWeave。Meta已签3560亿美元租约，约相当于季报840亿美元债务的四倍，还要再签4550亿美元且不能取消。标普上月把2027年展望改为负面。审计师认为SpaceX早先的[[off-balance|表外]]借款买芯片应记成公司债务；本月他又通过融资实体筹了400亿美元，暂时留在账外。",
     ],
     timeline: [
@@ -605,7 +605,7 @@ export const studies: Record<string, Study> = {
       { time: "3560亿与840亿美元", event: "Meta已签租约，以及季报披露的债务" },
       { time: "400亿美元", event: "本月经融资实体筹集、暂时留在SpaceX账外的金额" },
     ],
-    terms: ["ai-data-center", "nvidia", "spacex", "anthropic", "openai", "coreweave", "blue-owl", "off-balance"],
+    terms: ["ai-data-center", "nvidia", "spacex", "anthropic", "openai", "coreweave", "blue-owl", "off-balance", "spacexai"],
     questions: [
       "寿险公司截至6月30日持有多少人工智能债务，比六个月前增加多少？穆迪看到明年年底是多少？",
       "Meta已签署的租约和账上债务是多少？本月SpaceX账外新筹了多少？",
@@ -632,7 +632,7 @@ export const studies: Record<string, Study> = {
   },
   19: {
     background: [
-      "端传媒报道，投票日前10天不能再公布选举民调，机构因此在16日发布封关结果。信民两岸研究协会与戴立安的调查里，沈伯洋支持度48.6%，蒋万安33.8%；按投票率推估后，沈在48%至52%，蒋在48.3%至52.2%。TVBS是蒋46%、沈44%。锋灿委托的调查是沈44.7%、蒋43.0%。ETtoday是蒋48.1%、沈42.0%。信民这项于11月11日至13日执行，成功完访1072人，95%信赖水准下抽样误差最大正负3.0%。",
+      "端传媒报道，投票日前10天不能再公布选举民调，机构因此在16日发布封关结果。信民两岸研究协会与戴立安的调查里，[[puma-shen|沈伯洋]]支持度48.6%，[[chiang-wan-an|蒋万安]]33.8%；按投票率推估后，沈在48%至52%，蒋在48.3%至52.2%。TVBS是蒋46%、沈44%。锋灿委托的调查是沈44.7%、蒋43.0%。ETtoday是蒋48.1%、沈42.0%。信民这项于11月11日至13日执行，成功完访1072人，95%信赖水准下抽样误差最大正负3.0%。",
       "TVBS里蒋万安满意度49%、不满意39%，低于今年1月底的63%。2022年投给黄珊珊的选民，53%支持沈伯洋、38%支持蒋万安。新北四份民调三份苏巧慧领先：锋灿为44%对35.6%，镜新闻为47.7%对32.8%；《中国时报》则是李四川37.0%对苏巧慧33.4%。侯友宜的施政满意度有67.1%，文章写这没有变成李四川的支持度。",
     ],
     timeline: [
@@ -643,7 +643,7 @@ export const studies: Record<string, Study> = {
       { time: "44%与35.6%", event: "锋灿新北调查中苏巧慧和李四川的支持度" },
       { time: "67.1%", event: "镜新闻调查中侯友宜的施政满意度" },
     ],
-    terms: [],
+    terms: ["ocean-current", "puma-shen", "chiang-wan-an"],
     questions: [
       "信民封关民调里两人的支持度是多少？换算投票率之后区间怎么重叠？",
       "四份新北民调里谁领先的次数更多？侯友宜的满意度是多少？",
@@ -723,7 +723,7 @@ export const studies: Record<string, Study> = {
   24: {
     background: [
       "《信息报》报道，[[anthropic|Anthropic]]的Claude for Microsoft 365每周用户不到Office付费版[[copilot|Copilot]]的十分之一，差距还在扩大。功能5月上线。部分Copilot功能使用微软付费的Anthropic模型。Anthropic推出不必依靠Office的表格、白板和仪表盘当天，[[microsoft|微软]]股价一度下跌3%，[[saas-apocalypse|SaaS末日]]的说法再次出现。微软365商业云在截至9月的季度增长17%，至277亿美元；Anthropic当季营收170亿美元，是一年前的十二倍以上。",
-      "微软计划在Anthropic[[ipo|首次公开募股]]里投资10亿美元。Anthropic则签约，未来七年向微软租用价值490亿美元的[[nvidia|英伟达]]云服务器。微软每年还要向Anthropic支付数十亿美元，但正把这些模型换成更便宜的[[openai|OpenAI]]模型。Ignite上将亮相的Azure智能体托管，可以保存快照后关闭，用来追上谷歌云10月22日的Agent Compute Engine。扎克伯格说[[muse|Muse]]还没全球推出，是因为服务器不够。公司还要展示[[vibe-coding|氛围编程]]产物留在不联网的沙箱里。纳德拉说，为Copilot按使用量计费付费的客户数在该季度增长75%。",
+      "微软计划在Anthropic[[ipo|首次公开募股]]里投资10亿美元。Anthropic则签约，未来七年向微软租用价值490亿美元的[[nvidia|英伟达]]云服务器。微软每年还要向Anthropic支付数十亿美元，但正把这些模型换成更便宜的[[openai|OpenAI]]模型。Ignite上将亮相的Azure[[ai-agent|智能体]]托管，可以保存快照后关闭，用来追上谷歌云10月22日的Agent Compute Engine。扎克伯格说[[muse|Muse]]还没全球推出，是因为服务器不够。公司还要展示[[vibe-coding|氛围编程]]产物留在不联网的沙箱里。纳德拉说，为Copilot按使用量计费付费的客户数在该季度增长75%。",
     ],
     timeline: [
       { time: "不到十分之一", event: "Claude for Microsoft 365每周用户相对付费版Copilot的比例" },
@@ -732,7 +732,7 @@ export const studies: Record<string, Study> = {
       { time: "10亿美元、490亿美元", event: "微软计划认购的金额，以及Anthropic七年租用的英伟达云服务器" },
       { time: "10月22日、75%", event: "谷歌云推出同类托管的日期，以及按用量付费客户数的增幅" },
     ],
-    terms: ["anthropic", "copilot", "microsoft", "saas-apocalypse", "ipo", "nvidia", "openai", "muse", "vibe-coding"],
+    terms: ["anthropic", "copilot", "microsoft", "saas-apocalypse", "ipo", "nvidia", "openai", "muse", "vibe-coding", "ai-agent"],
     questions: [
       "微软内部数据怎么比较Claude for Microsoft 365和付费版Copilot？两边当季营收是多少？",
       "两家公司互相承诺的投资和租用分别是多少？按用量付费的Copilot客户增加了多少？",

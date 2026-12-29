@@ -358,7 +358,7 @@ export const studies: Record<string, Study> = {
       { time: "10月20日", event: "披露三季报；收盘价较年内高点约跌四成" },
       { time: "10月21日", event: "A股跌11.203%，港股跌11.85%" },
     ],
-    terms: ["catl", "vat", "de-catl", "energy-storage"],
+    terms: ["catl", "vat", "de-catl", "energy-storage", "ai-data-center"],
     questions: [
       "三季度营收和净利润分别是多少，净利润环比变化多少？前八个月全球动力电池份额是多少？",
       "锂电池消费税当前税率是多少，2027年9月1日起是多少？摩根大通把港股目标价从多少调到多少？",
@@ -430,7 +430,7 @@ export const studies: Record<string, Study> = {
       { time: "7月下旬起", event: "居民征集请愿，签名超过所需两倍" },
       { time: "9月", event: "法官驳回市政府对居民的诉讼" },
     ],
-    terms: ["ai-data-center", "diesel-genset"],
+    terms: ["ai-data-center", "diesel-genset", "soybeans", "amazon"],
     questions: [
       "萨杰瓦尼承诺在美国数据中心投入多少？物流园占地和工业空间大约是多少？",
       "规划委员会哪个月否决场地规划？Hillsdale Lake大约向多少居民供水？",
@@ -555,7 +555,7 @@ export const studies: Record<string, Study> = {
       { time: "10月19日", event: "四家欧洲电信公司希望联合一家卫星公司" },
       { time: "2029年", event: "IRIS首批卫星计划开始发射" },
     ],
-    terms: ["starlink", "zelensky", "spacex", "gnss"],
+    terms: ["starlink", "zelensky", "spacex", "gnss", "amazon"],
     questions: [
       "星链在什么速度以上对乌克兰中断？OneWeb和星链大约各有多少颗卫星？最便宜的欧洲终端大约多少美元？",
       "IRIS计划多少颗卫星、花费多少、何时首发？Iceye已送多少颗入轨，明年计划生产多少颗？",
@@ -581,7 +581,7 @@ export const studies: Record<string, Study> = {
   },
   "16": {
     background: [
-      "周日巴西举行总统选举，人工智能视频已淹没互联网。这个2.14亿人口的国家近十年选举屡被虚假信息定义。对决双方是左翼总统卢拉和右翼挑战者弗拉维奥·博索纳罗。选举法院禁止候选人使用逼真的[[election-deepfake|深度伪造]]音视频，并要求清晰标注人工智能生成视频。Meta、谷歌、OpenAI按法院要求提交了处理方案。当局禁止聊天机器人对政客排名或推荐，独立监督发现部分平台已破规。Agência Lupa发现，候选人制作的人工智能内容中约10%缺少标注。",
+      "周日巴西举行总统选举，人工智能视频已淹没互联网。这个2.14亿人口的国家近十年选举屡被虚假信息定义。对决双方是左翼总统[[lula|卢拉]]和右翼挑战者弗拉维奥·博索纳罗。选举法院禁止候选人使用逼真的[[election-deepfake|深度伪造]]音视频，并要求清晰标注人工智能生成视频。Meta、谷歌、[[openai|OpenAI]]按法院要求提交了处理方案。当局禁止聊天机器人对政客排名或推荐，独立监督发现部分平台已破规。Agência Lupa发现，候选人制作的人工智能内容中约10%缺少标注。",
       "约56%的巴西人表示信任人工智能，美国人约40%。前总统雅伊尔·博索纳罗因败选后密谋政变被判27年，现居家监禁且被禁止上网发帖，人工智能版本仍在为儿子拉票。一则播放逾80万次的视频里，“肌肉版”卢拉救下一只名为PIX的狗。另一则让卷入丑闻、被监禁的银行家丹尼尔·沃尔卡罗对着与博索纳罗的合影落泪，候选人则在现金浴缸里嬉戏——弗拉维奥正因向他筹资数百万美元拍父亲传记片而受调查，这正是[[banco-master|这桩银行丑闻]]被放进竞选画面的方式。巴西人工智能观察站的科斯塔说，人工智能把已经存在的挑战成倍放大。",
     ],
     timeline: [
@@ -590,7 +590,7 @@ export const studies: Record<string, Study> = {
       { time: "近日", event: "一则卢拉与PIX的视频播放逾80万次" },
       { time: "周日", event: "巴西总统选举" },
     ],
-    terms: ["election-deepfake", "banco-master"],
+    terms: ["election-deepfake", "banco-master", "openai", "lula"],
     questions: [
       "巴西人口大约多少？候选人制作的人工智能内容中大约多少比例缺少标注？",
       "表示信任人工智能的巴西人和美国人大约各占多少？雅伊尔·博索纳罗被判多少年？",
@@ -704,8 +704,8 @@ export const studies: Record<string, Study> = {
   },
   "23": {
     background: [
-      "知情人士称，[[nvidia|英伟达]]正洽谈向本月初突然撤回上市的澳大利亚人工智能云Firmus注资数亿美元。芯片公司已经为这类[[neocloud|新云]]和其他大客户押上逾1700亿美元，其中包括帮助举债的信用担保。上周最大的新云[[coreweave|CoreWeave]]及较小的上市同行股价跌约20%，忧虑甚至波及甲骨文等更大的人工智能云。黄仁勋在斯德哥尔摩称，CoreWeave不需要英伟达进一步的信用背书；CoreWeave首席执行官在内部信里，把行业声誉受损部分归咎于Firmus这类轨迹更短的小新云。",
-      "Firmus营收远小于CoreWeave，更依赖外部支持。上市失败后，它正私下募集至少20亿美元，原先公开募资的传闻约50亿美元。英伟达女婿Nico Caprez参与牵头的团队，甚至帮新云寻找可用的电力站点。Firmus成立七年，拟以约300亿美元估值登陆澳交所，后因波动撤单。主要投资方包括黑石、Coatue和Jane Street，英伟达参与了近三轮，公司累计融资逾130亿美元，其中债务约100亿。6月，英伟达同意为至少17万颗Rubin与Blackwell GPU机架采购背书，估计约150亿美元，装入新加坡DayOne在印尼巴淡的数据中心。部分大新云曾拒绝早期“分成换担保”，英伟达现改为更短期、分成更低的信用支持。",
+      "知情人士称，[[nvidia|英伟达]]正洽谈向本月初突然撤回上市的澳大利亚人工智能云Firmus注资数亿美元。芯片公司已经为这类[[neocloud|新云]]和其他大客户押上逾1700亿美元，其中包括帮助举债的信用担保。上周最大的新云[[coreweave|CoreWeave]]及较小的上市同行股价跌约20%，忧虑甚至波及[[oracle|甲骨文]]等更大的人工智能云。黄仁勋在斯德哥尔摩称，CoreWeave不需要英伟达进一步的信用背书；CoreWeave首席执行官在内部信里，把行业声誉受损部分归咎于Firmus这类轨迹更短的小新云。",
+      "Firmus营收远小于CoreWeave，更依赖外部支持。上市失败后，它正私下募集至少20亿美元，原先公开募资的传闻约50亿美元。英伟达女婿Nico Caprez参与牵头的团队，甚至帮新云寻找可用的电力站点。Firmus成立七年，拟以约300亿美元估值登陆澳交所，后因波动撤单。主要投资方包括黑石、Coatue和Jane Street，英伟达参与了近三轮，公司累计融资逾130亿美元，其中债务约100亿。6月，英伟达同意为至少17万颗Rubin与Blackwell GPU机架采购背书，估计约150亿美元，装入新加坡DayOne在印尼巴淡的[[ai-data-center|数据中心]]。部分大新云曾拒绝早期“分成换担保”，英伟达现改为更短期、分成更低的信用支持。",
     ],
     timeline: [
       { time: "成立七年后", event: "Firmus拟以约300亿美元估值登陆澳交所后撤单" },
@@ -713,7 +713,7 @@ export const studies: Record<string, Study> = {
       { time: "本月初", event: "Firmus撤回IPO，现私下寻求至少20亿美元" },
       { time: "上周", event: "CoreWeave及较小上市同行股价跌约20%" },
     ],
-    terms: ["nvidia", "neocloud", "coreweave"],
+    terms: ["nvidia", "neocloud", "coreweave", "ai-data-center", "oracle", "microsoft", "amazon"],
     questions: [
       "英伟达已为新云和大客户押上大约多少美元？Firmus上市失败后私下至少要募多少，原先公开募资传闻是多少？",
       "6月那笔背书覆盖至少多少颗机架、估计金额多少？累计融资逾多少，其中债务约多少？",
@@ -721,8 +721,8 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "[[nvidia|英伟达]]有些像芯片市场的“央行”，为超大规模云之外的客户托底需求。截至七月财季披露，公司为支持新数据中心已承诺最多约1645亿美元担保及其他义务，包括租户违约时向房东付款、承诺采购容量；另有逾70亿美元已经投入或约定直投人工智能云。更广的股权组合市值近1000亿美元，还包括SB Energy，以及[[openai|OpenAI]]、[[anthropic|Anthropic]]等实验室。",
-      "股市正在冷淡人工智能云的扩张叙事。[[coreweave|CoreWeave]]、Nebius、Iren上周大跌；Firmus、[[lambda|Lambda]]等撤回或推迟上市；SB Energy与[[nscale|Nscale]]虽然公开了招股文件，却没有推进。首席财务官Colette Kress在8月财报会上称，支持人工智能实验室的风险“有限”，因为芯片可以转售给其他客户，而且承诺不会在大客户违约时同时全部到期。非超大规模客户占七月财季数据中心收入的45%、约400亿美元，同比翻倍有余。若新云找不到客户或融资、英伟达再出手托底，市场会更仔细看它的增长，尤其是在谷歌、亚马逊和微软加大自研芯片的时候。",
+      "[[nvidia|英伟达]]有些像芯片市场的“央行”，为超大规模云之外的客户托底需求。截至七月财季披露，公司为支持新[[ai-data-center|数据中心]]已承诺最多约1645亿美元担保及其他义务，包括租户违约时向房东付款、承诺采购容量；另有逾70亿美元已经投入或约定直投人工智能云。更广的股权组合市值近1000亿美元，还包括SB Energy，以及[[openai|OpenAI]]、[[anthropic|Anthropic]]等实验室。",
+      "股市正在冷淡人工智能云的扩张叙事。[[coreweave|CoreWeave]]、Nebius、Iren上周大跌；Firmus、[[lambda|Lambda]]等撤回或推迟上市；SB Energy与[[nscale|Nscale]]虽然公开了招股文件，却没有推进。首席财务官Colette Kress在8月财报会上称，支持人工智能实验室的风险“有限”，因为芯片可以转售给其他客户，而且承诺不会在大客户违约时同时全部到期。非超大规模客户占七月财季数据中心收入的45%、约400亿美元，同比翻倍有余。若新云找不到客户或融资、英伟达再出手托底，市场会更仔细看它的增长，尤其是在谷歌、[[amazon|亚马逊]]和[[microsoft|微软]]加大自研芯片的时候。",
     ],
     timeline: [
       { time: "七月财季", event: "担保及其他义务最多约1645亿美元，直投逾70亿美元" },
@@ -730,7 +730,7 @@ export const studies: Record<string, Study> = {
       { time: "上周", event: "CoreWeave、Nebius、Iren大跌，多家新云推迟上市" },
       { time: "收入结构", event: "非超大规模客户占数据中心收入45%、约400亿美元" },
     ],
-    terms: ["nvidia", "openai", "anthropic", "coreweave", "lambda", "nscale"],
+    terms: ["nvidia", "openai", "anthropic", "coreweave", "lambda", "nscale", "ai-data-center", "microsoft", "amazon"],
     questions: [
       "七月财季披露的担保及其他义务最多约多少？已投或约定直投人工智能云超过多少？",
       "非超大规模客户占七月财季数据中心收入的比例和金额大约是多少？Kress说风险有限的两个理由是什么？",

@@ -330,8 +330,8 @@ export const studies: Record<string, Study> = {
   },
   2: {
     background: [
-      "财新报道，美国以[[ai-data-center|数据中心]]为主体的人工智能基建正面临民众、政府和市场的拉锯。11月第一周民主党重新赢得参众两院多数，并在州长选举中“红翻蓝”逆转得克萨斯等5州。11月5日三大股指创下一年半来最大单日跌幅，苹果、微软、Alphabet、亚马逊、Meta、[[nvidia|英伟达]]、特斯拉这“七巨头”市值当天蒸发1.13万亿美元。黄仁勋因连续“出轨门”于11月12日辞去在英伟达的所有职务。高盛称，2025年末美国数据中心装机容量达49[[gigawatt|吉瓦]]，占全球近半。已有9个州的现任或候任州长承诺或已实施暂停新建，合计拥有158.6吉瓦规划容量。",
-      "得州被看成供给端的关键变量。[[spacex|SpaceX]]计划在该州建设一座配备独立天然气发电厂的人工智能超级计算设施，计划投资240亿美元。OpenAI主导的“[[stargate|星际之门]]”首个旗舰站点落地阿比林，规划总算力接近7吉瓦、三年投资额超4000亿美元。得州已运营、在建及规划的数据中心达821个，仅次于弗吉尼亚的853个；华泰证券称该州规划算力93.1吉瓦。民主党人吉娜·伊诺霍萨击败阿博特，把“立即暂停数据中心审批”写进竞选纲领，并将于2027年1月19日宣誓就职。Data Center Watch统计，一季度至少有75个、总投资约1300亿美元的项目被叫停或延期。谷歌母公司Alphabet当季总资本开支514亿美元，自由现金流转负。软银最近一季亏损70亿美元，其中截至9月30日的6个月内因数据中心发电配套确认约37.3亿美元损失。高盛仍预计，美国8家主要公司2026年资本支出将达9182亿美元。劳伦斯伯克利国家实验室预计，到2030年数据中心或占美国总用电量的11.8%。俄亥俄州属于[[pjm|PJM]]市场。弗吉尼亚自2026年7月起对数据中心征收每千瓦时1.1美分的用电税。谷歌11月4日宣布在马来西亚投资150亿美元。马斯克称“[[orbital-datacenter|太空数据中心]]现在看起来颇具吸引力”，SpaceX已申请在近地轨道部署最多100万颗卫星。摩根士丹利提出，建设暂缓将使实验室更重视[[distillation|模型蒸馏]]等计算效率。软银也在重新考虑美国的[[neocloud|新云]]业务。",
+      "财新报道，美国以[[ai-data-center|数据中心]]为主体的人工智能基建正面临民众、政府和市场的拉锯。11月第一周民主党重新赢得参众两院多数，并在州长选举中“红翻蓝”逆转得克萨斯等5州。11月5日三大股指创下一年半来最大单日跌幅，苹果、[[microsoft|微软]]、Alphabet、[[amazon|亚马逊]]、Meta、[[nvidia|英伟达]]、[[tesla|特斯拉]]这“七巨头”市值当天蒸发1.13万亿美元。黄仁勋因连续“出轨门”于11月12日辞去在英伟达的所有职务。高盛称，2025年末美国数据中心装机容量达49[[gigawatt|吉瓦]]，占全球近半。已有9个州的现任或候任州长承诺或已实施暂停新建，合计拥有158.6吉瓦规划容量。",
+      "得州被看成供给端的关键变量。[[spacex|SpaceX]]计划在该州建设一座配备独立天然气发电厂的人工智能超级计算设施，计划投资240亿美元。[[openai|OpenAI]]主导的“[[stargate|星际之门]]”首个旗舰站点落地阿比林，规划总算力接近7吉瓦、三年投资额超4000亿美元。得州已运营、在建及规划的数据中心达821个，仅次于弗吉尼亚的853个；华泰证券称该州规划算力93.1吉瓦。民主党人吉娜·伊诺霍萨击败阿博特，把“立即暂停数据中心审批”写进竞选纲领，并将于2027年1月19日宣誓就职。Data Center Watch统计，一季度至少有75个、总投资约1300亿美元的项目被叫停或延期。谷歌母公司Alphabet当季总资本开支514亿美元，自由现金流转负。软银最近一季亏损70亿美元，其中截至9月30日的6个月内因数据中心发电配套确认约37.3亿美元损失。高盛仍预计，美国8家主要公司2026年资本支出将达9182亿美元。劳伦斯伯克利国家实验室预计，到2030年数据中心或占美国总用电量的11.8%。俄亥俄州属于[[pjm|PJM]]市场。弗吉尼亚自2026年7月起对数据中心征收每千瓦时1.1美分的用电税。谷歌11月4日宣布在马来西亚投资150亿美元。马斯克称“[[orbital-datacenter|太空数据中心]]现在看起来颇具吸引力”，SpaceX已申请在近地轨道部署最多100万颗卫星。摩根士丹利提出，建设暂缓将使实验室更重视[[distillation|模型蒸馏]]等计算效率。软银也在重新考虑美国的[[neocloud|新云]]业务。",
     ],
     timeline: [
       { time: "1.13万亿美元", event: "11月5日七巨头的单日市值降幅" },
@@ -341,7 +341,7 @@ export const studies: Record<string, Study> = {
       { time: "9182亿美元", event: "高盛预计美国8家主要公司2026年的资本支出" },
       { time: "100万颗", event: "SpaceX向联邦通信委员会申请的近地轨道卫星数量上限" },
     ],
-    terms: ["ai-data-center", "nvidia", "gigawatt", "spacex", "stargate", "pjm", "orbital-datacenter", "distillation", "neocloud"],
+    terms: ["ai-data-center", "nvidia", "gigawatt", "spacex", "stargate", "pjm", "orbital-datacenter", "distillation", "neocloud", "openai", "anthropic", "frontier-model", "datacenter-nda", "oracle", "tesla", "microsoft", "nscale", "amazon", "coreweave", "talarico"],
     questions: [
       "11月5日七巨头蒸发了多少市值？高盛所说2025年末美国装机，以及已暂停或承诺暂停新建的规划容量分别是多少？",
       "得州规划算力是多少，伊诺霍萨哪一天宣誓就职？SpaceX申请部署的轨道数据中心卫星上限是多少？",
@@ -360,7 +360,7 @@ export const studies: Record<string, Study> = {
       { time: "40亿美元", event: "特朗普宣布年底前停止的对以色列年度军事援助" },
       { time: "27席与21席", event: "利库德集团与埃森科特领导的正直党在以色列大选中的席次" },
     ],
-    terms: ["iran-war", "ieepa", "section-301", "pce", "canada-tariff", "netanyahu", "hormuz", "apec-g20"],
+    terms: ["iran-war", "ieepa", "section-301", "pce", "canada-tariff", "netanyahu", "hormuz", "apec-g20", "us-china-trade-war", "le-pen"],
     questions: [
       "民主党在众议院和参议院已经确定多少席？杰弗里斯列出的优先任务是什么？",
       "最高法院对《国际紧急经济权力法》的表决是多少？以色列大选后谁获授权组阁，利库德和正直党各得多少席？",
@@ -379,7 +379,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年底", event: "公司从英特尔挖来托尼·蒋，负责在华政府事务" },
       { time: "今年5月", event: "他随美国商界代表团访华，向习近平和李强问候" },
     ],
-    terms: ["nvidia", "ai-data-center", "moonshot", "deepseek-moment", "ascend", "chip-export-controls"],
+    terms: ["nvidia", "ai-data-center", "moonshot", "deepseek-moment", "ascend", "chip-export-controls", "antitrust", "tesla", "microsoft"],
     questions: [
       "黄仁勋首次有公开记载的最高层会面是什么时候、见的是谁？2010年至2022年中国大约占销售额多少？",
       "文章如何对比商务部与国家安全取向官员的立场？DeepSeek和华为Ascend被写成什么样的进展？",
@@ -398,7 +398,7 @@ export const studies: Record<string, Study> = {
       { time: "20万美元", event: "对Anysphere的出资，2023年按原价售出；SpaceX后来以600亿美元收购该公司" },
       { time: "约45亿美元", event: "该报测算的Robinhood近8%股权今日价值；2023年回购价为6.06亿美元" },
     ],
-    terms: ["anthropic", "ipo", "spacex"],
+    terms: ["anthropic", "ipo", "spacex", "sovereign-fund"],
     questions: [
       "Alameda当初投入多少、拿到约多少股份？按约1.5万亿美元估值，这份股权大约值多少？",
       "Anysphere和Robinhood两笔投资后来分别以什么价格退出，该报认为Robinhood股权现在大约值多少？",
@@ -417,7 +417,7 @@ export const studies: Record<string, Study> = {
       { time: "马斯克随行", event: "他将前往中国，但不会参加领导人会晤，也不预计详细讨论星链" },
       { time: "周四", event: "泽连斯基表示乌克兰军方再次遭遇星链显著中断" },
     ],
-    terms: ["nvidia", "bessent", "chip-export-controls", "spacex", "tesla", "starlink", "zelensky"],
+    terms: ["nvidia", "bessent", "chip-export-controls", "spacex", "tesla", "starlink", "zelensky", "openai", "anthropic"],
     questions: [
       "官员预期特朗普在深圳会晤中不会提起什么？行程里还有哪一场领导人会晤？",
       "贝森特对把Megaspeed列入名单持什么态度？马斯克会不会参加会谈，泽连斯基说星链出了什么问题？",
@@ -436,7 +436,7 @@ export const studies: Record<string, Study> = {
       { time: "2000页", event: "Linwei Ding被控窃取并上传的谷歌机密文件规模" },
       { time: "50倍", event: "联邦调查局2023年评估的、与中国有关的黑客数量相对该局全部网络人员" },
     ],
-    terms: ["nvidia", "anthropic", "ai-data-center", "chip-export-controls"],
+    terms: ["nvidia", "anthropic", "ai-data-center", "chip-export-controls", "us-china-trade-war"],
     questions: [
       "陈一新如何描述机器学习的政治影响？全球前500台人工智能超级计算机的算力，中美各占多少？",
       "Anthropic所说的提示次数、Linwei Ding被控窃取的文件规模，以及联邦调查局对相关黑客数量的评估分别是什么？",
@@ -550,7 +550,7 @@ export const studies: Record<string, Study> = {
       { time: "OVERWATCH", event: "拟赋予国会对先进芯片对华销售更大权力的法案" },
       { time: "远程访问安全法案", event: "拟限制中国通过云服务商租用先进芯片的立法" },
     ],
-    terms: ["nvidia", "bessent", "entity-list", "chip-export-controls", "openai", "anthropic"],
+    terms: ["nvidia", "bessent", "entity-list", "chip-export-controls", "openai", "anthropic", "ai-data-center"],
     questions: [
       "Megaspeed采购了多少英伟达芯片？麦圭尔如何形容商务部与英伟达的关系？",
       "贝森特说哪些机构主张把Megaspeed列入实体清单？文章点名的四项拟并入国防授权法案的措施分别针对什么？",
@@ -569,7 +569,7 @@ export const studies: Record<string, Study> = {
       { time: "超过100万名", event: "2026年参与该课程的儿童人数" },
       { time: "十倍", event: "上满12周每周一课的学生，相对未参与同伴的技能进步幅度" },
     ],
-    terms: [],
+    terms: ["ai-data-center"],
     questions: [
       "沃尔什发给学生的三则新闻分别是什么？圣迭戈伊斯兰中心5月的袭击造成了什么后果？",
       "Topical Talk覆盖多少国家？2026年有多少儿童参与，上满12周的学生在技能测量上与同伴差多少？",
@@ -607,7 +607,7 @@ export const studies: Record<string, Study> = {
       { time: "170亿美元", event: "Anthropic最近一个财季的整体营收" },
       { time: "不到一天", event: "Fable在不告知用户的情况下降效这一政策被撤回的时间" },
     ],
-    terms: ["anthropic", "openai", "nvidia", "microsoft", "coding-agent", "annualized-revenue", "chip-export-controls", "open-weight-model", "hugging-face"],
+    terms: ["anthropic", "openai", "nvidia", "microsoft", "coding-agent", "annualized-revenue", "chip-export-controls", "open-weight-model", "hugging-face", "ai-data-center", "amazon"],
     questions: [
       "7月底那封支持开放的信，公开前和随后一周分别有多少家公司签字？阿莫代的态度是什么？",
       "Claude Code今年2月的年化营收目标和最近一个财季的整体营收是多少？Fable的不告知降效政策后来怎么变了？",
@@ -626,7 +626,7 @@ export const studies: Record<string, Study> = {
       { time: "近280亿美元", event: "该业务在截至9月30日的季度收入" },
       { time: "15小时", event: "文章用来对照的、去年亚马逊云计算中断时长" },
     ],
-    terms: ["microsoft", "copilot", "amazon"],
+    terms: ["microsoft", "copilot", "amazon", "ai-data-center"],
     questions: [
       "公司把故障原因归于什么？它承认大约多少项服务受到损害？",
       "微软365有多少用户，截至9月30日的季度收入是多少？格思里要求优先恢复哪一项服务？",
@@ -645,7 +645,7 @@ export const studies: Record<string, Study> = {
       { time: "约200亿美元", event: "去年12月收购Groq技术和雇员的价格" },
       { time: "约140亿美元", event: "9月收购Hugging Face的价格" },
     ],
-    terms: ["nvidia", "openai", "anthropic", "open-weight-model", "hugging-face", "ai-data-center"],
+    terms: ["nvidia", "openai", "anthropic", "open-weight-model", "hugging-face", "ai-data-center", "microsoft", "amazon"],
     questions: [
       "截至7月底，英伟达在多少家未上市公司中持股、价值多少？云计算背书的规模是多少？",
       "Groq和Hugging Face两笔收购的大约价格和时间是什么？通古兹用什么比喻形容英伟达？",
@@ -664,7 +664,7 @@ export const studies: Record<string, Study> = {
       { time: "44票对0票", event: "11月6日参议院通过弹劾案的表决" },
       { time: "六倍", event: "每月3.8万美元房贷相对于总统月薪的倍数" },
     ],
-    terms: [],
+    terms: ["soybeans"],
     questions: [
       "Ueno倒闭时大约有多少客户，偿债能力比率跌到了什么程度？公共资金里有多少来自国家退休和医疗基金？",
       "弹劾案的表决结果是什么？住宅贷款的月供相当于总统月薪的多少倍？台湾外交部如何描述农产品贸易？",
@@ -721,7 +721,7 @@ export const studies: Record<string, Study> = {
       { time: "至少300亿美元", event: "OpenAI从英伟达筹集的直接出资；另有1050亿美元托底" },
       { time: "尚未签署", event: "截至10月下旬，Nscale那笔460兆瓦数据中心担保的状态" },
     ],
-    terms: ["nvidia", "anthropic", "ipo", "coreweave", "hugging-face", "neocloud", "openai", "ai-data-center", "lambda", "nscale", "gigawatt", "vera-rubin"],
+    terms: ["nvidia", "anthropic", "ipo", "coreweave", "hugging-face", "neocloud", "openai", "ai-data-center", "lambda", "nscale", "gigawatt", "vera-rubin", "ai-agent"],
     questions: [
       "今年两个月内相关安排合计多少？已签约的两家实验室分别是多少投资？Anthropic上市计划投入多少？",
       "OpenAI的直接出资和俄亥俄项目托底分别是多少？Nscale那笔460兆瓦担保截至10月下旬签了没有？",
@@ -730,7 +730,7 @@ export const studies: Record<string, Study> = {
   23: {
     background: [
       "《信息报》报道，[[anthropic|Anthropic]]已设定1.25万亿至1.4万亿美元的暂定定价区间，多名投资者预计最终[[ipo|首次公开募股]]定价会更高。联博的萨曼莎·刘说，定价高于拟定区间是需求动能的信号。这一初步区间略低于银行家近几个月预期的1.5万亿美元或更高。多名投资者认为，区间下限直接受到[[openai|OpenAI]]刚刚完成融资时1.25万亿美元估值的影响。由于Anthropic第三季度营收170亿美元，OpenAI为100亿美元，他们觉得这个区间过于保守。",
-      "一种估值思路假设Anthropic以约1000亿美元的[[annualized-revenue|年化营收]]结束今年，并在随后两年内再翻一番，再按25%的调整后营业利润率估算，2028年有望实现约500亿美元营业利润。这意味着暂定区间隐含逾25倍2028年息税前利润。晨星的艾哈迈德·汗估计公司价值1.7万亿美元，并预计未来五年营收复合年增长率为47%；即便看多情形把股权估到3.4万亿美元，他认为若模型发展到几乎能够自主训练，这一估值仍可能过于保守。Neostellar的威利·李说，估值真正的驱动力，与其说是自由现金流，不如说是能不能、以及能多快成长到谷歌或微软的体量。一名英国大型资管机构的投资人认为，对芯片类型相当“不可知”的公司最有能力度过[[nvidia|英伟达]]高层变动，那会是Anthropic，而不是OpenAI或谷歌。刘说，大型股投资者该担心的不是盈利能力，而是整个生态系统的融资。",
+      "一种估值思路假设Anthropic以约1000亿美元的[[annualized-revenue|年化营收]]结束今年，并在随后两年内再翻一番，再按25%的调整后营业利润率估算，2028年有望实现约500亿美元营业利润。这意味着暂定区间隐含逾25倍2028年息税前利润。晨星的艾哈迈德·汗估计公司价值1.7万亿美元，并预计未来五年营收复合年增长率为47%；即便看多情形把股权估到3.4万亿美元，他认为若模型发展到几乎能够自主训练，这一估值仍可能过于保守。Neostellar的威利·李说，估值真正的驱动力，与其说是自由现金流，不如说是能不能、以及能多快成长到谷歌或[[microsoft|微软]]的体量。一名英国大型资管机构的投资人认为，对芯片类型相当“不可知”的公司最有能力度过[[nvidia|英伟达]]高层变动，那会是Anthropic，而不是OpenAI或谷歌。刘说，大型股投资者该担心的不是盈利能力，而是整个生态系统的融资。",
     ],
     timeline: [
       { time: "1.25万亿至1.4万亿美元", event: "Anthropic设定的暂定定价区间" },
@@ -740,7 +740,7 @@ export const studies: Record<string, Study> = {
       { time: "约500亿美元", event: "按25%调整后营业利润率推到2028年的营业利润" },
       { time: "1.7万亿美元", event: "晨星的估值，未来五年营收复合年增长率估为47%" },
     ],
-    terms: ["anthropic", "ipo", "openai", "annualized-revenue", "nvidia"],
+    terms: ["anthropic", "ipo", "openai", "annualized-revenue", "nvidia", "frontier-model", "microsoft"],
     questions: [
       "暂定定价区间是多少？Anthropic和OpenAI的第三季度营收分别是多少？",
       "文章推演的2028年营业利润大约是多少？晨星的基准估值和五年营收复合增长率是多少？",

@@ -310,7 +310,7 @@ export const studies: Record<string, Study> = {
   1: {
     background: [
       "2026年11月5日美股大跌并波及全球：纳斯达克单日跌5.5%，标普500跌4.4%，道指跌3.4%，费城半导体指数跌12.2%。次日日经225盘中跌逾6%，韩国KOSPI一度跌逾8%并触发熔断；A股上证跌1.1%，创业板指跌3.9%，科创50跌2.6%。作者认为，这首先是情绪与风险偏好传染，而不是基本面同步恶化。",
-      "导火索是中期选举后的[[ai-data-center|数据中心]]政治。Cleanview统计，41%的规划容量（158.6[[gigawatt|吉瓦]]）位于州长主张暂停新建的州，得州当选州长伊诺霍萨曾承诺对审批发出暂停令。彭博预期2026年五大[[hyperscaler|云厂商]]资本开支超8000亿美元、约占美国GDP近3%；亚马逊、Alphabet、Meta自由现金流转负。6月未偿保证金债务达1.50万亿美元。美国前三季度实际GDP同比增长2.3%，1—9月新增[[nonfarm|非农]]月均6.8万人。对A股，[[ten-year-yield|10年期国债收益率]]在1.6%附近，11月5日回购增持[[relending|再贷款]]利率从1.25%降至1%。作者把高股息当作短期防御，把国产算力芯片、设备和[[picks-and-shovels|材料]]当作长期方向，并提醒这轮更像交易性调整。",
+      "导火索是中期选举后的[[ai-data-center|数据中心]]政治。Cleanview统计，41%的规划容量（158.6[[gigawatt|吉瓦]]）位于州长主张暂停新建的州，得州当选州长伊诺霍萨曾承诺对审批发出暂停令。彭博预期2026年五大[[hyperscaler|云厂商]]资本开支超8000亿美元、约占美国GDP近3%；[[amazon|亚马逊]]、Alphabet、Meta自由现金流转负。6月未偿保证金债务达1.50万亿美元。美国前三季度实际GDP同比增长2.3%，1—9月新增[[nonfarm|非农]]月均6.8万人。对A股，[[ten-year-yield|10年期国债收益率]]在1.6%附近，11月5日回购增持[[relending|再贷款]]利率从1.25%降至1%。作者把高股息当作短期防御，把国产算力芯片、设备和[[picks-and-shovels|材料]]当作长期方向，并提醒这轮更像交易性调整。",
     ],
     timeline: [
       {
@@ -347,6 +347,10 @@ export const studies: Record<string, Study> = {
       "relending",
       "picks-and-shovels",
       "nonfarm",
+      "oracle",
+      "microsoft",
+      "ascend",
+      "amazon",
     ],
     questions: [
       "11月5日纳斯达克、标普500和费城半导体指数分别跌了多少？",
@@ -647,7 +651,7 @@ export const studies: Record<string, Study> = {
   },
   10: {
     background: [
-      "彭博社报道，聊天机器人的排放取决于模型、任务、电网和冷却。可持续AI集团的萨莎·卢乔尼称，[[ai-data-center|数据中心]]多达40%的能源用于冷却。美国电力研究院2024年白皮书估计，早期模型一次ChatGPT查询平均耗电约为传统谷歌搜索的10倍。一次智能体任务里，Claude Fable估计消耗76.2瓦时，约相当于给手机充四次电。",
+      "彭博社报道，聊天机器人的排放取决于模型、任务、电网和冷却。可持续AI集团的萨莎·卢乔尼称，[[ai-data-center|数据中心]]多达40%的能源用于冷却。美国电力研究院2024年白皮书估计，早期模型一次ChatGPT查询平均耗电约为传统谷歌搜索的10倍。一次[[ai-agent|智能体]]任务里，Claude Fable估计消耗76.2瓦时，约相当于给手机充四次电。",
       "谷歌称[[gemini|Gemini]]应用文本提示中位数能耗为0.24瓦时，2024至2025年因效率改进分别降低33倍和44倍。一般而言最复杂的[[frontier-model|前沿模型]]最耗能，较小模型却可能靠多生成[[token|token]]来追平。全球能源监测称，2026年上半年与美国数据中心挂钩的拟建燃气电厂达189[[gigawatt|吉瓦]]，为2025年全年两倍。谷歌9月宣布在芬兰投资151亿美元，部分因为寒冷气候和[[clean-investment|无碳电力]]。美国[[sec|证交会]]已退出拜登时代的强制披露计划。[[anthropic|Anthropic]]、[[openai|OpenAI]]、谷歌、DeepSeek和阿里巴巴均未回复置评请求。",
     ],
     timeline: [
@@ -686,6 +690,8 @@ export const studies: Record<string, Study> = {
       "clean-investment",
       "sec",
       "frontier-model",
+      "ai-agent",
+      "hugging-face",
     ],
     questions: [
       "Claude Fable一次智能体任务估计消耗多少瓦时？Gemini文本提示的中位数能耗是多少？",
@@ -729,6 +735,9 @@ export const studies: Record<string, Study> = {
       "coreweave",
       "spacex",
       "ai-data-center",
+      "junk-rating",
+      "microsoft",
+      "amazon",
     ],
     questions: [
       "Meta 2056年到期债券的利差定在比国债高多少，比4月的可比票据大约宽了多少？",
@@ -766,6 +775,7 @@ export const studies: Record<string, Study> = {
       "picks-and-shovels",
       "china-exposure",
       "ai-bubble",
+      "iran-war",
     ],
     questions: [
       "香港的内地公司指标和印度Nifty 50上周分别涨了多少？",
@@ -883,6 +893,7 @@ export const studies: Record<string, Study> = {
       "el-nino",
       "hormuz",
       "tipping-point",
+      "spr",
     ],
     questions: [
       "2015年厄尔尼诺的尼诺3.4峰值是多少摄氏度？14个模式把这次峰值放在大约多少度？",
@@ -1034,6 +1045,8 @@ export const studies: Record<string, Study> = {
     terms: [
       "icc",
       "transnational-left-behind",
+      "rare-earths",
+      "fx-reserves",
     ],
     questions: [
       "香港这场外佣示威的人数上限是多少？在港菲律宾外佣大约有多少人？",
@@ -1121,7 +1134,7 @@ export const studies: Record<string, Study> = {
   22: {
     background: [
       "《信息报》写道，[[spacex|SpaceX]]已在得克萨斯—墨西哥边境的星基地开建多吉瓦级计算机，并向Karpowership支付定金，锁定布朗斯维尔港至多约1[[gigawatt|吉瓦]]浮动电力。奥斯汀附近巴斯托普卫星基地拟接入700至800兆瓦。马斯克10月20日对股东称，到2027年可建成并通电10吉瓦地面[[ai-data-center|数据中心]]。他向本周落败的得州共和党人捐赠据估约2.24亿美元。",
-      "民主党人吉娜·希诺霍萨将于2027年1月19日就任州长，竞选中承诺在新保障出台前阻止新数据中心审批。即便选举前，州长阿博特已暂停并网与空气许可。风险分析公司Occam Edge的克里斯蒂安·奥科耶估算，一块444英亩地块可支撑1.5至2.6吉瓦场内燃气发电，也就是这里的[[behind-the-meter|自备电力]]。向[[anthropic|Anthropic]]等客户出售算力的“超级智能”业务三季度销售额达75.6亿美元，已成为SpaceX第一大业务。中期选举次日，公司已在亚利桑那解释一块747英亩、至多6吉瓦的备选场地。",
+      "民主党人吉娜·希诺霍萨将于2027年1月19日就任州长，竞选中承诺在新保障出台前阻止新数据中心审批。即便选举前，州长阿博特已暂停并网与空气许可。风险分析公司Occam Edge的克里斯蒂安·奥科耶估算，一块444英亩地块可支撑1.5至2.6吉瓦场内燃气发电，也就是这里的[[behind-the-meter|自备电力]]。向[[anthropic|Anthropic]]等客户出售算力的“[[superintelligence|超级智能]]”业务三季度销售额达75.6亿美元，已成为SpaceX第一大业务。中期选举次日，公司已在亚利桑那解释一块747英亩、至多6吉瓦的备选场地。",
     ],
     timeline: [
       {
@@ -1155,6 +1168,9 @@ export const studies: Record<string, Study> = {
       "ai-data-center",
       "anthropic",
       "behind-the-meter",
+      "energy-storage",
+      "superintelligence",
+      "tesla",
     ],
     questions: [
       "马斯克对股东说，到2027年可以建成并通电多少吉瓦的地面数据中心？",
@@ -1164,7 +1180,7 @@ export const studies: Record<string, Study> = {
   23: {
     background: [
       "据四位知情人士透露，估值或约1.5万亿美元、本月稍后冲刺[[ipo|IPO]]的[[anthropic|Anthropic]]，向投资者介绍其仅15人的新芯片设计团队已在用Claude做定制芯片的工程与设计。部分人士表示，工程师发现Claude能把设计周期压缩到低于他们对[[nvidia|英伟达]]、超微等传统大厂流程的预估。[[openai|OpenAI]]也把芯片设计说成潜在收入，其定制芯片名为“墨西哥胡椒”，并称与博通合作仅用九个月就做了出来。",
-      "上市公司新思科技与铿腾电子本财年合计营收预计约160亿美元。亚马逊、谷歌、英伟达和超微合计已承诺向Anthropic投资约900亿美元。Anthropic的努力可追溯到8月宣布组建内部团队。ChipAgents与英伟达上月发布的基准测试中，Claude Fable 5.1得分最高，但也不过16.6%。招聘启示写道，硬件设计困难且不容出错，而这正是他们希望Claude擅长的领域。两家目前都更强调用[[frontier-model|前沿模型]]改进芯片，尚不清楚如何变成面向客户的产品。",
+      "上市公司新思科技与铿腾电子本财年合计营收预计约160亿美元。[[amazon|亚马逊]]、谷歌、英伟达和超微合计已承诺向Anthropic投资约900亿美元。Anthropic的努力可追溯到8月宣布组建内部团队。ChipAgents与英伟达上月发布的基准测试中，Claude Fable 5.1得分最高，但也不过16.6%。招聘启示写道，硬件设计困难且不容出错，而这正是他们希望Claude擅长的领域。两家目前都更强调用[[frontier-model|前沿模型]]改进芯片，尚不清楚如何变成面向客户的产品。",
     ],
     timeline: [
       {
@@ -1198,6 +1214,8 @@ export const studies: Record<string, Study> = {
       "nvidia",
       "ipo",
       "frontier-model",
+      "ai-data-center",
+      "amazon",
     ],
     questions: [
       "Anthropic向投资者介绍的芯片设计团队有多少人？上市估值大约是多少？",
@@ -1241,6 +1259,9 @@ export const studies: Record<string, Study> = {
       "openai",
       "muse",
       "oura",
+      "ai-agent",
+      "foldable-iphone",
+      "tesla",
     ],
     questions: [
       "J595哪一年启动？硬件大约在多久以前已经完成？目标售价大约是多少？",

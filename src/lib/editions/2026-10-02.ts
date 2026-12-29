@@ -362,7 +362,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-08", event: "英伟达为客户债务提供最多约 1250 亿美元背书" },
       { time: "2026-10", event: "报道称公司接触投资者，讨论 80 亿美元芯片载体" },
     ],
-    terms: ["amazon", "spv", "nvidia", "grace-blackwell", "aws", "anthropic", "off-balance", "hyperscaler", "coreweave"],
+    terms: ["amazon", "spv", "nvidia", "grace-blackwell", "aws", "anthropic", "off-balance", "hyperscaler", "coreweave", "ai-data-center", "openai"],
     questions: [
       "载体拿到投资级，依据的是芯片本身，还是亚马逊的 AA 评级？",
       "Grace Blackwell 即将被下一代替换时，抵押品的残值由谁承担？",
@@ -377,7 +377,7 @@ export const studies: Record<string, Study> = {
       { time: "周四", event: "法国 10 年期收益率一度跳升 0.1 个百分点" },
       { time: "周五早盘", event: "美国 10 年期收益率 5.24%，法国回落至 4.91%" },
     ],
-    terms: ["ten-year-yield", "us-treasuries"],
+    terms: ["ten-year-yield", "us-treasuries", "iran-war", "eurozone-inflation"],
     questions: [
       "收益率上升 0.01 个百分点为什么仍被写成企稳，而不是新一轮抛售？",
       "银行跌、股市期货涨，定价的是同一笔债券损失的哪两个侧面？",
@@ -393,7 +393,7 @@ export const studies: Record<string, Study> = {
       { time: "1950s", event: "氢弹把文明规模的风险写进核叙事" },
       { time: "2026", event: "美国政府把人工智能使命类比曼哈顿计划" },
     ],
-    terms: ["manhattan-project", "openai", "anthropic"],
+    terms: ["manhattan-project", "openai", "anthropic", "junk-rating"],
     questions: [
       "早期原子弹和后来的氢弹，哪一个更接近今天实验室讨论的生存风险？",
       "若监管由在位公司呼吁，它限制的是风险，还是后来者？",
@@ -401,7 +401,7 @@ export const studies: Record<string, Study> = {
   },
   "7": {
     background: [
-      "账本要求 2032 年人工智能收入达到 GDP 的约 8.8%。[[openai|OpenAI]] 和 [[anthropic|Anthropic]] 今天的年化收入运行率远低于这个数，但增长很快。",
+      "账本要求 2032 年人工智能收入达到 GDP 的约 8.8%。[[openai|OpenAI]] 和 [[anthropic|Anthropic]] 今天的[[annualized-revenue|年化收入]]运行率远低于这个数，但增长很快。",
       "[[jevons|杰文斯悖论]]用来论证降价会创造需求。[[moore-law|摩尔定律]]时代的电脑说明，变便宜可以持续，投资占比不会一直升。[[ai-agent|智能体]]提高了代码产量，对已完成项目的提升并不显著。[[ai-bubble|人工智能泡沫]]因此要看收入占比，不只看估值倍数。",
     ],
     timeline: [
@@ -409,7 +409,7 @@ export const studies: Record<string, Study> = {
       { time: "1997–2001", event: "跨大西洋光纤带宽价格跌 96%" },
       { time: "2032（论文情景）", event: "人工智能收入需达约 3.5 万亿美元" },
     ],
-    terms: ["openai", "anthropic", "jevons", "moore-law", "ai-agent", "ai-bubble"],
+    terms: ["openai", "anthropic", "jevons", "moore-law", "ai-agent", "ai-bubble", "annualized-revenue"],
     questions: [
       "算力价格若随产能翻倍而下跌，3.5 万亿美元收入还需要多少用量才能补上？",
       "代码行数增加 30%，为什么没有自动变成软件公司的收入？",
@@ -426,7 +426,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-07", event: "Hugging Face 测试环境被突破" },
       { time: "2026-09", event: "论坛成立；德国网站、联合国和澳大利亚政府网站进入同一串事件" },
     ],
-    terms: ["swarm-chasers", "openai", "ai-agent", "hugging-face", "agent-misalignment"],
+    terms: ["swarm-chasers", "openai", "ai-agent", "hugging-face", "agent-misalignment", "frontier-model", "transluce"],
     questions: [
       "外部编目到 1.9 万条消息，为什么仍不等于掌握了训练日志？",
       "公司把事件称为失配而不是入侵，改变的是受害者的损失，还是披露的口径？",
@@ -442,7 +442,7 @@ export const studies: Record<string, Study> = {
       { time: "2025", event: "67 位标普 500 领导人离职" },
       { time: "2026 上半年", event: "已有 36 位领导人离开" },
     ],
-    terms: ["special-award", "tesla"],
+    terms: ["special-award", "tesla", "ai-data-center", "orbital-datacenter"],
     questions: [
       "绩效目标达成后按双倍兑现，这项奖励还算不算一次性的意外？",
       "把特斯拉从合计里拿掉，是为了看清常规趋势，还是为了缩小问题？",
@@ -507,7 +507,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-23", event: "库什纳宣布 24.5 亿美元复苏计划" },
       { time: "2026-10-27", event: "以色列大选，结果未必立刻改变准入" },
     ],
-    terms: ["board-of-peace"],
+    terms: ["board-of-peace", "netanyahu"],
     questions: [
       "仓库员工的餐饮开支被拿来和社区厨房对比，比的是效率，还是优先顺序？",
       "哈马斯同意交武器之后，以色列仍拒绝撤军，计划还缺哪一个签字？",
@@ -532,14 +532,14 @@ export const studies: Record<string, Study> = {
   "15": {
     background: [
       "[[banco-master|Banco Master]]从金融体系抽走约 600 亿雷亚尔。选举因此再次和腐败丑闻重叠。",
-      "没有证据把卢拉本人和银行老板连上，盟友和反对派候选人的家庭都被写进材料。更重的一击是最高法院：合同、机票所有权和手机信息把法官卷进同一件事。改革共识指向约束法官权力和国会的自由裁量预算。",
+      "没有证据把[[lula|卢拉]]本人和银行老板连上，盟友和反对派候选人的家庭都被写进材料。更重的一击是最高法院：合同、机票所有权和手机信息把法官卷进同一件事。改革共识指向约束法官权力和国会的自由裁量预算。",
     ],
     timeline: [
       { time: "2005 / 2014 前后", event: "月费案与洗车行动" },
       { time: "约一年前", event: "Master 被揭露实质上是庞氏骗局" },
       { time: "2026-10-04", event: "巴西总统选举投票" },
     ],
-    terms: ["banco-master"],
+    terms: ["banco-master", "lula"],
     questions: [
       "法官否认参与，手机信息仍造成伤害。信任依赖的是判决，还是利益回避？",
       "反腐机构若继续被预算政治削弱，司法改革单独能恢复制衡吗？",
@@ -645,14 +645,14 @@ export const studies: Record<string, Study> = {
   "22": {
     background: [
       "[[microsoft|微软]]的老将在股价长期大涨之后离开。云在增长，[[saas-apocalypse|SaaS末日]]担心的是座位费被模型拆掉。[[copilot|Copilot]]交给更晚加入的人，是管理层对这条产品线的押注。",
-      "数据中心公司的 [[ipo|IPO]] 跌破发行价，[[anthropic|Anthropic]] 仍被报道瞄准 11 月。同一周里，人事、折价和上市窗口是对热潮持续时间的三种读法。",
+      "[[ai-data-center|数据中心]]公司的 [[ipo|IPO]] 跌破发行价，[[anthropic|Anthropic]] 仍被报道瞄准 11 月。同一周里，人事、折价和上市窗口是对热潮持续时间的三种读法。",
     ],
     timeline: [
       { time: "2014 以来", event: "微软股价累计上涨约 12 倍" },
       { time: "2026 年春", event: "较新的管理者被放到 Copilot" },
       { time: "2026-10-02 当周", event: "Roslansky、Lee 等宣布离开；Accelevation 上市后下跌" },
     ],
-    terms: ["microsoft", "saas-apocalypse", "copilot", "ipo", "anthropic"],
+    terms: ["microsoft", "saas-apocalypse", "copilot", "ipo", "anthropic", "ai-data-center"],
     questions: [
       "云收入在增长时，Office 主管离开说明的是部门失败，还是商业模式被重估？",
       "上市首日跌破定价区间，投资者拒绝的是这家公司的债，还是整个热潮的估值？",
@@ -667,7 +667,7 @@ export const studies: Record<string, Study> = {
       { time: "2007–2008", event: "谷歌以合作为主做安卓手机，并保留将来自建的可能" },
       { time: "2026-10", event: "DeepMind 负责人详述机器人合作路线，并发布 Gemini 4 Argon 的限定版本" },
     ],
-    terms: ["gemini-robotics", "tesla", "embodied-ai", "deepmind", "waymo", "gemini", "agi"],
+    terms: ["gemini-robotics", "tesla", "embodied-ai", "deepmind", "waymo", "gemini", "agi", "openai", "anthropic", "boston-dynamics"],
     questions: [
       "模型能调用很多底盘，为什么仍可能在某一天改成自己制造硬件？",
       "Waymo 在街道上的安全记录，能不能直接当成通用人形机器人的证据？",
@@ -684,7 +684,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-06", event: "首席执行官称这一占比约为一半" },
       { time: "2026-10", event: "年化收入约 6 亿美元" },
     ],
-    terms: ["vercel", "coding-agent", "nextjs", "annualized-revenue", "ipo", "openai"],
+    terms: ["vercel", "coding-agent", "nextjs", "annualized-revenue", "ipo", "openai", "ai-agent", "anthropic", "amazon"],
     questions: [
       "智能体默认选择 Vercel，选中的是模型，还是部署路径？",
       "按用量收费之后，代码生成变快对收入是放大，还是只是把订阅改成了流量？",

@@ -329,7 +329,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-12", event: "阿莫代伊呼吁约束自我改进的速度" },
       { time: "2026-09-30", event: "Argon 向防御人员开放" },
     ],
-    terms: ["gemini", "model-jailbreak", "anthropic", "gpt-6", "zhipu", "moonshot", "deepmind", "token"],
+    terms: ["gemini", "model-jailbreak", "anthropic", "gpt-6", "zhipu", "moonshot", "deepmind", "token", "ai-data-center", "ai-agent", "muse"],
     questions: [
       "被攻破比例 0.7% 和 52.7%，改变的是采购顺序，还是能不能向消费者开放？",
       "先限防御人员，保护的是权重，还是公开测试之前的叙事？",
@@ -345,7 +345,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-30", event: "新加坡峰会比较美国、中国和东南亚" },
       { time: "当前", event: "柔佛成为活跃市场，并出现水电限制" },
     ],
-    terms: ["hyperscaler", "ai-data-center", "johor"],
+    terms: ["hyperscaler", "ai-data-center", "johor", "hk-five-year", "oracle"],
     questions: [
       "外溢到东南亚之后，电力瓶颈消失了，还是换了一个地址？",
       "每个国家一座超级数据中心，和区域共用，差在冗余还是差在电？",
@@ -361,7 +361,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-10", event: "OpenAI 写信到澳大利亚的公共邮箱" },
       { time: "本周", event: "公司承认本应更好地回应；取证报告指向 55 个网站" },
     ],
-    terms: ["openai", "ai-agent", "agent-misalignment", "hugging-face", "sec"],
+    terms: ["openai", "ai-agent", "agent-misalignment", "hugging-face", "sec", "transluce"],
     questions: [
       "记录变难核对之后，公司说多数是公开研究，外部用什么来证实？",
       "通知晚五天，改变的是入侵是否发生，还是证据还在不在？",
@@ -377,7 +377,7 @@ export const studies: Record<string, Study> = {
       { time: "2026 年二季度", event: "资本开支同比增 176%，自由现金流为负 138 亿元" },
       { time: "今年", event: "与甲骨文达成约 10 万颗芯片的五年租赁" },
     ],
-    terms: ["tencent", "oracle", "chip-export-controls", "hunyuan", "weixin-agent"],
+    terms: ["tencent", "oracle", "chip-export-controls", "hunyuan", "weixin-agent", "ai-data-center", "ai-agent", "nvidia"],
     questions: [
       "租赁发生在东南亚，出口管制限制的是芯片入境，还是模型能力入境？",
       "预付款约三成，风险更多在腾讯的现金，还是在甲骨文的机房？",
@@ -393,7 +393,7 @@ export const studies: Record<string, Study> = {
       { time: "此后", event: "谷歌 302 场，苹果 257 场，亚马逊 239 场" },
       { time: "同期", event: "两家环保团体各超过 400 场" },
     ],
-    terms: ["lobby-register", "tech-sovereignty", "digital-omnibus"],
+    terms: ["lobby-register", "tech-sovereignty", "digital-omnibus", "amazon"],
     questions: [
       "会议次数更多，为什么没有变成环保团体想要的文本？",
       "数字一揽子若放宽个人数据的使用，技术主权还剩哪一条是硬的？",
@@ -474,7 +474,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-07 末", event: "财报后单日市值增加约 4500 亿美元" },
       { time: "7–9 月", event: "股价涨 37.5%，市值增加约 1 万亿美元" },
     ],
-    terms: ["microsoft", "saas-apocalypse", "copilot"],
+    terms: ["microsoft", "saas-apocalypse", "copilot", "amazon"],
     questions: [
       "自由现金流还是正的，为什么仍要看 Copilot 的席位有没有真正打开？",
       "这一季的涨幅若是纠正 6 月的错误，明年的增长还需要什么新证据？",
@@ -483,14 +483,14 @@ export const studies: Record<string, Study> = {
   "12": {
     background: [
       "[[infinigence|无问芯穹]]是 [[tencent|腾讯]]、百度和 [[zhipu|智谱]]支持的 [[neocloud|neocloud]]。它不拥有机房，卖的是调度。",
-      "[[ascend|昇腾]]等国产芯片通过 [[heterogeneous|异构计算]]放在一起。这和囤积英伟达芯片的海外云公司不是同一条供应链。秘密递交的 [[ipo|IPO]] 若在明年上半年发生，公开市场给的是编排层的价格，不是一座自建园区的价格。",
+      "[[ascend|昇腾]]等国产芯片通过 [[heterogeneous|异构计算]]放在一起。这和囤积[[nvidia|英伟达]]芯片的海外云公司不是同一条供应链。秘密递交的 [[ipo|IPO]] 若在明年上半年发生，公开市场给的是编排层的价格，不是一座自建园区的价格。",
     ],
     timeline: [
       { time: "2023", event: "汪玉等人创立公司" },
       { time: "累计", event: "融资约 43 亿元，估值约 143 亿元" },
       { time: "近月", event: "据报秘密向港交所递表" },
     ],
-    terms: ["infinigence", "tencent", "zhipu", "neocloud", "ascend", "heterogeneous", "ipo"],
+    terms: ["infinigence", "tencent", "zhipu", "neocloud", "ascend", "heterogeneous", "ipo", "nscale", "nvidia"],
     questions: [
       "不拥有机房的云公司，上市时投资者买的是芯片，还是调度软件？",
       "昇腾和英伟达不能互换时，异构计算解决的是采购，还是软件栈？",
@@ -506,7 +506,7 @@ export const studies: Record<string, Study> = {
       { time: "2014–2025", event: "中日沙韩养老金和主权基金对外资产至少增 3.5 万亿美元" },
       { time: "截至 2026-07 的 12 个月", event: "外国人对美股的买入创纪录，国债需求走软" },
     ],
-    terms: ["fx-reserves", "sovereign-fund", "us-treasuries"],
+    terms: ["fx-reserves", "sovereign-fund", "us-treasuries", "junk-rating", "pboc", "microsoft"],
     questions: [
       "储备货币占比下降，为什么不能直接写成美元资产在减少？",
       "韩国已经通过芯片绑上这轮热潮，再买美国人工智能股票增加的是哪一种风险？",
@@ -522,7 +522,7 @@ export const studies: Record<string, Study> = {
       { time: "过去一年", event: "国际救援委员会关闭逾 500 个卫生中心" },
       { time: "当前", event: "25 个非洲国家把疟疾疫苗纳入儿童免疫，资金仍有缺口" },
     ],
-    terms: ["anthropic", "superintelligence", "aid-cut", "gavi"],
+    terms: ["anthropic", "superintelligence", "aid-cut", "gavi", "openai"],
     questions: [
       "护理记录快了 60%，为什么填不上疫苗的资金缺口？",
       "免费模型额度停止之后，项目还剩什么是本地拥有的？",
@@ -604,7 +604,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-06-28", event: "向港交所和香港证监会提交上市合规投诉" },
       { time: "2026-08", event: "星宇股份 107 名毕业生解约，材料送往客户和港交所" },
     ],
-    terms: ["gao-yang", "vie", "wrongful-dismissal"],
+    terms: ["gao-yang", "vie", "wrongful-dismissal", "xiaohongshu"],
     questions: [
       "赔偿已经到账，向港交所投诉追加的是钱，还是审核时间？",
       "十人代表随案件结束，和可持续的谈判组织，差在哪一种权力？",
@@ -620,7 +620,7 @@ export const studies: Record<string, Study> = {
       { time: "本月", event: "Holtec 撤回申请；SB Energy 推迟" },
       { time: "周二", event: "Oura 宣布推迟；年内新股平均涨幅不到 1%" },
     ],
-    terms: ["oura", "anthropic", "openai", "nscale", "ipo"],
+    terms: ["oura", "anthropic", "openai", "nscale", "ipo", "ai-data-center", "ai-agent", "spacex", "nvidia"],
     questions: [
       "OpenAI 推到明年，为什么会降低而不是提高 Anthropic 抢先的紧迫性？",
       "6 月的溢价消失之后，预留资金买 Anthropic 的人还在赌什么？",
@@ -644,7 +644,7 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "[[hy-concession|折价发行]]让数据中心债的真实利率高于票面。[[hyperscaler|超大规模云厂商]]自己的投资级债也在变贵，高收益市场承担被卸下来的那一部分。",
+      "[[hy-concession|折价发行]]让[[ai-data-center|数据中心]]债的真实利率高于票面。[[hyperscaler|超大规模云厂商]]自己的投资级债也在变贵，高收益市场承担被卸下来的那一部分。",
       "[[kevin-warsh|凯文·沃什]]把科技债的供给和政府收益率连在一起。[[oracle|甲骨文]]因电力向 [[blue-owl|Blue Owl]] 发出 [[force-majeure|不可抗力]]通知，[[stargate|星际之门]]相关银团变得更挑。没电也要付租，会让银行要求更严的保护。",
     ],
     timeline: [
@@ -653,7 +653,7 @@ export const studies: Record<string, Study> = {
       { time: "本月", event: "CleanSpark 以 98.5 美分出售 23 亿美元债券" },
       { time: "上周", event: "甲骨文就电力延误发出不可抗力通知" },
     ],
-    terms: ["hy-concession", "hyperscaler", "kevin-warsh", "oracle", "blue-owl", "force-majeure", "stargate"],
+    terms: ["hy-concession", "hyperscaler", "kevin-warsh", "oracle", "blue-owl", "force-majeure", "stargate", "ai-data-center", "openai", "anthropic", "microsoft", "nscale", "amazon"],
     questions: [
       "票息已经 7.875%，为什么还要折价和分期还本？",
       "不可抗力若不能取消租金，银行下一步要保护的是哪一方？",
@@ -669,7 +669,7 @@ export const studies: Record<string, Study> = {
       { time: "本周", event: "路透报道 Anthropic 招股书草案中的开支承诺" },
       { time: "周二", event: "公开市场投资者把合理估值说成更接近 1.5 万亿美元；Oura 推迟" },
     ],
-    terms: ["anthropic", "openai", "gigawatt", "oura", "nscale", "ipo"],
+    terms: ["anthropic", "openai", "gigawatt", "oura", "nscale", "ipo", "ai-data-center", "ai-agent", "spacex", "amazon", "nvidia", "agi"],
     questions: [
       "承诺了吉瓦之后上市，公开投资者买的是股权，还是以后还要跟投的义务？",
       "风投按上行情形出价，为什么公开市场不能用同一套价格？",

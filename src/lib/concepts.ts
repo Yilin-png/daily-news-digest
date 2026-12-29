@@ -1,3 +1,6 @@
+import { identifyConcepts } from "@/lib/identify-concepts";
+import { editions } from "@/lib/news";
+
 export type ConceptCategory = "事件" | "政策" | "概念" | "机构" | "技术" | "人物" | "地理";
 
 export interface Concept {
@@ -21,7 +24,8 @@ export const conceptCategories: ConceptCategory[] = [
   "地理",
 ];
 
-export const concepts: Concept[] = [
+/** 已链入各期的词条。新词条不写在这里，由 identifyConcepts 从全部期数识别后并入。 */
+export const seedConcepts: Concept[] = [
   // —— 中美关系 ——
   {
     id: "constructive-strategic-stability",
@@ -3750,3 +3754,8 @@ export const concepts: Concept[] = [
       "提案针对 2026 年底净资产达到 10 亿美元及以上的加州居民，税基包括股票、债券、私企权益、知识产权和艺术品。估算大约覆盖 200 到 300 人、约 1000 亿美元，款项指定用于医疗，用来对冲联邦医保支出削减。1 月 1 日已经是该州居民的人同样适用。州长反对州一级方案，主张放到全国来征，并担心税基外流。",
   },
 ];
+
+/** 从全部已收录期数识别出来的词条。递归自我改进在这里，不在 seedConcepts 里。 */
+export const identifiedConcepts: Concept[] = identifyConcepts(seedConcepts, editions);
+
+export const concepts: Concept[] = [...seedConcepts, ...identifiedConcepts];

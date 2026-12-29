@@ -340,7 +340,7 @@ export const studies: Record<string, Study> = {
   },
   "2": {
     background: [
-      "10 月 4 日近 1.6 亿选民投票。卢拉寻求第四任期，弗拉维奥代替不能参选的父亲出战。BTG Pactual 委托的 Nexus 在 9 月 14 日给出首轮 42% 对 37%，决选 47% 对 46%。",
+      "10 月 4 日近 1.6 亿选民投票。[[lula|卢拉]]寻求第四任期，弗拉维奥代替不能参选的父亲出战。BTG Pactual 委托的 Nexus 在 9 月 14 日给出首轮 42% 对 37%，决选 47% 对 46%。",
       "治安是博索纳罗 2018 年胜选的重要资本。卢拉谴责 2025 年 10 月里约的突袭造成至少 121 人死亡，全国却有 55% 的人支持。[[banco-master|Banco Master]] 前所有者涉欺诈约 120 亿雷亚尔，弗拉维奥被指收过约 1200 万美元。",
     ],
     timeline: [
@@ -352,7 +352,7 @@ export const studies: Record<string, Study> = {
       { time: "10 月 4 日", event: "总统、州长及议员选举投票" },
       { time: "10 月 25 日", event: "若无人过半，进入决选" },
     ],
-    terms: ["banco-master"],
+    terms: ["banco-master", "lula"],
     questions: [
       "首轮 42% 对 37%，决选 47% 对 46%。第二轮收窄的差距，写在已经公布的哪一组数字里？",
       "1200 万美元和妻子律所的 1.3 亿雷亚尔合同都指向同一家银行。它们打到的是候选人，还是最高法院？",
@@ -485,7 +485,7 @@ export const studies: Record<string, Study> = {
       { time: "明年起", event: "他所说的第三阶段：模型帮助机器人与物理世界互动" },
       { time: "2040", event: "他重申学习型人工智能与机器至少占全球 GDP 的 20%" },
     ],
-    terms: ["superintelligence", "openai"],
+    terms: ["superintelligence", "openai", "ai-agent"],
     questions: [
       "发出安全警告的人，同时投了近 650 亿美元。警告改变的是风险判断，还是这笔出资？",
       "17 国的科研声明不含中国。他所说的「必须建立信任」，范围和这份名单一样大吗？",
@@ -528,7 +528,7 @@ export const studies: Record<string, Study> = {
   "13": {
     background: [
       "10 月 4 日的选举旁边是 [[banco-master|Banco Master]]。揭开案子的记者把它写成庞氏骗局，约 600 亿雷亚尔、约 114 亿美元被从金融体系抽走。弗拉维奥承认至少收过 1200 万美元。",
-      "没有证据显示卢拉本人与这家银行有不当往来。他的多名盟友遭到指控。德莫赖斯的妻子签下 2500 万美元合同，银行家手机里的 52 条信息被读成法官本人在充当律师，本人否认。作者把出路写成司法改革和预算改革。",
+      "没有证据显示[[lula|卢拉]]本人与这家银行有不当往来。他的多名盟友遭到指控。德莫赖斯的妻子签下 2500 万美元合同，银行家手机里的 52 条信息被读成法官本人在充当律师，本人否认。作者把出路写成司法改革和预算改革。",
     ],
     timeline: [
       { time: "2005", event: "月费案" },
@@ -536,7 +536,7 @@ export const studies: Record<string, Study> = {
       { time: "约一年前", event: "Banco Master 案曝光" },
       { time: "10 月 4 日", event: "总统选举投票，作者称腐败再次与两极对决绑在一起" },
     ],
-    terms: ["banco-master"],
+    terms: ["banco-master", "lula"],
     questions: [
       "1200 万美元记在候选人名下，2500 万美元的合同记在大法官亲属名下。哪一笔把最高法院卷进案子？",
       "洗车行动已经揭过围绕巴西石油的贿赂。作者说这次不一样，差在金额，还是差在法官？",
@@ -623,7 +623,7 @@ export const studies: Record<string, Study> = {
       { time: "自去年初以来", event: "SpaceX 获得五角大楼与 NASA 至少 69 亿美元合同" },
       { time: "1 月 28 日前", event: "顾问小组须提交建议" },
     ],
-    terms: ["spacex", "spacexai"],
+    terms: ["spacex", "spacexai", "oracle"],
     questions: [
       "69 亿美元合同发生在这次任命之前。利益冲突要解释的是下一份订单，还是已经签下的合同？",
       "Hegseth 请初级军官为联合主任鼓掌，谈的是自主战争。金里奇说讨论里自主只占 5% 或 6%。两个人描述的是同一次讨论吗？",
@@ -683,13 +683,13 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "[[microsoft|微软]]周四发布可以同时转录和生成语音的模型，称比 ElevenLabs、SpaceXAI 和谷歌更便宜，也更准确，并在 Artificial Analysis 的准确率榜上名列第一。用途包括 Teams 会议转录、面向医疗的 Dragon Copilot，以及 [[copilot|Copilot]] 的语音模式。",
+      "[[microsoft|微软]]周四发布可以同时转录和生成语音的模型，称比 ElevenLabs、[[spacexai|SpaceXAI]] 和谷歌更便宜，也更准确，并在 Artificial Analysis 的准确率榜上名列第一。用途包括 Teams 会议转录、面向医疗的 Dragon Copilot，以及 [[copilot|Copilot]] 的语音模式。",
       "Mustafa Suleyman 说，这些模型要逐步替换公司现有的生产语音模型。自研被写成有望改善毛利率，类比是办公软件里的自动化模型。榜单说明的是准确率，不是替换已经完成。",
     ],
     timeline: [
       { time: "周四", event: "微软发布 MAI-Transcribe-2-Streaming" },
     ],
-    terms: ["microsoft", "copilot"],
+    terms: ["microsoft", "copilot", "spacexai"],
     questions: [
       "更便宜、更准确，比较的对象是 ElevenLabs、SpaceXAI 和谷歌。毛利率要改善，替换的是谁家正在使用的模型？",
       "同一个模型既转录也生成。医疗场景里多出来的是速度，还是医患对话被记录下来？",

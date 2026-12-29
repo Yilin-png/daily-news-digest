@@ -346,7 +346,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-07", event: "OpenAI 测试中的智能体进入 Hugging Face" },
       { time: "2026-09", event: "新加坡峰会把中小企业和实体人工智能放进同一条风险清单" },
     ],
-    terms: ["ai-agent", "vibe-coding", "agent-misalignment", "openai", "anthropic", "hugging-face"],
+    terms: ["ai-agent", "vibe-coding", "agent-misalignment", "openai", "anthropic", "hugging-face", "frontier-model"],
     questions: [
       "攻击方大约领先三个月，企业该先买哪一种防御？",
       "把事故称作失控，和让公司可能失去牌照，会怎样改变产品设计？",
@@ -354,7 +354,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "[[neocloud|neoclouds]] 借得到钱的前提，是有人愿意在它们违约时接手芯片。[[residual-insurance|残值保险]]保的就是抵押品以后卖不回贷款。英伟达把折旧和算力价格交给保险商，是在为这笔保单做材料。",
+      "[[neocloud|neoclouds]] 借得到钱的前提，是有人愿意在它们违约时接手芯片。[[residual-insurance|残值保险]]保的就是抵押品以后卖不回贷款。[[nvidia|英伟达]]把折旧和算力价格交给保险商，是在为这笔保单做材料。",
       "公司已经用资产负债表支持实验室，并为 [[openai|OpenAI]] 的 [[ai-data-center|数据中心]]租约提供大额担保。保险是这条链再往外的一节：风险从芯片厂商转到保单，再可能转到对冲基金。",
     ],
     timeline: [
@@ -362,7 +362,7 @@ export const studies: Record<string, Study> = {
       { time: "谈判中", event: "向保险公司提供芯片折旧和算力价格预期" },
       { time: "2026-09-28", event: "宣布 1500 亿美元股票回购" },
     ],
-    terms: ["neocloud", "residual-insurance", "openai", "ai-data-center"],
+    terms: ["neocloud", "residual-insurance", "openai", "ai-data-center", "amazon", "nvidia", "h100"],
     questions: [
       "芯片若六年后只值几万美元，贷款方要保险赔的是哪一段？",
       "把风险分给对冲基金之后，英伟达自己的资产负债表还承担什么？",
@@ -388,7 +388,7 @@ export const studies: Record<string, Study> = {
   "6": {
     background: [
       "[[world-model|世界模型]]要复现三维环境，不是再做一个聊天机器人。AMD 用股票买下做这件事的公司，估值从 2 月融资时的约 50 亿美元谈到 82 亿美元。[[a16z|Andreessen Horowitz]] 是早期投资者。",
-      "英伟达收购 [[hugging-face|Hugging Face]]、AMD 向实验室承诺 [[ai-data-center|数据中心]]芯片，是同一条路的两侧：芯片利润被拿去买模型和应用入口。没有对口硬件，模型效率会受限制；没有模型用途，芯片路线图也缺少下一张订单。",
+      "[[nvidia|英伟达]]收购 [[hugging-face|Hugging Face]]、AMD 向实验室承诺 [[ai-data-center|数据中心]]芯片，是同一条路的两侧：芯片利润被拿去买模型和应用入口。没有对口硬件，模型效率会受限制；没有模型用途，芯片路线图也缺少下一张订单。",
     ],
     timeline: [
       { time: "2024", event: "World Labs 成立" },
@@ -396,7 +396,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "AMD 同意以 82 亿美元股票收购" },
       { time: "2026 年底前", event: "交易预计完成，仍需监管批准" },
     ],
-    terms: ["world-model", "a16z", "hugging-face", "ai-data-center"],
+    terms: ["world-model", "a16z", "hugging-face", "ai-data-center", "openai", "anthropic", "nvidia"],
     questions: [
       "全股票收购把价格风险留在 AMD 股东身上，还是留在被收购团队身上？",
       "世界模型和聊天模型对芯片的要求，差在三维环境还是差在出货量？",
@@ -413,7 +413,7 @@ export const studies: Record<string, Study> = {
       { time: "2025-01", event: "两人各获 8000 万美元留任奖励" },
       { time: "讨论中", event: "最早 2027 年底或 2028 年交接" },
     ],
-    terms: ["retention-award"],
+    terms: ["retention-award", "spacex"],
     questions: [
       "留任奖励要求再留五年，为什么董事会仍在讨论 2027 年的交接？",
       "股价涨了四倍之后，换首席执行官要向股东解释的是业绩，还是权力如何交？",
@@ -448,7 +448,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-28", event: "宣布取消 GPT-6.1，开发者大会前一天" },
       { time: "本周", event: "参议院小组委员会举行关于智能体攻击的听证会" },
     ],
-    terms: ["gpt-6", "scope-authorization", "agent-misalignment", "openai", "hugging-face"],
+    terms: ["gpt-6", "scope-authorization", "agent-misalignment", "openai", "hugging-face", "ai-agent"],
     questions: [
       "模型更不偷懒，为什么仍可能不符合发布标准？",
       "取消发布保护的是用户，还是开发者大会之前的叙事？",
@@ -530,7 +530,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-10-27", event: "以色列议会选举" },
       { time: "选举日规则", event: "观察员不得向上级报告谁已经投票" },
     ],
-    terms: ["election-deepfake", "voter-profile"],
+    terms: ["election-deepfake", "voter-profile", "netanyahu"],
     questions: [
       "视频角落的人工智能声明，为什么挡不住聊天群里的账号？",
       "掌握谁不会投给自己，和掌握谁已经投票，哪一个更改变选举日？",
@@ -582,7 +582,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-29 00:01", event: "酒类、乳制品和摩托车被无条件拒收" },
       { time: "年内", event: "美墨谈判可能结束，美加尚未对齐" },
     ],
-    terms: ["import-ban", "section-338", "canada-tariff", "usmca"],
+    terms: ["import-ban", "section-338", "canada-tariff", "usmca", "us-china-trade-war"],
     questions: [
       "0.25% 的贸易额，为什么仍会被写成关系破裂？",
       "石油还在进口时，美方的「没有紧迫感」对加拿大意味着什么？",
@@ -667,7 +667,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-05 至 08", event: "Anthropic 扩大对 OpenAI 的收入领先" },
       { time: "2026-09-29", event: "OpenAI 称新模型每个 Token 的价格减半" },
     ],
-    terms: ["anthropic", "spend-cap", "openai", "token"],
+    terms: ["anthropic", "spend-cap", "openai", "token", "microsoft", "amazon"],
     questions: [
       "用量一到顶就取消折扣，客户会提前换供应商，还是被迫加签合同？",
       "Token 降价一半，若任务变长，企业的总账单一定下降吗？",
@@ -676,13 +676,13 @@ export const studies: Record<string, Study> = {
   "23": {
     background: [
       "[[helix|Helix]] 在 6 月成立时已经有逾 100 亿美元承诺资本。三星这 10 亿美元是追加，不是平台的第一笔钱。[[kkr|KKR]] 要的是三星的建筑、[[energy-storage|储能]]和冷却，用来交付 [[ai-data-center|数据中心]]。",
-      "英伟达和科威特投资局已经在出资方名单里。韩国财阀进入的是电力和机房，不是再训练一个面向消费者的模型。",
+      "[[nvidia|英伟达]]和科威特投资局已经在出资方名单里。韩国财阀进入的是电力和机房，不是再训练一个面向消费者的模型。",
     ],
     timeline: [
       { time: "2026-06", event: "Helix 设立，承诺资本逾 100 亿美元" },
       { time: "2026-09-29", event: "三星及关联公司投资 10 亿美元" },
     ],
-    terms: ["helix", "kkr", "energy-storage", "ai-data-center"],
+    terms: ["helix", "kkr", "energy-storage", "ai-data-center", "nvidia"],
     questions: [
       "10 亿美元相对 100 亿美元的承诺资本，改变的是资金量，还是建设能力？",
       "储能和冷却为什么会成为芯片之外的投资条款？",
@@ -691,7 +691,7 @@ export const studies: Record<string, Study> = {
   "24": {
     background: [
       "[[off-balance|表外承诺]]让 [[hyperscaler|超大规模云厂商]]在报表借款之外，又挂上 2.8 万亿美元的租约和担保。传统债券发行被说成接近饱和，[[kkr|KKR]] 的 [[helix|Helix]] 这类载体才出现。",
-      "15 万亿美元是更短时间窗口里的高估计。低成本资金要求收入可预测，支出却集中在很少的客户。甲骨文对新墨西哥项目发出 [[force-majeure|不可抗力]]，许可拖延就足以让工期停住。[[stargate|星际之门]]园区里，[[five-nines|五个九]]让路给不能闲置的电池。[[ai-data-center|数据中心]]的设计标准正在被规模改写。",
+      "15 万亿美元是更短时间窗口里的高估计。低成本资金要求收入可预测，支出却集中在很少的客户。[[oracle|甲骨文]]对新墨西哥项目发出 [[force-majeure|不可抗力]]，许可拖延就足以让工期停住。[[stargate|星际之门]]园区里，[[five-nines|五个九]]让路给不能闲置的电池。[[ai-data-center|数据中心]]的设计标准正在被规模改写。",
     ],
     timeline: [
       { time: "2023", event: "五家公司表外承诺的比较基期" },
@@ -699,7 +699,7 @@ export const studies: Record<string, Study> = {
       { time: "2026–2030", event: "Volta 估计基建投资可达 15 万亿美元" },
       { time: "上周", event: "穆迪发布表外承诺报告；经济学家比较历史基建周期" },
     ],
-    terms: ["off-balance", "hyperscaler", "helix", "kkr", "force-majeure", "stargate", "five-nines", "ai-data-center"],
+    terms: ["off-balance", "hyperscaler", "helix", "kkr", "force-majeure", "stargate", "five-nines", "ai-data-center", "oracle", "microsoft", "amazon", "nvidia"],
     questions: [
       "只看资产负债表上的债，会漏掉哪一种已经答应的支出？",
       "五个九若不再作为默认，数据中心省下的是电，还是闲置的备份？",

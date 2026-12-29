@@ -328,6 +328,8 @@ export const studies: Record<string, Study> = {
       "iran-war",
       "polymarket",
       "gigawatt",
+      "ai-data-center",
+      "hormuz",
     ],
     questions: [
       "最高法院在哪一天裁定依据《国际紧急经济权力法》实施的大规模关税违法？文中写到的退税压力大约是多少？",
@@ -455,8 +457,8 @@ export const studies: Record<string, Study> = {
   },
   5: {
     background: [
-      "金融时报汤姆·布雷思韦特写道，人工智能竞赛正以垂直整合来定义。[[anthropic|Anthropic]]本周启动投资者路演，希望首次公开募股估值达到1.5万亿美元。Alphabet用“全栈”解释自己：自制芯片、建设[[ai-data-center|数据中心]]、拥有模型和应用，以及从安卓手机到[[waymo|Waymo]]汽车。[[spacex|SpaceX]]在5月的招股书中使用“vertically”一词达59次。[[amazon|亚马逊]]首席执行官贾西承认正在打造自己的前沿模型。[[nvidia|英伟达]]9月同意收购[[hugging-face|Hugging Face]]，并已洽谈收购Reflection。",
-      "风向转变时，最暴露的是垂直化程度最低的公司：前沿实验室，以及[[coreweave|CoreWeave]]、Nscale等“新云”。Anthropic已同意向SpaceX支付数十亿美元购买算力，CoreWeave则依赖英伟达供芯。即便市场波动，Anthropic仍希望推进或可筹资至多1000亿美元的上市。作者引用克莱顿·克里斯坦森的判断：一开始最成功的是相互依存架构，随后会朝开放和拆解演化。",
+      "金融时报汤姆·布雷思韦特写道，人工智能竞赛正以垂直整合来定义。[[anthropic|Anthropic]]本周启动投资者路演，希望首次公开募股估值达到1.5万亿美元。Alphabet用“全栈”解释自己：自制芯片、建设[[ai-data-center|数据中心]]、拥有模型和应用，以及从安卓手机到[[waymo|Waymo]]汽车。[[spacex|SpaceX]]在5月的招股书中使用“vertically”一词达59次。[[amazon|亚马逊]]首席执行官贾西承认正在打造自己的[[frontier-model|前沿模型]]。[[nvidia|英伟达]]9月同意收购[[hugging-face|Hugging Face]]，并已洽谈收购Reflection。",
+      "风向转变时，最暴露的是垂直化程度最低的公司：前沿实验室，以及[[coreweave|CoreWeave]]、[[nscale|Nscale]]等“[[neocloud|新云]]”。Anthropic已同意向SpaceX支付数十亿美元购买算力，CoreWeave则依赖英伟达供芯。即便市场波动，Anthropic仍希望推进或可筹资至多1000亿美元的上市。作者引用克莱顿·克里斯坦森的判断：一开始最成功的是相互依存架构，随后会朝开放和拆解演化。",
     ],
     timeline: [
       {
@@ -489,6 +491,12 @@ export const studies: Record<string, Study> = {
       "nvidia",
       "hugging-face",
       "coreweave",
+      "openai",
+      "frontier-model",
+      "neocloud",
+      "tesla",
+      "microsoft",
+      "nscale",
     ],
     questions: [
       "Anthropic希望首次公开募股估值达到多少？它希望上市筹资至多多少？",
@@ -528,6 +536,12 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "land-finance",
+      "ai-agent",
+      "individual-tax",
+      "vat",
+      "microsoft",
+      "amazon",
+      "nvidia",
     ],
     questions: [
       "2025年人工智能核心产业大约占国内生产总值多少？房地产业增加值大约占多少？",
@@ -567,6 +581,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "ai-data-center",
+      "iran-war",
     ],
     questions: [
       "截至9月的12个月通胀是多少？截至10月平均收入增长了多少？抵押贷款利率大约是多少？",
@@ -736,7 +751,7 @@ export const studies: Record<string, Study> = {
   12: {
     background: [
       "彭博社报道，摆在[[nvidia|英伟达]]三十年来最大争议核心的，是前电视记者黄乐，又称Alice Huang。她创办东南亚最大的英伟达芯片买家Megaspeed International之后进入黄仁勋的圈子。黄仁勋周日承认曾有婚外情，并称董事会正在启动调查。英伟达在声明中称，董事会鉴于近期有报道称黄仁勋一直是外国情报活动的目标，正在启动独立调查。",
-      "黄乐2023年创办Megaspeed，公司从中国大型电子游戏企业第七大道分拆而来，时间就在美国对输往中国的先进人工智能芯片实施全面限制数月之后。贸易记录显示，其英伟达产品进口额已超过46亿美元，进口货物价值超过其2023年现金余额的一千倍。该公司在东南亚向阿里巴巴出租英伟达芯片。《纽约时报》上周报道，美国官员已获通报称黄乐为中国国家安全部工作。Megaspeed实际进口的芯片，比英伟达在其数据中心找到的数量多出5万颗。众议院委员会的闭门会议定于11月18日举行。",
+      "黄乐2023年创办Megaspeed，公司从中国大型电子游戏企业第七大道分拆而来，时间就在美国对输往中国的先进人工智能芯片实施全面限制数月之后。贸易记录显示，其英伟达产品进口额已超过46亿美元，进口货物价值超过其2023年现金余额的一千倍。该公司在东南亚向阿里巴巴出租英伟达芯片。《纽约时报》上周报道，美国官员已获通报称黄乐为中国国家安全部工作。Megaspeed实际进口的芯片，比英伟达在其[[ai-data-center|数据中心]]找到的数量多出5万颗。众议院委员会的闭门会议定于11月18日举行。",
     ],
     timeline: [
       {
@@ -766,6 +781,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "nvidia",
+      "ai-data-center",
     ],
     questions: [
       "Megaspeed的英伟达产品进口额超过多少？这个进口规模相对其2023年现金余额大约是多少倍？",
@@ -840,6 +856,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "iran-war",
+      "rare-earths",
     ],
     questions: [
       "万斯在哪一天把失败归咎于战争、物价和与以色列的关系？",
@@ -916,6 +933,7 @@ export const studies: Record<string, Study> = {
       "microsoft",
       "ai-data-center",
       "tesla",
+      "oracle",
     ],
     questions: [
       "英伟达估计控制着大型人工智能项目所用芯片大约多少市场份额？黄仁勋个人持股是多少？",
@@ -998,6 +1016,7 @@ export const studies: Record<string, Study> = {
       "b-2",
       "patriot",
       "hormuz",
+      "ai-data-center",
     ],
     questions: [
       "五角大楼对这场战争耗资的保守估计是多少？战争已经打了多久？",
@@ -1076,7 +1095,7 @@ export const studies: Record<string, Study> = {
         event: "“AGI共创联盟”成立的年份",
       },
     ],
-    terms: [],
+    terms: ["tencent"],
     questions: [
       "教育部哪一年明确不得擅自以在家学习替代义务教育？哪一年要求排查国学班和私塾？",
       "美国人口普查局报告里，在家上学家庭比例从2019年的多少升到2020年秋季的多少？",
@@ -1240,6 +1259,7 @@ export const studies: Record<string, Study> = {
       "h100",
       "deepseek-moment",
       "moonshot",
+      "ai-data-center",
     ],
     questions: [
       "单独运往中国的HBM为什么被禁，封装进廉价处理器之后又为什么可以出货？",

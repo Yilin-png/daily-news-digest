@@ -314,7 +314,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年", event: "财政补贴收入29115.23亿元；潜在支持率2.7" },
       { time: "11月1日", event: "社会保险费纳入全国统一税务行政处罚裁量，最高可处欠缴数额3倍罚款" },
     ],
-    terms: [],
+    terms: ["tax-benchmark"],
     questions: [
       "截至9月底，基本养老、失业、工伤保险参保人数分别是多少？2025年财政补贴收入是多少？",
       "社科院把收不抵支和基金枯竭分别推迟到哪一年？2025年潜在支持率是多少，到2060年按实际缴费可能降到多少？",
@@ -349,7 +349,7 @@ export const studies: Record<string, Study> = {
       { time: "9月11日", event: "DeepSeek-V4.1-Flash推出，随后一个月调用量居全球首位" },
       { time: "10月17日", event: "发布V4.1-Flash-1017，并开放搜索接口" },
     ],
-    terms: ["deepseek-v4", "moonshot", "zhipu", "openai", "anthropic", "vibe-coding", "ai-agent", "token", "frontier-model"],
+    terms: ["deepseek-v4", "moonshot", "zhipu", "openai", "anthropic", "vibe-coding", "ai-agent", "token", "frontier-model", "tencent"],
     questions: [
       "新模型在基准上超过了哪三家的哪些模型，又在部分测试上强过谁？",
       "搜索接口每次千次调用多少钱？9月11日那个版本过去一个月的调用量是多少词元？",
@@ -366,7 +366,7 @@ export const studies: Record<string, Study> = {
       { time: "周日", event: "宣布注入约5%股份；约20%股票将承诺用于公益" },
       { time: "今年", event: "拟议IPO预计完成，估值约2万亿美元" },
     ],
-    terms: ["anthropic", "ipo", "p-doom", "openai", "pbc"],
+    terms: ["anthropic", "ipo", "p-doom", "openai", "pbc", "ai-data-center"],
     questions: [
       "按9650亿美元估值，5%股份大约值多少？估值每上涨50%还会追加多少股票？",
       "创始人承诺捐赠多少股权？周日宣布后，承诺用于公益的股票大约占多少？",
@@ -522,7 +522,7 @@ export const studies: Record<string, Study> = {
       { time: "10月15日", event: "黄仁勋称CoreWeave的资本成本实际上在下降" },
       { time: "今年迄今", event: "人工智能相关借款近8500亿美元" },
     ],
-    terms: ["coreweave", "neocloud", "oracle", "hyperscaler", "ai-data-center", "spv", "gigawatt", "off-balance", "nvidia", "spacex", "anthropic", "openai", "ipo"],
+    terms: ["coreweave", "neocloud", "oracle", "hyperscaler", "ai-data-center", "spv", "gigawatt", "off-balance", "nvidia", "spacex", "anthropic", "openai", "ipo", "iran-war", "microsoft", "amazon"],
     questions: [
       "CoreWeave五年期债券的收益率从多少升到多少？信用违约互换隐含的五年内无法偿债概率超过多少？",
       "四大超大规模云厂商2026年合计借款多少？今年迄今相关借款大约多少，资产负债表上的债务合计超过多少？",
@@ -611,7 +611,7 @@ export const studies: Record<string, Study> = {
       { time: "九月", event: "出口同比跃升36%" },
       { time: "周一", event: "公布三季度环比1.2%、同比4.5%" },
     ],
-    terms: ["car-subsidy", "land-finance"],
+    terms: ["car-subsidy", "land-finance", "ai-data-center"],
     questions: [
       "三季度环比和同比增速分别是多少？若环比节奏维持全年，年化大约是多少？",
       "二手房价自2021年以来大约跌了多少？南京那位店主说销售掉了多少？",
@@ -655,7 +655,7 @@ export const studies: Record<string, Study> = {
   },
   "21": {
     background: [
-      "10月6日，派拉蒙天舞宣布完成对华纳兄弟探索公司的收购，交易连同债务约1110亿美元。集团更名为天舞，由大卫·艾里森领导。7月13日，加州总检察长邦塔联同另外11个州提起反垄断诉讼；9月21日双方和解，派拉蒙承诺增加电影发行、投资美国制作，并保障新闻编辑独立。大卫的父亲拉里·艾里森是[[oracle|甲骨文]]共同创办人，曾在2020年为特朗普的筹款提供场地。",
+      "10月6日，派拉蒙天舞宣布完成对华纳兄弟探索公司的收购，交易连同债务约1110亿美元。集团更名为天舞，由大卫·艾里森领导。7月13日，加州总检察长邦塔联同另外11个州提起[[antitrust|反垄断]]诉讼；9月21日双方和解，派拉蒙承诺增加电影发行、投资美国制作，并保障新闻编辑独立。大卫的父亲拉里·艾里森是[[oracle|甲骨文]]共同创办人，曾在2020年为特朗普的筹款提供场地。",
       "和解要求在收购完成后180天内成立编辑独立委员会，成员是五名至少有十年新闻经验的记者，用来支持CBS和CNN的编辑独立。CNN全球行政总裁汤普森在10月5日宣布续任。今年9月，政府以刊登“虚构或谎言”为由，禁止CNN等三家媒体进入白宫采访；三家随后起诉，认为这侵犯[[first-amendment|第一修正案]]。把媒体挡在白宫日常采访之外，正是[[press-credential|采访许可]]争议的具体形态。大卫表示支持CNN采取法律行动。洛杉矶县估算，两家公司整合的三年里，县内约4500个影视职位可能受到冲击。",
     ],
     timeline: [
@@ -665,7 +665,7 @@ export const studies: Record<string, Study> = {
       { time: "9月21日", event: "各州与派拉蒙和解" },
       { time: "10月6日", event: "宣布收购完成，集团更名为天舞" },
     ],
-    terms: ["oracle", "first-amendment", "press-credential"],
+    terms: ["oracle", "first-amendment", "press-credential", "antitrust"],
     questions: [
       "收购连同债务大约是多少亿美元？和解要求多少天内成立编辑独立委员会？",
       "委员会由几名记者组成，每人至少要有多少年新闻经验？洛杉矶县估算多少个影视职位可能受冲击？",
@@ -705,8 +705,8 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "Martin Peers专栏称，Meta打破惯例，将在周三发布三季报，比谷歌、微软和亚马逊早一周；苹果更晚，到11月2日。Meta此前因[[muse|Muse]]个人代理和Muse Wonder模型受到华尔街追捧。",
-      "上周、尤其是周五，人工智能扩张的焦虑拖累了科技股，Meta的巨额人工智能开支再成焦点。特斯拉和Netflix同一周更新。市场将在“人工智能资本开支是否透支”的叙事下，重估广告、机器人和流媒体这几头现金牛。",
+      "Martin Peers专栏称，Meta打破惯例，将在周三发布三季报，比谷歌、[[microsoft|微软]]和[[amazon|亚马逊]]早一周；苹果更晚，到11月2日。Meta此前因[[muse|Muse]]个人代理和Muse Wonder模型受到华尔街追捧。",
+      "上周、尤其是周五，人工智能扩张的焦虑拖累了科技股，Meta的巨额人工智能开支再成焦点。[[tesla|特斯拉]]和Netflix同一周更新。市场将在“人工智能资本开支是否透支”的叙事下，重估广告、机器人和流媒体这几头现金牛。",
     ],
     timeline: [
       { time: "周三", event: "Meta提前发布三季报，早于谷歌、微软、亚马逊一周" },
@@ -714,7 +714,7 @@ export const studies: Record<string, Study> = {
       { time: "上周尤其周五", event: "人工智能扩张焦虑拖累科技股" },
       { time: "同周", event: "特斯拉与Netflix一并更新" },
     ],
-    terms: ["muse"],
+    terms: ["muse", "tesla", "microsoft", "amazon"],
     questions: [
       "Meta把三季报提前到哪一天？比谷歌、微软和亚马逊早多久？苹果定在哪一天？",
       "Meta此前因哪两条产品线受到追捧？专栏认为市场要重估的叙事是什么？",

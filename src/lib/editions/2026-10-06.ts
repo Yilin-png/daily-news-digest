@@ -340,7 +340,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年3月10日", event: "AMI Labs宣布完成10.3亿美元种子轮" },
       { time: "9月28日", event: "AMD宣布全股票收购，估值约82亿美元" },
     ],
-    terms: ["world-model", "nvidia", "embodied-ai"],
+    terms: ["world-model", "nvidia", "embodied-ai", "generative-video", "microsoft"],
     questions: [
       "82亿美元是收购估值。2026年2月融资之后，文本把World Labs的估值写成接近多少？",
       "李飞飞卸下商业职务，是已经宣布的安排，还是作者对磨合之后的推测？",
@@ -359,7 +359,7 @@ export const studies: Record<string, Study> = {
       { time: "2021年4月", event: "改为双联席CEO" },
       { time: "2026年2月", event: "第六代Driver大规模投入全无人运营" },
     ],
-    terms: ["waymo", "tesla", "robotaxi"],
+    terms: ["waymo", "tesla", "robotaxi", "ai-agent", "firefly", "a16z"],
     questions: [
       "演讲有没有点名特斯拉？文本把纯视觉写成通向L4的捷径，还是一个虚假的顶峰？",
       "Foundation Model被写成断网也能安全行驶。安全关键推理写在车端，还是必须连着云端？",
@@ -378,7 +378,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年二季度", event: "净息差回升至1.41%，为2022年以来首次环比改善" },
       { time: "2026年9月", event: "买断式逆回购余额6.3万亿元" },
     ],
-    terms: [],
+    terms: ["mortgage-rate"],
     questions: [
       "2025年债务与土地收入的总量和2021年基本持平。扣掉化债之后，直接进入项目和支出的合计，文本写成高于还是低于2021年？",
       "利率每降10个基点，企业利息支出和居民净利息收入是同一方向吗？居民那一笔写成减少约多少？",
@@ -415,7 +415,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年初", event: "中间价降至7左右，此后再未回到7以上" },
       { time: "9月", event: "10年期利差倒挂扩大到逾300个基点" },
     ],
-    terms: ["carry-trade", "dollar-index", "fx-settlement"],
+    terms: ["carry-trade", "dollar-index", "fx-settlement", "hormuz"],
     questions: [
       "利差扩大之后，按利率平价人民币应该承压。文本写的实际升值是4.15%。这个4.15%按什么价格计算？",
       "5.27万亿美元是2021年以来的累计顺差，还是某一年的顺差？2010—2015年的对照数字是多少？",
@@ -434,7 +434,7 @@ export const studies: Record<string, Study> = {
       { time: "9月6日", event: "德国选择党赢得萨安州议会选举" },
       { time: "9月25日", event: "10年期国债收益率升至3.58%" },
     ],
-    terms: [],
+    terms: ["amazon"],
     questions: [
       "3.1%是全年赤字率，还是上半年？它相对3%参考值是第一次突破，还是2021年以后上半年的第一次？",
       "1800亿欧元和约2030亿欧元，分别写的是哪一年预算里的债务？",
@@ -452,7 +452,7 @@ export const studies: Record<string, Study> = {
       { time: "2024年4月", event: "马克龙说问题不是开支过多，而是税收减少" },
       { time: "2030年前", event: "逾1万亿美元债务到期；偿债成本预计上升59%" },
     ],
-    terms: ["le-pen", "france-oats"],
+    terms: ["le-pen", "france-oats", "iran-war", "energy-price-cap", "vat", "wealth-tax"],
     questions: [
       "90亿欧元（约101亿美元）是已经发生的年度支出，还是勒庞对降低退休年龄的估计？",
       "海鲜晚宴上，马克龙把问题说成开支过多，还是税收减少？",
@@ -593,7 +593,7 @@ export const studies: Record<string, Study> = {
       { time: "过去一年", event: "Spotify下架7500万首垃圾曲目" },
       { time: "9月", event: "环球和索尼加码起诉；Suno推出据称以授权音乐训练的v6；华纳此前已和解" },
     ],
-    terms: ["anthropic", "openai"],
+    terms: ["anthropic", "openai", "royalty"],
     questions: [
       "54亿美元是Suno的估值。华纳音乐的市值写成多少？已经和解的是哪一家？",
       "每天约9万首是哪家平台说的上传量？7500万首又是谁在过去一年下架的？",
@@ -602,7 +602,7 @@ export const studies: Record<string, Study> = {
   "16": {
     background: [
       "卡内基国际和平基金会的研究显示，2025年每有30名中国AI研究人员在美国工作，只有1人反向流动到中国。达米恩·马说，与三年前相比，在美华裔研究人员比例上升了4个百分点。研究追踪的是去年NeurIPS录用论文作者的就读地和最终工作地点，不显示研究人员何时迁移。",
-      "2022年NeurIPS发文前30名机构里只有6家在中国，2025年升至12家。去年作者中中国研究人员占41%，美国占34%。今年中国限制即将被Meta以20亿美元收购的Manus两位创始人出境。腾讯去年任命前[[openai|OpenAI]]研究员姚顺雨为首席AI科学家。凯文·徐还提到[[deepseek-moment|DeepSeek]]和[[moonshot|月之暗面]]。",
+      "2022年NeurIPS发文前30名机构里只有6家在中国，2025年升至12家。去年作者中中国研究人员占41%，美国占34%。今年中国限制即将被Meta以20亿美元收购的Manus两位创始人出境。[[tencent|腾讯]]去年任命前[[openai|OpenAI]]研究员姚顺雨为首席AI科学家。凯文·徐还提到[[deepseek-moment|DeepSeek]]和[[moonshot|月之暗面]]。",
     ],
     timeline: [
       { time: "2022", event: "NeurIPS发文前30名机构中6家在中国" },
@@ -610,7 +610,7 @@ export const studies: Record<string, Study> = {
       { time: "去年", event: "NeurIPS作者里中国研究人员占41%，美国占34%；腾讯任命姚顺雨" },
       { time: "今年", event: "Manus两位创始人出境受限，该公司即将被Meta以20亿美元收购" },
     ],
-    terms: ["openai", "deepseek-moment", "moonshot"],
+    terms: ["openai", "deepseek-moment", "moonshot", "tencent"],
     questions: [
       "30比1比较的是2025年的工作地点。4个百分点比的是现在和三年前，还是和2022年的机构名单？",
       "41%和34%是机构数量，还是去年NeurIPS作者中的研究人员占比？",
@@ -710,8 +710,8 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "微软与Meta是[[anthropic|Anthropic]]最大的两家企业客户，正系统削减员工对Claude的使用。[[microsoft|微软]]高管年初预估内部使用Anthropic技术的年化支出至少达10亿美元；要求少用Claude、多用自家工具后，该数字下调逾三分之一。这一口径不含客户通过微软产品调用模型的费用，后者仍在上升。Meta使用[[coding-agent|Claude Code]]的员工从年初约6万降至近期约3万。春季裁掉当时约7.8万员工中的约10%只是部分原因，更大因素是自研编程工具：对外测试的Muse Code已有逾6千名员工用户，仅供内部的MetaCode超过3万。最近一个28天周期，Meta在Claude Code上仍花了逾1.05亿美元。面向消费者的[[muse|Muse]]智能体上个月上线的最终产品已改用自有模型。",
-      "Cognition等因价格飙升转向更便宜替代品；Palantir、[[nvidia|英伟达]]、Booz Allen因数据隐私减少对最贵前沿模型的使用。[[openai|OpenAI]]与谷歌以更低价格抢单，OpenAI[[annualized-revenue|年化营收]]近几个月飙升约70%至近700亿美元。Anthropic正筹备可能史上最大的[[ipo|IPO]]：去年两家客户贡献近四分之一营收；今年上半年年化营收据报在7月突破650亿美元，较年初翻逾七倍。微软侧，截至5月员工对Claude（含Claude Code、[[copilot|Copilot]]内嵌模型与网络安全扫描用的Mythos）的年化支出曾冲向逾10亿美元。云与AI事业群逾6万人，每人每月约10万美元的模型预算普遍压到约1万美元，内部编程默认已切到OpenAI模型。为客户Copilot功能向Anthropic支付的费用曾年化至少20亿美元，仍随订户上升，大致抵消内部削减，总付款大致持平于年初高点。",
+      "微软与Meta是[[anthropic|Anthropic]]最大的两家企业客户，正系统削减员工对Claude的使用。[[microsoft|微软]]高管年初预估内部使用Anthropic技术的年化支出至少达10亿美元；要求少用Claude、多用自家工具后，该数字下调逾三分之一。这一口径不含客户通过微软产品调用模型的费用，后者仍在上升。Meta使用[[coding-agent|Claude Code]]的员工从年初约6万降至近期约3万。春季裁掉当时约7.8万员工中的约10%只是部分原因，更大因素是自研编程工具：对外测试的Muse Code已有逾6千名员工用户，仅供内部的MetaCode超过3万。最近一个28天周期，Meta在Claude Code上仍花了逾1.05亿美元。面向消费者的[[muse|Muse]][[ai-agent|智能体]]上个月上线的最终产品已改用自有模型。",
+      "Cognition等因价格飙升转向更便宜替代品；Palantir、[[nvidia|英伟达]]、Booz Allen因数据隐私减少对最贵[[frontier-model|前沿模型]]的使用。[[openai|OpenAI]]与谷歌以更低价格抢单，OpenAI[[annualized-revenue|年化营收]]近几个月飙升约70%至近700亿美元。Anthropic正筹备可能史上最大的[[ipo|IPO]]：去年两家客户贡献近四分之一营收；今年上半年年化营收据报在7月突破650亿美元，较年初翻逾七倍。微软侧，截至5月员工对Claude（含Claude Code、[[copilot|Copilot]]内嵌模型与网络安全扫描用的Mythos）的年化支出曾冲向逾10亿美元。云与AI事业群逾6万人，每人每月约10万美元的模型预算普遍压到约1万美元，内部编程默认已切到OpenAI模型。为客户Copilot功能向Anthropic支付的费用曾年化至少20亿美元，仍随订户上升，大致抵消内部削减，总付款大致持平于年初高点。",
     ],
     timeline: [
       { time: "年初", event: "微软预估内部Anthropic年化支出至少10亿美元；Meta的Claude Code用户约6万" },
@@ -721,7 +721,7 @@ export const studies: Record<string, Study> = {
       { time: "7月", event: "Anthropic上半年年化营收突破650亿美元" },
       { time: "近期", event: "微软内部支出下调逾三分之一；Meta的Claude Code用户约3万" },
     ],
-    terms: ["anthropic", "microsoft", "coding-agent", "muse", "nvidia", "openai", "annualized-revenue", "ipo", "copilot"],
+    terms: ["anthropic", "microsoft", "coding-agent", "muse", "nvidia", "openai", "annualized-revenue", "ipo", "copilot", "ai-agent", "frontier-model"],
     questions: [
       "微软内部Anthropic支出下调逾三分之一。这一口径包不包括客户通过微软产品调用模型的费用？",
       "为客户Copilot向Anthropic的付款是在下降，还是大致抵消了内部削减、总付款持平于年初高点？",
@@ -729,8 +729,8 @@ export const studies: Record<string, Study> = {
   },
   "23": {
     background: [
-      "约一周前，[[nvidia|英伟达]]CEO黄仁勋之女Madison Huang在夏威夷与Nico Caprez完婚。这位35岁的前职业滑雪选手两年前半由她招进公司，现掌管英伟达与[[neocloud|新兴云]]及数据中心公司之间数十亿美元级关系。有员工认为这对「权力情侣」可能是63岁黄仁勋之后领导层的重要一环；另一名员工则说公司更像家族企业。黄仁勋另一名子女Spencer（36岁）2022年入职，现为机器人产品管理总监。",
-      "Caprez是把英伟达做成「某种中央银行」、让昂贵芯片可被贷出的关键推手。8月他与黑石等宣布计划向投资者募集5000亿美元，为数据中心采购英伟达芯片融资，细节仍在敲定。多人把6月向澳大利亚新兴云Firmus提供信贷支持、助其借贷采购17万颗[[grace-blackwell|Grace Blackwell]]与Vera Rubin芯片（成本或超150亿美元）、换取未来云收入分成，归功于他。他协助把此前给[[coreweave|CoreWeave]]的23亿美元GPU抵押信贷放大为75亿美元贷款。现与任职逾20年的Raj Mirpuri共同领导Cloud Partner计划，不含亚马逊、谷歌等传统云；有员工称这些新兴云未来或贡献总营收的一半，当前占比大概仍是两位数低端。数据中心放贷方更挑剔，或影响客户[[ipo|上市]]与廉价举债。黄仁勋频繁询问债务CDS利差，近两个月约翻倍。",
+      "约一周前，[[nvidia|英伟达]]CEO黄仁勋之女Madison Huang在夏威夷与Nico Caprez完婚。这位35岁的前职业滑雪选手两年前半由她招进公司，现掌管英伟达与[[neocloud|新兴云]]及[[ai-data-center|数据中心]]公司之间数十亿美元级关系。有员工认为这对「权力情侣」可能是63岁黄仁勋之后领导层的重要一环；另一名员工则说公司更像家族企业。黄仁勋另一名子女Spencer（36岁）2022年入职，现为机器人产品管理总监。",
+      "Caprez是把英伟达做成「某种中央银行」、让昂贵芯片可被贷出的关键推手。8月他与黑石等宣布计划向投资者募集5000亿美元，为数据中心采购英伟达芯片融资，细节仍在敲定。多人把6月向澳大利亚新兴云Firmus提供信贷支持、助其借贷采购17万颗[[grace-blackwell|Grace Blackwell]]与Vera Rubin芯片（成本或超150亿美元）、换取未来云收入分成，归功于他。他协助把此前给[[coreweave|CoreWeave]]的23亿美元GPU抵押信贷放大为75亿美元贷款。现与任职逾20年的Raj Mirpuri共同领导Cloud Partner计划，不含[[amazon|亚马逊]]、谷歌等传统云；有员工称这些新兴云未来或贡献总营收的一半，当前占比大概仍是两位数低端。数据中心放贷方更挑剔，或影响客户[[ipo|上市]]与廉价举债。黄仁勋频繁询问债务CDS利差，近两个月约翻倍。",
     ],
     timeline: [
       { time: "2013年", event: "Caprez结束高山滑雪，加入波士顿咨询苏黎世办公室" },
@@ -742,7 +742,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "与黑石等宣布5000亿美元芯片融资构想，细节仍在敲定" },
       { time: "9月24–25日", event: "公司季度假期；夏威夷婚礼期间他仍在工作" },
     ],
-    terms: ["nvidia", "neocloud", "grace-blackwell", "coreweave", "ipo"],
+    terms: ["nvidia", "neocloud", "grace-blackwell", "coreweave", "ipo", "ai-data-center", "embodied-ai", "amazon"],
     questions: [
       "5000亿美元融资计划，文本写成细节已经敲定，还是仍在敲定？",
       "新兴云对英伟达总营收，被写成已经占一半，还是未来或贡献一半、当前大概仍是两位数低端？",
@@ -750,15 +750,15 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "据彭博报道，从中国视频应用快手分拆、专研AI视频生成的可灵，已为一次可能至少募资10亿美元的香港[[ipo|IPO]]选定承销银行，目标最早明年上市，合作方包括中金公司、高盛与瑞银。可灵分拆自港股上市公司快手；快手是字节跳动旗下抖音在中国的主要竞争对手。",
-      "公开上市恰逢AI视频赛道竞争白热化，对手既有字节跳动、阿里巴巴、MiniMax，也有谷歌与xAI。今年7月，可灵已以150亿美元投前估值募资近30亿美元，投资方包括中国投资机构CPE与国方投资、中信证券、阿布扎比BlueFive，以及[[tencent|腾讯]]、阿里云与百度。",
+      "据彭博报道，从中国视频应用快手分拆、专研AI[[generative-video|视频生成]]的可灵，已为一次可能至少募资10亿美元的香港[[ipo|IPO]]选定承销银行，目标最早明年上市，合作方包括中金公司、高盛与瑞银。可灵分拆自港股上市公司快手；快手是字节跳动旗下抖音在中国的主要竞争对手。",
+      "公开上市恰逢AI视频赛道竞争白热化，对手既有字节跳动、阿里巴巴、MiniMax，也有谷歌与[[spacexai|xAI]]。今年7月，可灵已以150亿美元投前估值募资近30亿美元，投资方包括中国投资机构CPE与国方投资、中信证券、阿布扎比BlueFive，以及[[tencent|腾讯]]、阿里云与百度。",
     ],
     timeline: [
       { time: "今年7月", event: "以150亿美元投前估值募资近30亿美元" },
       { time: "当下", event: "选定中金、高盛与瑞银筹备香港IPO" },
       { time: "最早明年", event: "目标上市" },
     ],
-    terms: ["ipo", "tencent"],
+    terms: ["ipo", "tencent", "generative-video", "spacexai"],
     questions: [
       "10亿美元写成已经募到的金额，还是这次香港IPO可能至少募资的规模？",
       "150亿美元是投后估值，还是投前估值？",

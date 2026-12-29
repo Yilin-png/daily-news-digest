@@ -300,7 +300,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   1: {
     background: [
-      "资深科技投资人在纽约财报季观察称，AI交易不可能全程顺遂。秋天以来市场依次担忧新云资本支出与融资能力、大型云服务商能否回本与自由现金流、谷歌转型，以及中期选举。大选后周三短暂修复，周四剧烈回吐：标普跌约5%、纳指约6%，半导体指数SOXX一度跌15%。讨论的核心不是产业方向错了，而是市场愿为同一逻辑支付的价格变了。",
+      "资[[deep-tech|深科技]]投资人在纽约财报季观察称，AI交易不可能全程顺遂。秋天以来市场依次担忧新云资本支出与融资能力、大型云服务商能否回本与自由现金流、谷歌转型，以及中期选举。大选后周三短暂修复，周四剧烈回吐：标普跌约5%、纳指约6%，半导体指数SOXX一度跌15%。讨论的核心不是产业方向错了，而是市场愿为同一逻辑支付的价格变了。",
       "粗略加总芯片、硬件、云与主要[[ai-bubble|人工智能]]应用相关市值约达30万亿美元量级。产业链上最易确认的新增利润集中在上游：[[nvidia|英伟达]]卖出GPU即可确认收入利润，[[hyperscaler|超大规模云商]]买GPU是资本开支，应用公司购买算力又成成本。作者提醒，一项原价100美元的服务若降至10美元、消费量只增五倍，名义市场反而缩小。有人推演民主党若限制[[ai-data-center|数据中心]]新开，或致10—15[[gigawatt|吉瓦]]新增项目延迟。",
     ],
     timeline: [
@@ -332,6 +332,7 @@ export const studies: Record<string, Study> = {
       "ai-data-center",
       "gigawatt",
       "nvidia",
+      "deep-tech",
     ],
     questions: [
       "周四指数层面标普、纳指大约跌了多少？半导体指数SOXX一度跌了多少？",
@@ -373,6 +374,7 @@ export const studies: Record<string, Study> = {
       "embodied-ai",
       "tesla",
       "cybercab",
+      "byd",
     ],
     questions: [
       "马斯克把新一代Optimus的量产时间表改到了什么时候？车企工厂负责人认为成熟应用还要多久？",
@@ -382,7 +384,7 @@ export const studies: Record<string, Study> = {
   3: {
     background: [
       "经历近三年大面积亏损后，2026年三季度部分光伏企业显露减亏甚至扭亏：晶科能源单季亏2.9亿元、同比减亏71.3%；TCL中环亏13.52亿元、同比减亏11.86%；爱旭股份单季盈利0.45亿元。硅业分会专家吕锦标称行业已触L型底，头部产能利用率约50%、多晶硅环节仅约40%。但前三季度九家龙头合计仍亏约278亿元。",
-      "高盛预计全年新增装机同比降26%至235吉瓦，产业链售价预测再下调9%。2024—2025年40家主流企业累计亏近1300亿元。政策上，2026年全面取消光伏出口退税；光伏协会推出成本核算通则，八大多晶硅企业承诺不低于完全成本销售。增量看海外与[[energy-storage|光储]]：上半年27家企业海外收入占比首超一半达50.37%。[[anti-involution|产能出清]]仍受先进产线可随时复产、以及土地厂房贷款盘根错节的约束。",
+      "高盛预计全年新增装机同比降26%至235[[gigawatt|吉瓦]]，产业链售价预测再下调9%。2024—2025年40家主流企业累计亏近1300亿元。政策上，2026年全面取消光伏出口退税；光伏协会推出成本核算通则，八大多晶硅企业承诺不低于完全成本销售。增量看海外与[[energy-storage|光储]]：上半年27家企业海外收入占比首超一半达50.37%。[[anti-involution|产能出清]]仍受先进产线可随时复产、以及土地厂房贷款盘根错节的约束。",
     ],
     timeline: [
       {
@@ -413,6 +415,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "anti-involution",
       "energy-storage",
+      "gigawatt",
     ],
     questions: [
       "晶科能源三季度亏损和同比减亏幅度大约是多少？前三季度九家龙头合计仍亏约多少？",
@@ -421,7 +424,7 @@ export const studies: Record<string, Study> = {
   },
   4: {
     background: [
-      "金融时报专栏作家吉莲·邰蒂写道，美国中期选举显示，选民对[[ai-data-center|数据中心]]的敌意已足以左右投票，政客纷纷承诺暂停建设。民调显示美国人接受亚马逊配送中心等耗能建筑，却对AI存在强烈显示性偏好反对。中国及多数亚洲国家更乐观；欧洲偏悲观，但对危险的担忧仍低于美国。",
+      "金融时报专栏作家吉莲·邰蒂写道，美国中期选举显示，选民对[[ai-data-center|数据中心]]的敌意已足以左右投票，政客纷纷承诺暂停建设。民调显示美国人接受[[amazon|亚马逊]]配送中心等耗能建筑，却对AI存在强烈显示性偏好反对。中国及多数亚洲国家更乐观；欧洲偏悲观，但对危险的担忧仍低于美国。",
       "一层解释是硬经济：日韩劳动力短缺、排斥移民，更易接受自动化；成熟西方依赖服务业，怕AI消灭白领。另一层是文化：西方常把AI想象成要么巨大福祉要么末日灾难，日本国民级形象则是《铁臂阿童木》。邰蒂提醒态度并非铁板——苹果面容识别曾被美国人视为侵犯，却因便利迅速普及。她寄望民主党主政者与美国科技人先向其他人类学习。",
     ],
     timeline: [
@@ -449,6 +452,8 @@ export const studies: Record<string, Study> = {
     terms: [
       "ai-data-center",
       "ai-anxiety",
+      "ai-agent",
+      "amazon",
     ],
     questions: [
       "邰蒂如何对比美国人对亚马逊配送中心和数据中心的态度？",
@@ -487,6 +492,7 @@ export const studies: Record<string, Study> = {
       "ai-data-center",
       "picks-and-shovels",
       "nonfarm",
+      "de-risking",
     ],
     questions: [
       "周四抛售大约抹去多少市值？纳斯达克100当天和全周分别大约跌了多少？",
@@ -526,6 +532,7 @@ export const studies: Record<string, Study> = {
       "patriot",
       "netanyahu",
       "apec-g20",
+      "us-treasuries",
     ],
     questions: [
       "万斯把共和党败选归咎于什么？他公开反对的是哪一天的打击？",
@@ -565,6 +572,7 @@ export const studies: Record<string, Study> = {
       "ai-data-center",
       "paxton",
       "talarico",
+      "amazon",
     ],
     questions: [
       "马斯克在得州的政治投入大约是多少？他为帕克斯顿参议院竞选相关超级PAC捐了大约多少？",
@@ -645,6 +653,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "tesla",
       "hyundai",
+      "energy-storage",
     ],
     questions: [
       "丰田承诺的美国投资上限大约是多少？其中多少用于把Tacoma产能迁回美国？",
@@ -922,6 +931,7 @@ export const studies: Record<string, Study> = {
       "spacex",
       "talarico",
       "paxton",
+      "iran-war",
     ],
     questions: [
       "马斯克在这个中期周期一共投入大约多少？其中为帕克斯顿砸了大约多少？",
@@ -931,7 +941,7 @@ export const studies: Record<string, Study> = {
   17: {
     background: [
       "《纽约时报》援引知情美方监视人士报道，与[[nvidia|英伟达]]CEO黄仁勋关系密切的中国女商人黄爱丽丝（Alice Huang，非亲属）被认定受中国国家安全部指使，收集有关黄仁勋的情报，并可能影响公司推动最先进芯片对华开放。周四三家众议院重要委员会共和党领袖要求黄仁勋本月闭门说明与她的互动。特朗普去年获悉关系后选择不作为。",
-      "2024年左右台北酒吧合影前后，其公司Megaspeed启动数十亿美元级先进AI芯片采购，在东南亚建数据中心再向阿里巴巴出租算力，为中国绕过[[chip-export-controls|对华禁运]]提供后门。该网络还经投资中国电科旗下网络安全子公司，与军方技术体系存在金融关联。2025年黄仁勋说服特朗普放宽禁令，允许销售较弱芯片，后又谈成次强芯片对华销售、美方抽成25%；特朗普一度考虑放行最新Blackwell，后撤回。",
+      "2024年左右台北酒吧合影前后，其公司Megaspeed启动数十亿美元级先进AI芯片采购，在东南亚建[[ai-data-center|数据中心]]再向阿里巴巴出租算力，为中国绕过[[chip-export-controls|对华禁运]]提供后门。该网络还经投资中国电科旗下网络安全子公司，与军方技术体系存在金融关联。2025年黄仁勋说服特朗普放宽禁令，允许销售较弱芯片，后又谈成次强芯片对华销售、美方抽成25%；特朗普一度考虑放行最新Blackwell，后撤回。",
     ],
     timeline: [
       {
@@ -963,6 +973,7 @@ export const studies: Record<string, Study> = {
       "nvidia",
       "chip-export-controls",
       "vera-rubin",
+      "ai-data-center",
     ],
     questions: [
       "美方认定黄爱丽丝为谁工作？国会山要求黄仁勋在什么时候闭门说明？",
@@ -998,6 +1009,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "iran-war",
+      "bessent",
     ],
     questions: [
       "特朗普用谁换下了幕僚长苏茜·瓦尔斯？他公开怎么评价瓦尔斯的工作？",
@@ -1190,6 +1202,9 @@ export const studies: Record<string, Study> = {
       "kalshi",
       "prediction-market",
       "polymarket",
+      "antitrust",
+      "nonfarm",
+      "amazon",
     ],
     questions: [
       "NCAA和解案大约是多少美元？GTS已经买入大约多少索赔？",
@@ -1199,7 +1214,7 @@ export const studies: Record<string, Study> = {
   24: {
     background: [
       "据知情人士透露，[[microsoft|微软]]已拒绝续约2023年与[[oracle|甲骨文]]达成的云服务器租赁安排。原因是所租服务器搭载的芯片偏旧、对自身业务价值下降；该公司并未把甲骨文当作算力的重要来源。《信息报》当年曾报道，微软最初租用这些服务器，是为在自有机房与对外出租容量吃紧时，给自家AI应用留出备份算力。",
-      "此举发生在微软仍大举向第三方租用搭载AI芯片的云服务器之际。近月微软已取消与[[nscale|Nscale]]的数据中心交易，并在Iren产能上线延误后推迟付款。甲骨文发言人称，OCI的AI基础设施需求依然强劲，包括对前代GPU；公司9月披露近期续约的GPU租赁合同较原长期合同定价溢价约20%。彭博社最先报道了微软取消这笔交易。",
+      "此举发生在微软仍大举向第三方租用搭载AI芯片的云服务器之际。近月微软已取消与[[nscale|Nscale]]的[[ai-data-center|数据中心]]交易，并在Iren产能上线延误后推迟付款。甲骨文发言人称，OCI的AI基础设施需求依然强劲，包括对前代GPU；公司9月披露近期续约的GPU租赁合同较原长期合同定价溢价约20%。彭博社最先报道了微软取消这笔交易。",
     ],
     timeline: [
       {
@@ -1228,6 +1243,7 @@ export const studies: Record<string, Study> = {
       "oracle",
       "nscale",
       "hyperscaler",
+      "ai-data-center",
     ],
     questions: [
       "微软拒绝续约的是哪一年与甲骨文达成的安排？它给出的原因是什么？",

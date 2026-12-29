@@ -307,7 +307,7 @@ export const studies: Record<string, Study> = {
   1: {
     background: [
       "财新报道，杭州深度求索于11月17日完成工商变更，注册资本由1644.75万元增至1991.87万元，增幅21.1%；持股平台杭州程砚新增为股东，持股约17.27%，并新增31家有限合伙人。梁文锋不再是杭州程砚的直接合伙人，但仍持有杭州程策99%股份，掌握对杭州程砚的控制权。本轮融资规模约千亿人民币，与[[tencent|腾讯]]关联的上海珩岫、与[[catl|宁德时代]]旗下溥泉资本相关联的三只基金出资比例同为9.5653%；国家人工智能产业投资基金认缴出资额由4.59万元提升至7.82万元。融资完成后，公司将瞄准科创板[[ipo|IPO]]。",
-      "11月15日起，DeepSeek网页端及APP出现对话限额，阅读长文件只能读前20页或1万[[token|Token]]。11月17日[[nvidia|英伟达]]表态不再向中国出货特许Hopper数据中心产品，11月16日美国商务部工业与安全局发布远程访问新规，[[chip-export-controls|芯片管制]]进一步阻断海外租用算力之路。DeepSeek已向潜在投资人明确，未来将采用华为超节点做大模型训练，2026年9月还面向[[ascend|昇腾]]平台开源基础设施组件；公司计划在乌兰察布通过“自建+租赁”增加1[[gigawatt|GW]]算力。上一轮融资500亿元、投后估值3500亿元；10月17日推出[[deepseek-v4|DeepSeek-V4.1-Flash-1017]]，Pro版本至今仍未发布。",
+      "11月15日起，DeepSeek网页端及APP出现对话限额，阅读长文件只能读前20页或1万[[token|Token]]。11月17日[[nvidia|英伟达]]表态不再向中国出货特许Hopper[[ai-data-center|数据中心]]产品，11月16日美国商务部工业与安全局发布远程访问新规，[[chip-export-controls|芯片管制]]进一步阻断海外租用算力之路。DeepSeek已向潜在投资人明确，未来将采用华为超节点做大模型训练，2026年9月还面向[[ascend|昇腾]]平台开源基础设施组件；公司计划在乌兰察布通过“自建+租赁”增加1[[gigawatt|GW]]算力。上一轮融资500亿元、投后估值3500亿元；10月17日推出[[deepseek-v4|DeepSeek-V4.1-Flash-1017]]，Pro版本至今仍未发布。",
     ],
     timeline: [
       { time: "11月17日", event: "DeepSeek完成工商变更，第二轮外部融资完成" },
@@ -317,7 +317,7 @@ export const studies: Record<string, Study> = {
       { time: "500亿元、3500亿元", event: "上一轮融资额和投后估值，7月完成工商变更" },
       { time: "1GW", event: "计划在乌兰察布通过“自建+租赁”增加的算力" },
     ],
-    terms: ["tencent", "catl", "ipo", "token", "nvidia", "chip-export-controls", "ascend", "gigawatt", "deepseek-v4"],
+    terms: ["tencent", "catl", "ipo", "token", "nvidia", "chip-export-controls", "ascend", "gigawatt", "deepseek-v4", "ai-data-center", "xiaohongshu"],
     questions: [
       "DeepSeek注册资本从多少增至多少？本轮融资规模约多少，完成后瞄准哪个板块上市？",
       "用户遇到了哪些因算力不足的限制？DeepSeek计划用什么方案训练大模型、在哪里增加算力？",
@@ -373,7 +373,7 @@ export const studies: Record<string, Study> = {
       { time: "13亿美元", event: "今年前九个月经营亏损" },
       { time: "约40亿美元至9650亿美元", event: "2023年估值到今年5月私募估值" },
     ],
-    terms: ["anthropic", "ipo", "nvidia", "microsoft", "spacex", "openai"],
+    terms: ["anthropic", "ipo", "nvidia", "microsoft", "spacex", "openai", "ai-data-center", "sec"],
     questions: [
       "Anthropic以什么价格出售多少股？全面摊薄估值是多少？",
       "筹资后账上有多少资金？公司计划到2045年在计算基础设施上投入多少？",
@@ -390,7 +390,7 @@ export const studies: Record<string, Study> = {
       { time: "周二", event: "克雷斯首次主持财报会；黄仁勋首次公开声明；琼斯排除其回归" },
       { time: "周三", event: "内部全体大会" },
     ],
-    terms: ["nvidia"],
+    terms: ["nvidia", "ai-data-center"],
     questions: [
       "克雷斯向员工承诺了什么？与通常安排有何不同？",
       "新任董事长琼斯对黄仁勋回归和新首席执行官遴选怎么表态？",
@@ -398,7 +398,7 @@ export const studies: Record<string, Study> = {
   },
   6: {
     background: [
-      "FT中文网刊发沈建光文章，认为地缘政治冲突与人工智能发展使传统多边治理碎片化，强调非约束原则和灵活性的[[apec-g20|亚太经合组织（APEC）]]战略分量上升，有望成为全球治理新标杆。文章回顾，2008年国际金融危机后全球治理从七国集团向二十国集团过渡，但近年后者共识遭撕裂，特朗普曾在2025年公开抵制南非举行的二十国集团峰会。2018年中美贸易摩擦爆发后，两国元首仍在APEC旧金山会议和利马会议实现会晤。",
+      "FT中文网刊发沈建光文章，认为地缘政治冲突与人工智能发展使传统多边治理碎片化，强调非约束原则和灵活性的[[apec-g20|亚太经合组织（APEC）]]战略分量上升，有望成为全球治理新标杆。文章回顾，2008年国际金融危机后全球治理从七国集团向二十国集团过渡，但近年后者共识遭撕裂，特朗普曾在2025年公开抵制南非举行的二十国集团峰会。2018年中美[[us-china-trade-war|贸易摩擦]]爆发后，两国元首仍在APEC旧金山会议和利马会议实现会晤。",
       "沈建光指出，APEC成员涵盖较完整的人工智能上下游产业链，2026年深圳APEC会议将“共建开放普惠的人工智能创新生态”列为核心研讨议题之一。他认为中美互为主要竞争对手，特朗普甚至在社交媒体上以[[g2|G2]]指代中美关系；但中国“供强需弱”特征依然明显，2025年货物贸易盈余占全球国内生产总值的比例接近1%。他建议财政支出更多转向居民和公共服务，完善社会保障，减少低效投资和不合理产业补贴，并扩大服务业和商品市场开放。",
     ],
     timeline: [
@@ -408,7 +408,7 @@ export const studies: Record<string, Study> = {
       { time: "接近1%", event: "2025年中国货物贸易盈余占全球国内生产总值比例" },
       { time: "2026年", event: "中国主办深圳APEC会议" },
     ],
-    terms: ["apec-g20", "g2"],
+    terms: ["apec-g20", "g2", "us-china-trade-war", "taiwan-arms-sales", "energy-storage", "ai-data-center", "frontier-model"],
     questions: [
       "沈建光认为APEC有哪两个值得重视的特点？",
       "他所说的“供强需弱”体现在哪个数字上？提出了哪些应对建议？",
@@ -465,7 +465,7 @@ export const studies: Record<string, Study> = {
       { time: "三倍", event: "英伟达丑闻后Crumpton Global收到的企业请求增幅" },
       { time: "70亿美元、五年", event: "甲骨文取消的向腾讯出租算力协议" },
     ],
-    terms: ["open-weight-model", "chip-export-controls", "bessent", "nvidia", "aoc", "oracle", "tencent"],
+    terms: ["open-weight-model", "chip-export-controls", "bessent", "nvidia", "aoc", "oracle", "tencent", "rare-earths", "ai-data-center", "openai", "anthropic", "waymo"],
     questions: [
       "近几周特朗普政府采取了哪些对华科技措施？",
       "甲骨文取消了什么协议？Crumpton Global的企业请求发生了什么变化？",
@@ -484,7 +484,7 @@ export const studies: Record<string, Study> = {
       { time: "逾56万颗", event: "Zhenwu芯片迄今出货量" },
       { time: "2032年、逾20吉瓦", event: "全球数据中心容量目标" },
     ],
-    terms: ["hyperscaler", "open-weight-model", "agi", "gigawatt", "ai-data-center"],
+    terms: ["hyperscaler", "open-weight-model", "agi", "gigawatt", "ai-data-center", "openai", "anthropic", "frontier-model"],
     questions: [
       "阿里巴巴9月季度营收是多少？分析师平均预期是多少？",
       "吴泳铭为人工智能设定了哪些投入和算力目标？平头哥芯片进展如何？",
@@ -493,7 +493,7 @@ export const studies: Record<string, Study> = {
   11: {
     background: [
       "彭博评论认为，投资者可以放弃认购[[anthropic|Anthropic]]的[[ipo|IPO]]。合计约占标普500指数9%的[[amazon|亚马逊]]和Alphabet，上市后将合计持有Anthropic 28%股份，仅此一项就让广泛持有美股的投资者大约持有其3%权益。Anthropic定价每股83美元，完全摊薄初始估值1.5万亿美元；[[spacex|SpaceX]]已较上市后高点下跌约30%。",
-      "评论指出，英伟达、亚马逊和Alphabet上市时的市值只是Anthropic此次预期估值的一小部分，以英伟达而论仅为0.04%。大语言模型护城河很浅，[[open-weight-model|开源模型]]扩散将让Anthropic面对众多竞争者；美国中期选举中多地选民通过了禁止、限制或放缓数据中心建设的决议。Anthropic预计将以明年营收约11倍交易，亚马逊、Alphabet、Meta和英伟达的估值差不多只有其一半甚至更低。",
+      "评论指出，[[nvidia|英伟达]]、亚马逊和Alphabet上市时的市值只是Anthropic此次预期估值的一小部分，以英伟达而论仅为0.04%。大语言模型护城河很浅，[[open-weight-model|开源模型]]扩散将让Anthropic面对众多竞争者；美国中期选举中多地选民通过了禁止、限制或放缓[[ai-data-center|数据中心]]建设的决议。Anthropic预计将以明年营收约11倍交易，亚马逊、Alphabet、Meta和英伟达的估值差不多只有其一半甚至更低。",
     ],
     timeline: [
       { time: "约9%", event: "亚马逊和Alphabet合计占标普500指数的比重" },
@@ -503,7 +503,7 @@ export const studies: Record<string, Study> = {
       { time: "0.04%", event: "英伟达上市时市值相对Anthropic预期估值" },
       { time: "约11倍", event: "Anthropic预计交易的明年营收倍数" },
     ],
-    terms: ["anthropic", "ipo", "amazon", "spacex", "open-weight-model"],
+    terms: ["anthropic", "ipo", "amazon", "spacex", "open-weight-model", "ai-data-center", "openai", "tesla", "nvidia"],
     questions: [
       "投资者通过哪两家公司已间接持有Anthropic？约占多少权益？",
       "评论认为Anthropic面临哪些竞争和监管逆风？其估值倍数是多少？",
@@ -521,7 +521,7 @@ export const studies: Record<string, Study> = {
       { time: "约2.63亿美元", event: "上季末投资组合规模" },
       { time: "2007年", event: "陈与特里·张共同创办Tairen Capital" },
     ],
-    terms: ["nvidia", "microsoft", "amazon"],
+    terms: ["nvidia", "microsoft", "amazon", "ai-data-center"],
     questions: [
       "Anther退出了哪些人工智能相关仓位？",
       "13F文件有哪些披露局限？Anther上季末组合以什么为主？",
@@ -541,7 +541,7 @@ export const studies: Record<string, Study> = {
       { time: "约200艘至3000艘以上", event: "影子船队自2022年的规模变化" },
       { time: "11月19日", event: "特朗普、普京和习近平在深圳举行三方会晤" },
     ],
-    terms: ["shahed", "houthi"],
+    terms: ["shahed", "houthi", "hormuz"],
     questions: [
       "杰兰-4无人机的部件分别来自哪里？在哪里制造？",
       "俄中贸易结算和石油贸易如何支撑这个轴心？",
@@ -560,7 +560,7 @@ export const studies: Record<string, Study> = {
       { time: "n-2", event: "只允许至少落后两代的芯片进入中国" },
       { time: "十年以上", event: "中国距离商用可行EUV设备" },
     ],
-    terms: ["nvidia", "ai-data-center", "chip-export-controls", "superintelligence", "bessent"],
+    terms: ["nvidia", "ai-data-center", "chip-export-controls", "superintelligence", "bessent", "recursive-self-improvement"],
     questions: [
       "进步研究所怎么估算远程访问与走私的影响？",
       "社论提出了哪些具体管控建议？",
@@ -635,7 +635,7 @@ export const studies: Record<string, Study> = {
       { time: "7000亿美元", event: "油气出口国今年比十年均值多出的收入" },
       { time: "约90吉瓦", event: "在建新增核电产能，为35年来最高" },
     ],
-    terms: ["iran-war", "hormuz", "gigawatt", "smr"],
+    terms: ["iran-war", "hormuz", "gigawatt", "smr", "energy-storage"],
     questions: [
       "国际能源署两端情景下的石油需求分别如何变化？",
       "报告对煤炭和核能的判断是什么？",
@@ -644,7 +644,7 @@ export const studies: Record<string, Study> = {
   19: {
     background: [
       "端传媒报道，[[anthropic|Anthropic]]今年6月秘密递表，11月10日揭晓发行价区间，对应估值约1.26万亿至1.4万亿美元，按上限最多募资约644亿美元。公司2021年由达里奥·阿莫代伊和丹妮拉·阿莫代伊离开[[openai|OpenAI]]后创办，2025年初推出Claude Code后收入几乎每年翻十倍；今年前九个月经营现金流66亿美元，净收入留存率约900%。它已签下近9000亿美元算力和基础设施合同，三季度每挣100美元约有58美元花在算力上。",
-      "Alphabet第三季自由现金流为负91亿美元，与亚马逊、微软和Meta今年资本开支合计超过7000亿美元；[[oracle|甲骨文]]借款超过1250亿美元，信用评级被降至BBB-；Meta的Hyperion数据中心与[[blue-owl|Blue Owl]]合伙成立新公司发债约270亿美元。国际货币基金组织统计，14笔人工智能交易注入约3000亿美元股权和6500亿美元债务，换来约1.4万亿美元未来收入承诺。今年7月[[moonshot|月之暗面]]推出Kimi K3这一[[open-weight-model|开放权重模型]]；OpenRouter上中国模型调用量已连续24周超过美国模型，但中信里昂统计的花费中Anthropic和OpenAI各占四分之一以上。",
+      "Alphabet第三季自由现金流为负91亿美元，与[[amazon|亚马逊]]、[[microsoft|微软]]和Meta今年资本开支合计超过7000亿美元；[[oracle|甲骨文]]借款超过1250亿美元，信用评级被降至BBB-；Meta的Hyperion[[ai-data-center|数据中心]]与[[blue-owl|Blue Owl]]合伙成立新公司发债约270亿美元。国际货币基金组织统计，14笔人工智能交易注入约3000亿美元股权和6500亿美元债务，换来约1.4万亿美元未来收入承诺。今年7月[[moonshot|月之暗面]]推出Kimi K3这一[[open-weight-model|开放权重模型]]；OpenRouter上中国模型调用量已连续24周超过美国模型，但中信里昂统计的花费中Anthropic和OpenAI各占四分之一以上。",
     ],
     timeline: [
       { time: "11月10日", event: "Anthropic揭晓发行价区间" },
@@ -655,7 +655,7 @@ export const studies: Record<string, Study> = {
       { time: "约3.7万亿美元", event: "让2032年建成的数据中心获得10%回报所需的年行业收入" },
       { time: "11月19日", event: "Anthropic挂牌" },
     ],
-    terms: ["anthropic", "openai", "oracle", "blue-owl", "moonshot", "open-weight-model"],
+    terms: ["anthropic", "openai", "oracle", "blue-owl", "moonshot", "open-weight-model", "chip-export-controls", "ai-data-center", "zhipu", "frontier-model", "spacex", "ai-bubble", "tencent", "microsoft", "nscale", "amazon", "nvidia", "spacexai", "lambda"],
     questions: [
       "端传媒提出的四个问题是什么？",
       "Anthropic的算力合同规模和三季度算力成本占比是多少？",
@@ -712,7 +712,7 @@ export const studies: Record<string, Study> = {
       { time: "约300枚", event: "触发许可要求的算力门槛" },
       { time: "4.8亿美元", event: "贷款机构讨论放弃的Aolani融资" },
     ],
-    terms: ["moonshot", "nvidia", "chip-export-controls", "ai-data-center"],
+    terms: ["moonshot", "nvidia", "chip-export-controls", "ai-data-center", "frontier-model"],
     questions: [
       "月之暗面为何取消印尼交易？预付款比例有何异常？",
       "新规对东南亚数据中心和芯片出口提出了哪些要求？",
@@ -721,7 +721,7 @@ export const studies: Record<string, Study> = {
   23: {
     background: [
       "《信息报》报道，据三名知情人士，主管工业与安全局的杰弗里·凯斯勒近几个月施压加快批准[[nvidia|英伟达]][[h200|H200]]对华销售，部分情况下还指示在其他部门提出异议时批准出口。2025年12月特朗普批准H200对华销售，英伟达同意将对华销售额的25%上缴美国政府。按照[[chip-export-controls|出口规则]]，每笔对华H200出口须由商务部、国务院、能源部和国防部核准，跨部门审查机制源自克林顿1995年签署的行政命令。",
-      "获许可方包括与Range Intelligent Computing有关联、2026年6月后所有权转给西藏政府控制公司的浙江Yindun云科技，以及在由与中国海军有关联公司建造的上海海底数据中心内运营的LinkWise；该数据中心开发商最大股东海兰信2022年被列入[[entity-list|美国贸易黑名单]]。克雷斯称英伟达已停止向中国出货H200等芯片；第三财季对华获许可Hopper系列产品销售24亿美元，仅占1158亿美元营收的2%。",
+      "获许可方包括与Range Intelligent Computing有关联、2026年6月后所有权转给西藏政府控制公司的浙江Yindun云科技，以及在由与中国海军有关联公司建造的上海海底[[ai-data-center|数据中心]]内运营的LinkWise；该数据中心开发商最大股东海兰信2022年被列入[[entity-list|美国贸易黑名单]]。克雷斯称英伟达已停止向中国出货H200等芯片；第三财季对华获许可Hopper系列产品销售24亿美元，仅占1158亿美元营收的2%。",
     ],
     timeline: [
       { time: "1995年", event: "克林顿签署确立跨部门出口审查的行政命令" },
@@ -731,7 +731,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年6月", event: "Yindun所有权转给西藏政府控制的公司" },
       { time: "24亿美元、2%", event: "第三财季对华获许可Hopper产品销售及营收占比" },
     ],
-    terms: ["nvidia", "h200", "chip-export-controls", "entity-list"],
+    terms: ["nvidia", "h200", "chip-export-controls", "entity-list", "ai-data-center"],
     questions: [
       "凯斯勒如何干预H200许可审批？对华H200出口通常须哪些部门核准？",
       "哪两家获许可公司引发担忧？各自有何关联？",
@@ -750,7 +750,7 @@ export const studies: Record<string, Study> = {
       { time: "去年9月", event: "Anthropic切断通过海外子公司访问的中国客户" },
       { time: "不到1.5%", event: "2024年微软对华销售占营收比重" },
     ],
-    terms: ["microsoft", "openai", "anthropic", "distillation"],
+    terms: ["microsoft", "openai", "anthropic", "distillation", "ai-data-center", "nvidia"],
     questions: [
       "字节跳动拟与微软达成什么交易？OpenAI为何不满？",
       "微软调查是否发现字节跳动蒸馏？微软与OpenAI在协议上有何摩擦？",

@@ -341,7 +341,7 @@ export const studies: Record<string, Study> = {
   },
   "3": {
     background: [
-      "国庆长假期间，多种期限[[us-treasuries|美债]]被大面积抛售，收益率节节攀升，法国主权债和日本债市也有类似情形。文中比较的日均交易额是：美债约1.2万亿美元，美股约1万亿美元。作者认为供给面变化并不大，AI相关债券相对国债规模仍小；真正的变化是机构不再相信未来仍是低通胀，即便美伊战争结束、霍尔木兹海峡重开，通胀也不太可能回到2%以下。",
+      "国庆长假期间，多种期限[[us-treasuries|美债]]被大面积抛售，收益率节节攀升，法国主权债和日本债市也有类似情形。文中比较的日均交易额是：美债约1.2万亿美元，美股约1万亿美元。作者认为供给面变化并不大，AI相关债券相对国债规模仍小；真正的变化是机构不再相信未来仍是低通胀，即便美伊战争结束、[[hormuz|霍尔木兹海峡]]重开，通胀也不太可能回到2%以下。",
       "美联储目标是2%，已连续第五年超标；2026年8月[[pce|PCE]]为3.4%。特朗普指定[[kevin-warsh|凯文·沃什]]出任主席，沃什领导下的美联储却在加息，特朗普亦未大发雷霆。作者用1980年代沃尔克紧缩作对照：[[fed-funds-rate|联邦基金利率]]1981年6月均值达19.1%。若共和党赢中期选举并向约2.7亿名成年美国人每人发放5000美元，合计约1.35万亿美元。[[france-oats|法国]]赤字高企，明年总统大选各派或再向选民许诺。另一条被作者单独写出的通胀来源，是与中国生产链脱钩：中国年贸易顺差约1.2万亿美元。",
     ],
     timeline: [
@@ -350,7 +350,7 @@ export const studies: Record<string, Study> = {
       { time: "1981年6月", event: "联邦基金利率月均值达19.1%，被用来对照反通胀信誉如何重建" },
       { time: "文中的假设", event: "向约2.7亿名成年人每人发5000美元，合计约1.35万亿美元" },
     ],
-    terms: ["us-treasuries", "pce", "kevin-warsh", "fed-funds-rate", "france-oats"],
+    terms: ["us-treasuries", "pce", "kevin-warsh", "fed-funds-rate", "france-oats", "hormuz"],
     questions: [
       "美债和美股的日均交易额，文中分别写成大约多少？2026年8月PCE是多少，美联储目标是多少？",
       "沃尔克时期被引用的联邦基金利率月均值是多少、在哪一年的哪个月？文中那笔向成年人发现金的合计规模大约是多少万亿美元？",
@@ -418,7 +418,7 @@ export const studies: Record<string, Study> = {
       { time: "3月下旬 / 5月", event: "Anthropic先谈租用马斯克的算力，后宣布与SpaceX的超300兆瓦协议" },
       { time: "7月", event: "Y Combinator的孵化项目专用算力集群投用" },
     ],
-    terms: ["openai", "h100", "anthropic", "spacex", "deepmind", "aws", "ai-data-center"],
+    terms: ["openai", "h100", "anthropic", "spacex", "deepmind", "aws", "ai-data-center", "nvidia"],
     questions: [
       "H100一年期小时费过去一年涨了多少？Alphabet今年资本支出最高被写成多少？Anthropic与SpaceX那笔安排最高大约多少亿美元？",
       "云商要求的预付款比例高达多少？Y Combinator没能签下的是多少块GPU、为期多久的合同？",
@@ -444,7 +444,7 @@ export const studies: Record<string, Study> = {
   "9": {
     background: [
       "Meta上月推出[[muse|Muse]]之后，Booking Holdings、Expedia与Airbnb股价都大幅下跌。[[ai-agent|AI智能体]]已经能在巴黎找到最便宜的酒店，却未必能定位只在Airbnb上线的卡茨基尔木屋。Booking与Expedia主要销售旅客也能直订或在竞品站预订的酒店，还靠赞助房源导流；富国银行估计，赞助业务约占Expedia明年营收8%，利润占比更高。Airbnb逾半数房源只在其平台供应，逾90%流量直接来自App或官网。伯恩斯坦的理查德·克拉克指出，90%房客会就到达时间、钥匙或地方税联系房东。",
-      "Expedia迅速签约成为Muse合作伙伴。Airbnb没有跟进。首席执行官布莱恩·切斯基称，聊天机器人迄今把客流送向官网。股价约25–30倍前瞻市盈率。8月上调全年营收增速指引后股价大涨，富国银行归因于改组管理层之后的产品改进：先订后付、加入酒店、首页与App改版。作者认为这些增长驱动正把Airbnb推向Booking和Expedia那一类业务。公司计划明年推出自有智能体。平台抽成率约13%。桌面到移动的迁移曾让Alphabet和亚马逊的投资者不安，二者后来成为主要受益者。作者建议把酒店住宿积分试验升格为战略优先，给房客一个留在本平台预订的理由。",
+      "Expedia迅速签约成为Muse合作伙伴。Airbnb没有跟进。首席执行官布莱恩·切斯基称，聊天机器人迄今把客流送向官网。股价约25–30倍前瞻市盈率。8月上调全年营收增速指引后股价大涨，富国银行归因于改组管理层之后的产品改进：先订后付、加入酒店、首页与App改版。作者认为这些增长驱动正把Airbnb推向Booking和Expedia那一类业务。公司计划明年推出自有智能体。平台抽成率约13%。桌面到移动的迁移曾让Alphabet和[[amazon|亚马逊]]的投资者不安，二者后来成为主要受益者。作者建议把酒店住宿积分试验升格为战略优先，给房客一个留在本平台预订的理由。",
     ],
     timeline: [
       { time: "上月", event: "Meta推出Muse，三家旅游股大幅下跌" },
@@ -452,7 +452,7 @@ export const studies: Record<string, Study> = {
       { time: "应对分歧", event: "Expedia签约成为Muse合作伙伴，Airbnb未跟进" },
       { time: "明年", event: "Airbnb计划推出自有AI智能体" },
     ],
-    terms: ["muse", "ai-agent"],
+    terms: ["muse", "ai-agent", "amazon"],
     questions: [
       "富国银行估计赞助业务约占Expedia明年营收的多少？Airbnb有多少比例的房源只在自己平台上，多少比例的流量直接来自App或官网？",
       "克拉克所说会联系房东的房客大约是多少？文中写的抽成率大约是多少？前瞻市盈率大约在什么区间？",
@@ -461,7 +461,7 @@ export const studies: Record<string, Study> = {
   "10": {
     background: [
       "数据中心开发商开始宣传能大幅削减干旱地区服务器冷却用水的技术，但这些努力没有碰到AI扩张消耗的绝大部分水。密歇根大学近期论文估计，该州规划的三座大型AI[[ai-data-center|数据中心]]，场外用水将使年总耗水增加140亿加仑。任少磊指出，间接用水常显著高于直接用水，却少得多被关注。Meta是少数公开披露间接用水的开发商：2024年公司消耗约210亿加仑水，约96%为间接用水，较2021年激增近120%；其余4%主要用于现场。",
-      "计算密集的AI数据中心耗电可达传统设施约10倍。Data Center Watch称，4–6月至少45个、总价值近680亿美元的项目被叫停或推迟。美国数据中间接用水的年估计，从劳伦斯伯克利国家实验室2024年研究的2110亿加仑，到Ceres近期分析的高达4万亿加仑，大约相当于200万至近3700万户家庭一年的用水。[[aws|亚马逊云科技]]称自2021年数据中心用水效率提升52%，并说需要行业对齐测算标准。亚利桑那8月被削减27%供水配额。彭博情报称，在建AI项目或使凤凰城一带现场年用水升至50亿加仑，约占当前年供水4.5%；希肯博顿等人的研究则显示，当地风冷机组的间接用水可超水冷机组2.5倍以上。微软称自2000年代初已将每千瓦时现场用水降90%，液冷设计预期每座设施年省约3300万加仑，但未提供间接用水数据。",
+      "计算密集的AI数据中心耗电可达传统设施约10倍。Data Center Watch称，4–6月至少45个、总价值近680亿美元的项目被叫停或推迟。美国数据中间接用水的年估计，从劳伦斯伯克利国家实验室2024年研究的2110亿加仑，到Ceres近期分析的高达4万亿加仑，大约相当于200万至近3700万户家庭一年的用水。[[aws|亚马逊云科技]]称自2021年数据中心用水效率提升52%，并说需要行业对齐测算标准。亚利桑那8月被削减27%供水配额。彭博情报称，在建AI项目或使凤凰城一带现场年用水升至50亿加仑，约占当前年供水4.5%；希肯博顿等人的研究则显示，当地风冷机组的间接用水可超水冷机组2.5倍以上。[[microsoft|微软]]称自2000年代初已将每千瓦时现场用水降90%，液冷设计预期每座设施年省约3300万加仑，但未提供间接用水数据。",
     ],
     timeline: [
       { time: "2021年对照", event: "Meta间接用水自此激增近120%；亚马逊称用水效率提升52%" },
@@ -469,7 +469,7 @@ export const studies: Record<string, Study> = {
       { time: "4–6月", event: "至少45个、近680亿美元的数据中心项目被叫停或推迟" },
       { time: "8月", event: "联邦政府宣布削减亚利桑那27%供水配额" },
     ],
-    terms: ["ai-data-center", "aws"],
+    terms: ["ai-data-center", "aws", "microsoft", "amazon"],
     questions: [
       "密歇根大学估计三座规划中的数据中心会通过场外用水增加多少加仑？Meta 2024年耗水大约多少，其中间接用水占多少？",
       "间接用水的两头估计分别是多少加仑？凤凰城一带在建项目的现场年用水被写成多少，约占当前供水多少？风冷相对水冷的间接用水可以高出多少倍？",
@@ -477,7 +477,7 @@ export const studies: Record<string, Study> = {
   },
   "11": {
     background: [
-      "Robinhood上周宣布扩大其[[ai-agent|智能体]]交易工具的开放范围。首席执行官弗拉德·特内夫称，要让平台成为“全球最佳主动交易场所”，把对冲基金、大银行和量化公司才有的工具交给散户。公司更希望客户使用它可以7×24小时自动交易、并且覆盖另类资产的代理。文中列出的风险包括：[[hallucination|幻觉]]数据导致坏交易、失控破产，以及同一技术和同一数据加剧羊群效应。2010年高频交易算法引发的闪崩被当作警示。默认设置需要人工批准每笔交易，但追求速度的客户可以关闭，特内夫预计许多人会关掉。",
+      "Robinhood上周宣布扩大其[[ai-agent|智能体]]交易工具的开放范围。首席执行官弗拉德·特内夫称，要让平台成为“全球最佳主动交易场所”，把对冲基金、大银行和量化公司才有的工具交给散户。公司更希望客户使用它可以7×24小时自动交易、并且覆盖另类资产的代理。文中列出的风险包括：[[hallucination|幻觉]]数据导致坏交易、失控破产，以及同一技术和同一数据加剧[[fx-herding|羊群效应]]。2010年高频交易算法引发的闪崩被当作警示。默认设置需要人工批准每笔交易，但追求速度的客户可以关闭，特内夫预计许多人会关掉。",
       "作者认为，即便机器人本身好用，也多半不能让散户赚到更多钱。主动交易是零和博弈，多数人依赖很快会被定价的公开信息；可被利用的错价往往很小，要赚大钱需要大量杠杆，而这正是机构在资金和信贷上的优势。迄今AI并未证明优于平均交易者。若定价变得更快、市场更有效，受益的是流动性和经济，不是散户钱包。高频交易曾经使部分传统主动管理人更难赚钱，同时降低点差。作者留给散户的两条路是：在零和博弈里冒险亏损，或买入指数基金。",
     ],
     timeline: [
@@ -485,7 +485,7 @@ export const studies: Record<string, Study> = {
       { time: "上周", event: "Robinhood扩大AI交易工具的开放范围" },
       { time: "默认设置", event: "每笔交易需人工批准，客户可以关闭" },
     ],
-    terms: ["ai-agent", "hallucination"],
+    terms: ["ai-agent", "hallucination", "fx-herding"],
     questions: [
       "特内夫要把平台做成什么？公司希望客户使用的代理，被写成可以怎样交易？",
       "默认的人工批准能不能关掉？作者认为可被利用的错价往往怎么样，赚大钱还需要什么？",
@@ -502,7 +502,7 @@ export const studies: Record<string, Study> = {
       { time: "过去一周 / 近几日", event: "日活超200万且日均增约4%；下载趋于平台期" },
       { time: "上周 / 周四", event: "OpenAI公布Dots；谷歌推出面向工作的智能体" },
     ],
-    terms: ["muse", "gemini", "ai-agent", "openai", "spacexai", "amazon"],
+    terms: ["muse", "gemini", "ai-agent", "openai", "spacexai", "amazon", "tipping-point"],
     questions: [
       "Sensor Tower的下载量、日活和过去一周的日均增速分别是多少？Human Security所说的请求份额、相对ChatGPT的倍数、以及更高的结账概率分别是多少？",
       "花旗对2030年交易抽成和订阅算力的估计分别是多少亿美元？Meta单季广告收入大约多少，同比增多少？Dots的月费是多少？",
@@ -615,7 +615,7 @@ export const studies: Record<string, Study> = {
   },
   "19": {
     background: [
-      "微软与领英2024年报告称，全球75%知识型员工在工作中使用AI，其中78%是在公司不知情下私用。2025年HR Dive与Cox Business的调研称，近半数Z世代与千禧一代害怕承认用AI，会故意在成果里加入人为痕迹。波士顿咨询的阿比舍克·古普塔2023年把未经组织明确批准或监督、由员工内部使用或开发的AI，定义为“影子AI”。端传媒写了三位化名受访者：北京漫画家小简、香港博士生兼助教Wheat、上海香精香料公司销售D.Y.。",
+      "[[microsoft|微软]]与领英2024年报告称，全球75%知识型员工在工作中使用AI，其中78%是在公司不知情下私用。2025年HR Dive与Cox Business的调研称，近半数Z世代与千禧一代害怕承认用AI，会故意在成果里加入人为痕迹。波士顿咨询的阿比舍克·古普塔2023年把未经组织明确批准或监督、由员工内部使用或开发的AI，定义为“影子AI”。端传媒写了三位化名受访者：北京漫画家小简、香港博士生兼助教Wheat、上海香精香料公司销售D.Y.。",
       "小简用Gemini查资料、写脚本，周五交的画稿周二就能完成，再花一晚去掉“AI味”。Wheat用GPT-5.5梳文献、解读SPSS，再亲手砍掉重复段落和模型偏爱的词，却不按学校要求声明AI参与。D.Y.在私人电脑上部署本地模型，用Claude写污水处理小程序和库存系统——这正是不太写代码的人让模型直接产出程序的[[vibe-coding|氛围编程]]。2026年《Behavioral Sciences》对600多名员工的调查把少报或谎称“AI帮了点小忙”叫做“AI披露沉默”。MIT 2023年实验显示，ChatGPT使白领任务时间平均缩短40%、质量提升18%，对新手跨界者提升最高达34%。小简认为，等AI像水电一样普及、而且老板不再因提效就加码时，“影子”才会消失；在那之前，人留下的是判断，也就是[[humans-upstream|让人类留在上游]]。她要抹掉的那层整齐文风，则是[[homogenization|同质化]]被读者叫作“AI味”的那一面。",
     ],
     timeline: [
@@ -624,7 +624,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年", event: "调研称近半数Z世代与千禧一代害怕承认使用AI" },
       { time: "2026年", event: "《Behavioral Sciences》调查600多名员工后提出“AI披露沉默”" },
     ],
-    terms: ["vibe-coding", "humans-upstream", "homogenization"],
+    terms: ["vibe-coding", "humans-upstream", "homogenization", "microsoft"],
     questions: [
       "微软与领英报告里的两个百分比分别是多少？MIT实验里，时间、质量和新手提升分别是多少？",
       "小简平时周五交的稿，用AI之后提前到哪一天完成？《Behavioral Sciences》的调查大约覆盖多少名员工？",
@@ -659,7 +659,7 @@ export const studies: Record<string, Study> = {
       { time: "10月2日 / 10月5日", event: "“玛丽卡门法案”未过；桑切斯宣布解散议会" },
       { time: "11月29日", event: "提前大选" },
     ],
-    terms: ["rent-burden", "institutional-landlord"],
+    terms: ["rent-burden", "institutional-landlord", "vat"],
     questions: [
       "玛丽卡门的年龄、在该住所居住的年数，以及拟调整前后的月租分别是多少？她哪一天被驱逐、哪一天逝世？",
       "租金超过收入三成的租客和Z世代分别占多少？黑石大约持有多少套，公屋大约多少套、占家庭多少？2025年驱逐多少宗？",
@@ -678,7 +678,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年", event: "Cognition收购Windsurf时，他推动另寻第二法律意见" },
       { time: "上周", event: "Cognition与Factory因挖角Chris Degnan起纠纷，利益冲突被提出" },
     ],
-    terms: ["coding-agent", "nvidia"],
+    terms: ["coding-agent", "nvidia", "ai-agent", "tesla"],
     questions: [
       "Ramp和Cognition的近期估值大约各是多少？Frankel今年多大？",
       "Juul带给他的分红大约多少？Better.com的估值从大约多少掉到不足多少？41名奥赛选手里，超过多少比例和他所投公司有关？",
@@ -704,8 +704,8 @@ export const studies: Record<string, Study> = {
   },
   "24": {
     background: [
-      "约一周前，[[nvidia|英伟达]]首席执行官黄仁勋之女Madison Huang在夏威夷完婚，新郎是她约两年半前帮忙招进公司的前职业滑雪选手Nico Caprez。两人都是35岁。Caprez管理公司与[[neocloud|年轻云服务商]]及数据中心企业的数十亿美元关系，提供融资协助和销售线索。8月，他与华尔街及包括Blackstone在内的私募合作，宣布计划向投资者募集5000亿美元，为数据中心采购英伟达芯片融资。6月，英伟达为澳大利亚云商Firmus提供信贷，使其得以贷款采购约17万颗[[grace-blackwell|Grace Blackwell]]与[[vera-rubin|Vera Rubin]]芯片，成本或超150亿美元；英伟达从明年初起分得芯片出租的未来云收入。",
-      "Caprez 2013年从滑雪退役，后在波士顿咨询、伦敦商学院和苏黎世PSquared工作。PSquared据报管理约7.5亿美元。2024年初他以企业发展经理身份加入英伟达。Blackstone的Jas Khaira回忆，当时讨论的是如何扩展此前与[[coreweave|CoreWeave]]以GPU为抵押的23亿美元贷款，Caprez随后帮助促成75亿美元额度。今年1月，入职不到两年的他从总监直升全球AI基础设施增长副总裁，跳过高级总监，向Nick Parker汇报。3月，Madison升任物理AI产品营销高级总监。一位员工称，neocloud有朝一日或贡献英伟达营收的一半，目前估计仍只是低双位数百分点。Nebius拒绝了以信贷担保换收入分成的方案。黄仁勋还关注公司债务信用违约互换利差近两月大致翻倍。婚礼恰逢9月24–25日的季度假期，Caprez 9月28日周一似已复岗。",
+      "约一周前，[[nvidia|英伟达]]首席执行官黄仁勋之女Madison Huang在夏威夷完婚，新郎是她约两年半前帮忙招进公司的前职业滑雪选手Nico Caprez。两人都是35岁。Caprez管理公司与[[neocloud|年轻云服务商]]及[[ai-data-center|数据中心]]企业的数十亿美元关系，提供融资协助和销售线索。8月，他与华尔街及包括Blackstone在内的私募合作，宣布计划向投资者募集5000亿美元，为数据中心采购英伟达芯片融资。6月，英伟达为澳大利亚云商Firmus提供信贷，使其得以贷款采购约17万颗[[grace-blackwell|Grace Blackwell]]与[[vera-rubin|Vera Rubin]]芯片，成本或超150亿美元；英伟达从明年初起分得芯片出租的未来云收入。",
+      "Caprez 2013年从滑雪退役，后在波士顿咨询、伦敦商学院和苏黎世PSquared工作。PSquared据报管理约7.5亿美元。2024年初他以企业发展经理身份加入英伟达。Blackstone的Jas Khaira回忆，当时讨论的是如何扩展此前与[[coreweave|CoreWeave]]以GPU为抵押的23亿美元贷款，Caprez随后帮助促成75亿美元额度。今年1月，入职不到两年的他从总监直升全球AI基础设施增长副总裁，跳过高级总监，向Nick Parker汇报。3月，Madison升任[[embodied-ai|物理AI]]产品营销高级总监。一位员工称，neocloud有朝一日或贡献英伟达营收的一半，目前估计仍只是低双位数百分点。Nebius拒绝了以信贷担保换收入分成的方案。黄仁勋还关注公司债务信用违约互换利差近两月大致翻倍。婚礼恰逢9月24–25日的季度假期，Caprez 9月28日周一似已复岗。",
     ],
     timeline: [
       { time: "2013年", event: "Caprez从职业滑雪退役" },
@@ -715,7 +715,7 @@ export const studies: Record<string, Study> = {
       { time: "6月 / 8月", event: "Firmus信贷支持；宣布计划募集5000亿美元为芯片采购融资" },
       { time: "9月24–25日 / 9月28日", event: "夏威夷婚礼恰逢季度假期；周一似已复岗" },
     ],
-    terms: ["nvidia", "neocloud", "grace-blackwell", "vera-rubin", "coreweave"],
+    terms: ["nvidia", "neocloud", "grace-blackwell", "vera-rubin", "coreweave", "ai-data-center", "embodied-ai", "amazon"],
     questions: [
       "Caprez和Madison的年龄是多少？8月宣布计划募集多少美元？Firmus那批芯片大约多少颗、成本或超多少？",
       "CoreWeave那笔安排从多少亿美元扩大到多少？neocloud目前占营收的估计是多少，有人认为有朝一日或到多少？信用违约互换利差近两月大约怎样变化？",

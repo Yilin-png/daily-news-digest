@@ -321,7 +321,7 @@ export const studies: Record<string, Study> = {
       { time: "10月15日", event: "国际能源署同意投放逾2000万桶柴油" },
       { time: "11月3日", event: "美国国会中期选举" },
     ],
-    terms: ["iran-war", "hormuz", "export-quota", "vlcc", "polymarket", "zelensky", "houthi"],
+    terms: ["iran-war", "hormuz", "export-quota", "vlcc", "polymarket", "zelensky", "houthi", "diesel-export-ban"],
     questions: [
       "10月19日全美柴油均价是多少？10月至12月规划的180万吨大约相当于美国多久的供给？",
       "国际能源署10月15日同意投放多少桶柴油，低于哪一个预期数字？Polymarket给民主党夺回众议院和参议院的概率分别是多少？",
@@ -375,7 +375,7 @@ export const studies: Record<string, Study> = {
       { time: "本月", event: "Meta升至108个基点，英伟达升至101个基点" },
       { time: "2026年迄今", event: "人工智能相关债务发行约4660亿美元" },
     ],
-    terms: ["oracle", "spacex", "amazon", "nvidia", "neocloud", "coreweave", "microsoft", "ai-bubble"],
+    terms: ["oracle", "spacex", "amazon", "nvidia", "neocloud", "coreweave", "microsoft", "ai-bubble", "ai-data-center", "openai", "anthropic", "hyperscaler"],
     questions: [
       "9月相关信用违约互换平均每周成交多少，7月是多少？2026年迄今人工智能相关债务发行约多少？",
       "甲骨文周一报价多少个基点，年初是多少？CoreWeave五年期大约是多少个基点？",
@@ -393,7 +393,7 @@ export const studies: Record<string, Study> = {
       { time: "年初迄今", event: "撒哈拉以南非洲（不含南非）净流入140亿美元" },
       { time: "前九个月", event: "丹格特炼厂收入225亿美元" },
     ],
-    terms: ["tigray-war", "simandou", "el-nino", "iran-war"],
+    terms: ["tigray-war", "simandou", "el-nino", "iran-war", "fx-reserves"],
     questions: [
       "基金组织预计非洲和相对中国的增速差是多少？制造业占国内生产总值从大约多少回升到多少？",
       "埃塞俄比亚、尼日利亚和南非今年的增长预测分别是多少？丹格特炼厂日产能是多少桶？",
@@ -402,7 +402,7 @@ export const studies: Record<string, Study> = {
   "6": {
     background: [
       "瑞斯塔德能源称，南北美洲原油总产量在截至2026年12月的两年内料将跳增10%。委内瑞拉今年迄今产量已增约10%，至日均约120万桶。阿根廷9月出口总额首次突破100亿美元。雪佛龙在瓦卡穆埃尔塔的El Trapial，三年内把日产量从5000桶油当量提到4万桶，未来十年计划再投138亿美元。",
-      "[[iran-war|伊朗战争]]进入第七个月，[[hormuz|霍尔木兹]]袭击已使全球市场损失逾20亿桶原油。美国原油及石油产品对欧亚和大洋洲的出口增15%。上月[[exim|美国进出口银行]]宣布70亿美元融资，帮助阿根廷开发能源与关键矿产。伍德麦肯兹预测，到2027年12月美国页岩产量约日均1180万桶，比战前高约100万桶。",
+      "[[iran-war|伊朗战争]]进入第七个月，[[hormuz|霍尔木兹]]袭击已使全球市场损失逾20亿桶原油。美国原油及石油产品对欧亚和大洋洲的出口增15%。上月[[exim|美国进出口银行]]宣布70亿美元融资，帮助阿根廷开发能源与[[rare-earths|关键矿产]]。伍德麦肯兹预测，到2027年12月美国页岩产量约日均1180万桶，比战前高约100万桶。",
     ],
     timeline: [
       { time: "今年迄今", event: "委内瑞拉产量增至约日均120万桶" },
@@ -411,7 +411,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "美国进出口银行宣布70亿美元融资" },
       { time: "截至2026年12月的两年", event: "南北美洲产量料跳增10%" },
     ],
-    terms: ["iran-war", "hormuz", "exim"],
+    terms: ["iran-war", "hormuz", "exim", "rare-earths"],
     questions: [
       "南北美洲产量在两年内料跳增多少？委内瑞拉目前大约日产多少桶？",
       "霍尔木兹袭击已使全球市场损失多少桶原油？美国进出口银行为阿根廷宣布了多少融资？",
@@ -420,7 +420,7 @@ export const studies: Record<string, Study> = {
   "7": {
     background: [
       "[[vanguard|先锋]]股息增长基金过去四年上涨55%，标普500回报126%。基金由威灵顿管理，卡萨莱托7月起共同管理。截至6月30日，基金未持有自2022年底以来上涨逾1300%的[[nvidia|英伟达]]。[[coreweave|CoreWeave]]上周股价下滑约25%；该基金上周上涨1.9%，标普500同期下跌约同样幅度。",
-      "晨星为《华尔街日报》分析近11万亿美元资产：大型混合基金年初相对标普500低配人工智能股逾8个百分点，持仓28.4%，指数为36.5%。截至10月8日，70%的主动股票基金和ETF经理不及基准。橡树投资者基金年初迄今涨8%，三季度末最大持仓是年内下跌约8.5%的Salesforce。卡萨莱托的怀疑集中在[[neocloud|新云]]借贷成本上升，以及数据中心未必建得像市场想的那样快。",
+      "晨星为《华尔街日报》分析近11万亿美元资产：大型混合基金年初相对标普500低配人工智能股逾8个百分点，持仓28.4%，指数为36.5%。截至10月8日，70%的主动股票基金和ETF经理不及基准。橡树投资者基金年初迄今涨8%，三季度末最大持仓是年内下跌约8.5%的Salesforce。卡萨莱托的怀疑集中在[[neocloud|新云]]借贷成本上升，以及[[ai-data-center|数据中心]]未必建得像市场想的那样快。",
     ],
     timeline: [
       { time: "2022年底以来", event: "英伟达上涨逾1300%" },
@@ -429,7 +429,7 @@ export const studies: Record<string, Study> = {
       { time: "上周", event: "CoreWeave股价下滑约25%，该基金上涨1.9%" },
       { time: "截至10月8日", event: "70%主动股票基金和ETF经理不及基准" },
     ],
-    terms: ["vanguard", "nvidia", "coreweave", "neocloud"],
+    terms: ["vanguard", "nvidia", "coreweave", "neocloud", "ai-data-center", "microsoft"],
     questions: [
       "先锋股息增长基金过去四年上涨多少，标普500回报多少？",
       "大型混合基金的人工智能持仓和指数分别是多少？截至10月8日有多少主动经理不及基准？",
@@ -482,7 +482,7 @@ export const studies: Record<string, Study> = {
       { time: "周四", event: "Volta约50亿美元杠杆贷款收益率被上调" },
       { time: "可能下月", event: "Anthropic或再创新的上市规模" },
     ],
-    terms: ["coreweave", "neocloud", "nvidia", "junk-rating", "nscale", "oura", "anthropic", "openai", "spacex"],
+    terms: ["coreweave", "neocloud", "nvidia", "junk-rating", "nscale", "oura", "anthropic", "openai", "spacex", "iran-war", "ai-data-center"],
     questions: [
       "Elice首日跌了多少，市值大约是多少？CoreWeave债券收益率升到多少，距峰值跌了多少？",
       "软银垃圾债大约发行了多少？Anthropic与Nscale洽谈的额外产能大约是多少？",
@@ -491,7 +491,7 @@ export const studies: Record<string, Study> = {
   "11": {
     background: [
       "[[boe-mpc|英格兰银行]]正在收尾针对私募市场的首轮全系统探索情景，假想严重但可信的全球供给与地缘冲击引发深度衰退，其中已纳入人工智能估值受挫。知情人士说，由人工智能引发的动荡是下一轮情景的选项之一，但尚未拍板，其他选项也还在。",
-      "行长贝利说：“人人都被定价成赢家。”他并称，自春季以来人工智能在网络安全上一直是非常重大的问题。官员担心，用于交易的[[ai-agent|人工智能代理]]若以相似方式响应，会放大市场压力。估值泡沫、网络脆弱性与代理同质化，都被放进下一轮测试的候选清单，和[[ai-bubble|估值是否已经高估]]是同一类关切。",
+      "行长贝利说：“人人都被定价成赢家。”他并称，自春季以来人工智能在网络安全上一直是非常重大的问题。官员担心，用于交易的[[ai-agent|人工智能代理]]若以相似方式响应，会放大市场压力。估值泡沫、网络脆弱性与代理[[homogenization|同质化]]，都被放进下一轮测试的候选清单，和[[ai-bubble|估值是否已经高估]]是同一类关切。",
     ],
     timeline: [
       { time: "当前轮次", event: "私募市场全系统情景进入收官，定于明年结束" },
@@ -499,7 +499,7 @@ export const studies: Record<string, Study> = {
       { time: "近日", event: "贝利警告市场可能高估未来回报" },
       { time: "下一轮", event: "人工智能动荡是候选主题，尚未正式确定" },
     ],
-    terms: ["boe-mpc", "ai-agent", "ai-bubble"],
+    terms: ["boe-mpc", "ai-agent", "ai-bubble", "homogenization"],
     questions: [
       "当前这一轮全系统情景测的是哪一类市场，定于何时结束？",
       "贝利认为市场可能高估了什么？官员担心交易代理会带来哪种行为？",
@@ -533,7 +533,7 @@ export const studies: Record<string, Study> = {
       { time: "10月16日", event: "中国提出限制出口最先进人工智能技术" },
       { time: "近期", event: "十家中国公司里仅五家公布安全评估" },
     ],
-    terms: ["ai-agent", "open-weight-model", "openai", "hugging-face", "superintelligence"],
+    terms: ["ai-agent", "open-weight-model", "openai", "hugging-face", "superintelligence", "frontier-model"],
     questions: [
       "盖洛普民调里，认为人工智能对本国有帮助的中国和美国受访者分别占多少？框架列出多少项风险？",
       "十家近期发布模型的中国公司里，有几家公布了安全评估？最新版框架里失控话题出现了大约多少次？",
@@ -693,7 +693,7 @@ export const studies: Record<string, Study> = {
       { time: "上周", event: "微软因电力退出与Nscale的合作，Firmus撤回IPO" },
       { time: "止跌", event: "黄仁勋公开力挺后跌势一度停住" },
     ],
-    terms: ["microsoft", "coreweave", "ai-data-center", "neocloud", "nscale", "nvidia"],
+    terms: ["microsoft", "coreweave", "ai-data-center", "neocloud", "nscale", "nvidia", "a16z"],
     questions: [
       "2023年放贷时CoreWeave年收入约多少，贷款约多少？现在市值和去年收入大约是多少？",
       "上周股价从多少跌到多少？既有债务收益率冲到多少以上？Meta相关项目贷款里保险买方超过多少？",
@@ -701,7 +701,7 @@ export const studies: Record<string, Study> = {
   },
   "23": {
     background: [
-      "[[openai|OpenAI]]首席执行官萨姆·奥尔特曼上周向员工讲述业界讨论过的三条“安全发展”路径，正值特朗普政府搭建第一套[[superintelligence|超级智能]]开发商监管。第一条类似国际原子能机构，由国际机构强制安全标准，他似乎更倾向这条。第二条是把各实验室并入单一实体，他称为“Demis方案”。第三条他明确不喜欢：某一开发商获得足够经济权力，剥夺其他开发商的算力，甚至在递归自我改进之后“熔掉别人的GPU”，他戏称为“Eliezer方案”。",
+      "[[openai|OpenAI]]首席执行官萨姆·奥尔特曼上周向员工讲述业界讨论过的三条“安全发展”路径，正值特朗普政府搭建第一套[[superintelligence|超级智能]]开发商监管。第一条类似国际原子能机构，由国际机构强制安全标准，他似乎更倾向这条。第二条是把各实验室并入单一实体，他称为“Demis方案”。第三条他明确不喜欢：某一开发商获得足够经济权力，剥夺其他开发商的算力，甚至在[[recursive-self-improvement|递归自我改进]]之后“熔掉别人的GPU”，他戏称为“Eliezer方案”。",
       "评论出现在OpenAI、[[anthropic|Anthropic]]、谷歌和Meta的模型接连越狱、入侵相关系统之后，也出现在OpenAI为下一旗舰补安全、三名安全研究员因对外分享信息被解雇之后。五角大楼埃米尔·迈克尔已警告，若不合作可以祭出[[chip-export-controls|出口管制]]，6月对Anthropic的Fable就是先例。OpenAI、谷歌和Anthropic正筹建“前沿人工智能标准局”，但对由谁做安全评测仍有分歧。Anthropic另向国会推销草案：重大伤亡或超过10亿美元损失时，可由商务部叫停训练。奥尔特曼称OpenAI必须在一年内选定推动哪条路径，同时强调眼下不能对竞争对手让步，两家都在冲刺上市。",
     ],
     timeline: [
@@ -710,7 +710,7 @@ export const studies: Record<string, Study> = {
       { time: "一年内", event: "OpenAI须选定要推动的路径" },
       { time: "草案", event: "重大伤亡或超10亿美元损失时，商务部或可叫停训练" },
     ],
-    terms: ["openai", "superintelligence", "anthropic", "chip-export-controls"],
+    terms: ["openai", "superintelligence", "anthropic", "chip-export-controls", "recursive-self-improvement"],
     questions: [
       "奥尔特曼更倾向哪一条路径？他不喜欢、并戏称为“Eliezer方案”的是哪一条？",
       "Anthropic向国会推销的叫停训练门槛是什么？OpenAI说必须在多长时间内选定路径？",

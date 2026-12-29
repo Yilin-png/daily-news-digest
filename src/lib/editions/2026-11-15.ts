@@ -314,7 +314,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   1: {
     background: [
-      "财新报道，A股“人形机器人第一股”宇树科技8月19日上市当日从每股150.80元冲到1100元，市值从最高4449亿元最低下探至1634亿元，自10月中旬以来又波动回升至2815.1亿元上下，市销率仍达120倍。王兴兴11月4日称，2027年很大概率会成为机器人行业或机器人模型发展的临界点。至9月一级市场骤然变冷，宇树之后再无新人形机器人公司在A股和港股上市。IT桔子统计，6月总投资额高点达354.14亿元、交易72起；11月前十天仅16起、28.63亿元。",
+      "财新报道，A股“人形机器人第一股”宇树科技8月19日上市当日从每股150.80元冲到1100元，市值从最高4449亿元最低下探至1634亿元，自10月中旬以来又波动回升至2815.1亿元上下，市销率仍达120倍。王兴兴11月4日称，2027年很大概率会成为机器人行业或机器人模型发展的[[tipping-point|临界点]]。至9月一级市场骤然变冷，宇树之后再无新人形机器人公司在A股和港股上市。IT桔子统计，6月总投资额高点达354.14亿元、交易72起；11月前十天仅16起、28.63亿元。",
       "真机遥操费用约为每小时上百元，ego数据每小时最低仅需几元，真机更多用于[[post-training|后训练]]。光轮智能2026年3月完成10亿元人民币融资，成为估值10亿美元的“独角兽”。压力来自[[agi|通用人工智能]]大模型：9月3日[[openai|OpenAI]]发布[[gpt-6|GPT-6]] Astra，[[nvidia|英伟达]]10月14日的报告称，RoboLab-120上直接调用的成功率为66.3%，分步骤规划为74.8%，直接调用平均需要18.56秒。王兴兴10月22日展示用该模型操控机器人，宇树10月23日涨停。[[moonshot|月之暗面]]、[[zhipu|智谱]]等也在购买数据。夏天捧红的[[world-model|世界模型]]，数月后资本不再信奉，投资人想看的是实际落地。一名投资过宇树和[[deepseek-moment|DeepSeek]]的投资人从2026年下半年起对[[embodied-ai|具身智能]]投资趋于谨慎。[[tesla|特斯拉]]2022年9月发布Optimus，是这轮预期抬升的起点之一。智元演示里，被拆除关节后的[[ai-agent|智能体]]仍能完成拾取。王鹏伟认为，GPT-6等大模型参数规模巨大，难以在机器人身上的小芯片运行，也难以通过[[distillation|蒸馏]]有效缩小。",
     ],
     timeline: [
@@ -325,7 +325,7 @@ export const studies: Record<string, Study> = {
       { time: "16起、28.63亿元", event: "11月前十天的投资笔数和总额" },
       { time: "66.3%与74.8%", event: "RoboLab-120上直接调用Astra、以及分步骤规划的成功率" },
     ],
-    terms: ["embodied-ai", "world-model", "gpt-6", "openai", "nvidia", "agi", "post-training", "deepseek-moment", "moonshot", "zhipu", "ai-agent", "tesla", "distillation"],
+    terms: ["embodied-ai", "world-model", "gpt-6", "openai", "nvidia", "agi", "post-training", "deepseek-moment", "moonshot", "zhipu", "ai-agent", "tesla", "distillation", "ai-data-center", "tipping-point"],
     questions: [
       "宇树上市当日的发行价和冲高价格是多少？市值高点、低点，以及10月中旬以来回到的市值和市销率分别是多少？",
       "IT桔子统计的6月投资额、11月前十天的笔数和金额是多少？RoboLab-120上两种策略的成功率分别是多少？",
@@ -410,7 +410,7 @@ export const studies: Record<string, Study> = {
   6: {
     background: [
       "金融时报报道，本周在深圳举行的[[apec-g20|亚太经合组织]]领导人会议，是这个组织自1989年开始聚会以来管控最严密的一次，也是2014年以来首次在中国举行。没有供领导人非正式交流的“务虚会”。真正的重头戏，预计是习近平、普京与特朗普可能举行的三边会晤，以及美中领导人自5月以来的第三次双边会谈。",
-      "习近平去年提出“全球治理倡议”。去年北京用[[rare-earths|稀土]]出口管制把特朗普的贸易战打至停火。“一带一路”已在交通、能源等基础设施上投资超过1万亿美元。学者把特朗普主义写成把大国竞争推向所谓“事实[[g2|G2]]”。在[[iran-war|伊朗]]问题上，文章写中国对促成和平的谈判几乎看不出有何影响。就连工商咨询理事会向领导人作简报的惯常环节也被取消。",
+      "习近平去年提出“全球治理倡议”。去年北京用[[rare-earths|稀土]]出口管制把特朗普的[[us-china-trade-war|贸易战]]打至停火。“一带一路”已在交通、能源等基础设施上投资超过1万亿美元。学者把特朗普主义写成把大国竞争推向所谓“事实[[g2|G2]]”。在[[iran-war|伊朗]]问题上，文章写中国对促成和平的谈判几乎看不出有何影响。就连工商咨询理事会向领导人作简报的惯常环节也被取消。",
     ],
     timeline: [
       { time: "1989年", event: "文章所说该组织开始聚会的年份，本周是管控最严的一次" },
@@ -420,7 +420,7 @@ export const studies: Record<string, Study> = {
       { time: "稀土管制", event: "文章所说去年把特朗普贸易战打至停火的手段" },
       { time: "简报环节取消", event: "工商咨询理事会向领导人作简报的惯常安排" },
     ],
-    terms: ["apec-g20", "g2", "rare-earths", "iran-war"],
+    terms: ["apec-g20", "g2", "rare-earths", "iran-war", "us-china-trade-war"],
     questions: [
       "文章如何描述这次深圳会议相对1989年和2014年的位置？预计的重头戏是哪两场会晤？",
       "“一带一路”投资被写成超过多少？稀土管制和工商咨询理事会的简报环节分别被怎样描述？",
@@ -439,7 +439,7 @@ export const studies: Record<string, Study> = {
       { time: "约25亿美元、近70%", event: "Aolani在马来西亚的硬件融资，以及DayOne单一客户占比" },
       { time: "30%至49%", event: "英伟达要求境外云合作伙伴控制中国客户的比例区间" },
     ],
-    terms: ["nvidia", "ai-data-center", "chip-export-controls", "openai", "anthropic"],
+    terms: ["nvidia", "ai-data-center", "chip-export-controls", "openai", "anthropic", "special-relationship"],
     questions: [
       "英伟达这六个月的中国区收入和占比是多少？Culper对上一财年中国驱动收入的估计是多少？",
       "Megaspeed安排发送的芯片价值、马来西亚数据中心投资，以及中国客户占比上限分别是多少？",
@@ -496,7 +496,7 @@ export const studies: Record<string, Study> = {
       { time: "六年、80%", event: "新政允许使用非可再生能源的年限，以及此后的可再生比例" },
       { time: "2035年近四倍", event: "彭博新能源财经对全球数据中心能源使用量的估计" },
     ],
-    terms: ["ai-data-center", "hyperscaler"],
+    terms: ["ai-data-center", "hyperscaler", "energy-storage", "microsoft"],
     questions: [
       "爱尔兰有多少座数据中心，2025年占用电多少，十年前是多少？减排目标和当前轨道分别是多少？",
       "新政给非可再生能源多少年，此后可再生比例要求是多少？全球能源使用量到2035年被估计成多少？",
@@ -553,7 +553,7 @@ export const studies: Record<string, Study> = {
       { time: "逾700亿、360亿、200亿", event: "对初创的出资承诺、对云厂商的托底，以及数据中心租约" },
       { time: "5000亿美元、11月18日", event: "可能再引导的数据中心投资，以及国会闭门简报的日期" },
     ],
-    terms: ["nvidia", "vera-rubin", "ai-data-center", "openai"],
+    terms: ["nvidia", "vera-rubin", "ai-data-center", "openai", "amazon"],
     questions: [
       "黄仁勋哪两天承认婚外情并辞职？股价、毛利率和本财年营收预期分别是多少？",
       "对初创、云厂商和数据中心租约的金额分别是多少？国会闭门简报定在哪一天？",
@@ -591,7 +591,7 @@ export const studies: Record<string, Study> = {
       { time: "霍尔木兹", event: "文章所说推高东南亚电价的战事所围绕的海峡" },
       { time: "再包装出口", event: "东南亚此前帮助中国商品绕开欧美关税的做法" },
     ],
-    terms: ["gigawatt", "iran-war", "hormuz"],
+    terms: ["gigawatt", "iran-war", "hormuz", "energy-storage"],
     questions: [
       "菲律宾在哪个月成为中国太阳能板的全球第二大买家？对东南亚和对欧洲的出口变化分别是多少？",
       "印尼的太阳能装机目标从多少提到多少？老挝燃油车禁令持续到什么时候？",
@@ -610,7 +610,7 @@ export const studies: Record<string, Study> = {
       { time: "25%", event: "特朗普要求从H200对华销售中抽取的比例" },
       { time: "至少48亿美元", event: "2024年6月至2026年2月姊妹公司采购的设备金额" },
     ],
-    terms: ["nvidia", "h200", "bessent", "ai-data-center"],
+    terms: ["nvidia", "h200", "bessent", "ai-data-center", "openai", "spacex", "tesla"],
     questions: [
       "从时报第一次致电到他坦白，中间隔了多久？第二段关系曝光后他多久辞职？",
       "新加坡占当季销售多少？H200抽成比例，以及姊妹公司采购金额分别是多少？",
@@ -648,7 +648,7 @@ export const studies: Record<string, Study> = {
       { time: "约130万", event: "蒂姆·狄龙的YouTube订阅者数量" },
       { time: "周五", event: "罗根说出“失去播客兄弟”这番话的时间" },
     ],
-    terms: ["iran-war"],
+    terms: ["iran-war", "talarico"],
     questions: [
       "年轻男性和全体男性选民向左移动了多少？罗根与Spotify的合约据报值多少？",
       "他同时批评和称赞了特朗普政府的哪些做法？沃尔什怎样称呼特朗普？",
@@ -667,7 +667,7 @@ export const studies: Record<string, Study> = {
       { time: "24个像素里的23个", event: "DLSS 4.5由人工智能生成的像素比例" },
       { time: "83%与39%", event: "Ipsos调查里中美受访者认为人工智能利大于弊的比例" },
     ],
-    terms: ["nvidia", "generative-video"],
+    terms: ["nvidia", "generative-video", "cultural-confidence", "xiaohongshu"],
     questions: [
       "读者投票、性能损失和RTX 50系占比分别是多少？DLSS 4.5有多少像素由人工智能生成？",
       "首发阵容里有多少款来自中国厂商、其中多少来自网易？中美受访者对人工智能利弊的比例分别是多少？",
@@ -762,7 +762,7 @@ export const studies: Record<string, Study> = {
       { time: "数百美元", event: "一些长时程智能体测试现在每项任务的花费" },
       { time: "50家", event: "该报2026年最有前景初创公司名单的规模" },
     ],
-    terms: ["open-weight-model", "openai", "anthropic", "ai-agent", "frontier-model"],
+    terms: ["open-weight-model", "openai", "anthropic", "ai-agent", "frontier-model", "recursive-self-improvement"],
     questions: [
       "ARTEX什么时候发布，CrowdStrike说它在多少天里针对了多少家机构？",
       "希尔-史密斯如何描述“快速起飞”？使用成本每年下降多少，长时程测试现在一项要花多少？",

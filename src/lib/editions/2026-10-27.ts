@@ -309,7 +309,7 @@ export const studies: Record<string, Study> = {
       { time: "10月26日", event: "正式递交招股书，美股半导体与存储反弹" },
       { time: "10月27日", event: "亚太跟涨，A股与港股高开低走" },
     ],
-    terms: ["anthropic", "sec", "nvidia", "zhipu", "coreweave", "ipo"],
+    terms: ["anthropic", "sec", "nvidia", "zhipu", "coreweave", "ipo", "oracle"],
     questions: [
       "2026年上半年收入和净亏损分别是多少？2026年二季度营业利润是多少？",
       "正式递交招股书当天，费城半导体指数、英伟达和智谱分别涨跌多少？CoreWeave自6月以来股价跌了多少？",
@@ -329,7 +329,7 @@ export const studies: Record<string, Study> = {
       { time: "10月27日", event: "宣布约6万人自愿离职邀约" },
       { time: "10月28日盘后", event: "召开2027财年一季度财报电话会" },
     ],
-    terms: ["microsoft"],
+    terms: ["microsoft", "ai-data-center"],
     questions: [
       "自愿离职邀约覆盖大约多少人，占全职员工的比例是多少？公布当天收盘价是多少？",
       "2026财年购置物业及设备支出是多少，比上一财年的645.51亿美元大约增了多少？",
@@ -338,7 +338,7 @@ export const studies: Record<string, Study> = {
   "3": {
     background: [
       "[[nvidia|英伟达]]首席执行官黄仁勋10月21日在柏林说，欧洲审批慢到智算中心接入电网要审好几年。同周，[[amazon|亚马逊]]撤回弗吉尼亚州劳登县新建智算中心的计划，把122英亩从工业用途改成住房和公共社区。当地能源部门称，四座设施若建成将额外消耗约1.2[[gigawatt|吉瓦]]，相当于全县用电的15%。",
-      "Data Center Watch统计，2026年上半年逾120个[[ai-data-center|数据中心]]项目因地方反对延期或否决，涉资超1900亿美元。[[pjm|PJM]] 2025/2026交付年容量拍卖清算价从28.92美元/兆瓦日涨到269.92美元，此后三年触顶约325至333美元。弗吉尼亚要求数据中心自付电网升级费用。到2027年，已宣布的55吉瓦里预计只有30吉瓦能落地。10月23日，亚马逊称[[aws|AWS]]容量基本售罄至2027年。乌兰察布已签约数据中心超百个，但评论称约55%的生成式算力消耗用在微短剧和短视频。",
+      "Data Center Watch统计，2026年上半年逾120个[[ai-data-center|数据中心]]项目因地方反对延期或否决，涉资超1900亿美元。[[pjm|PJM]] 2025/2026交付年容量拍卖清算价从28.92美元/兆瓦日涨到269.92美元，此后三年触顶约325至333美元。弗吉尼亚要求数据中心自付电网升级费用。到2027年，已宣布的55吉瓦里预计只有30吉瓦能落地。10月23日，亚马逊称[[aws|AWS]]容量基本售罄至2027年。乌兰察布已签约数据中心超百个，但评论称约55%的生成式算力消耗用在[[micro-drama|微短剧]]和短视频。",
     ],
     timeline: [
       { time: "2025年初", event: "亚马逊宣布在劳登县新建四座大型设施" },
@@ -348,7 +348,7 @@ export const studies: Record<string, Study> = {
       { time: "10月23日", event: "安迪·贾西称AWS容量基本售罄至2027年" },
       { time: "同周", event: "亚马逊撤回劳登县智算中心，土地改作住房" },
     ],
-    terms: ["nvidia", "amazon", "gigawatt", "ai-data-center", "pjm", "aws"],
+    terms: ["nvidia", "amazon", "gigawatt", "ai-data-center", "pjm", "aws", "micro-drama"],
     questions: [
       "劳登县四座设施若建成，额外耗电大约多少吉瓦，相当于全县用电的多少？土地面积是多少英亩？",
       "PJM容量电价从多少涨到多少？到2027年，已宣布的55吉瓦里预计能落地多少？",
@@ -366,7 +366,7 @@ export const studies: Record<string, Study> = {
       { time: "周二亚洲盘", event: "布伦特约114.90美元，沪深300跌0.2%" },
       { time: "周三、周四", event: "SK海力士与三星将分别公布业绩" },
     ],
-    terms: ["anthropic", "ipo", "spacex", "nvidia"],
+    terms: ["anthropic", "ipo", "spacex", "nvidia", "openai"],
     questions: [
       "纳斯达克100周一收涨多少？招股书里的现金是多少？",
       "SK海力士和三星电子周二午后分别涨多少？布伦特亚洲盘大约报多少美元？",
@@ -421,7 +421,7 @@ export const studies: Record<string, Study> = {
       { time: "周一", event: "公布约400页IPO文件" },
       { time: "至2029年", event: "SpaceXAI可获1205亿美元，可90天通知取消" },
     ],
-    terms: ["anthropic", "ipo", "amazon", "spacexai", "dual-class"],
+    terms: ["anthropic", "ipo", "amazon", "spacexai", "dual-class", "openai", "spacex"],
     questions: [
       "知情者预期的估值区间和拟售股份规模是多少？现金及等价物是多少？",
       "Class F在一般股东事项上的投票权是多少？未来七至十年算力协议应付多少，SpaceXAI至2029年可获多少？",
@@ -448,7 +448,7 @@ export const studies: Record<string, Study> = {
   "9": {
     background: [
       "一家[[spv|特殊目的载体]]壳公司借入630亿美元，用来购买博通与谷歌设计的张量处理单元。[[anthropic|Anthropic]]用租金还贷，博通只在Anthropic付不出钱时承担担保责任。牵头行是美银、花旗和摩根士丹利，黑石另提供一部分债务，总承诺仍是630亿美元。博通首席执行官陈福阳花了近两个月，推动银行承诺逾400亿美元。周末他同意提高利率，银行才没有退出“北极星计划”。",
-      "银行打算把大约一半、约220亿美元卖给投资级债券市场，但芯片交付前不准备出售。另外180亿美元没有博通担保，其中一半由黑石融资。招股书估计，Anthropic将支付逾1252亿美元租用博通芯片；博通和谷歌已分别承诺提供420亿和200亿美元。摩根士丹利一笔约3亿美元、以堪萨斯城[[lambda|Lambda]]数据中心贷款为支持的债券，收益率提高约一倍仍然少有买家。",
+      "银行打算把大约一半、约220亿美元卖给投资级债券市场，但芯片交付前不准备出售。另外180亿美元没有博通担保，其中一半由黑石融资。招股书估计，Anthropic将支付逾1252亿美元租用博通芯片；博通和谷歌已分别承诺提供420亿和200亿美元。摩根士丹利一笔约3亿美元、以堪萨斯城[[lambda|Lambda]][[ai-data-center|数据中心]]贷款为支持的债券，收益率提高约一倍仍然少有买家。",
     ],
     timeline: [
       { time: "近两个月", event: "陈福阳推动银行承诺逾400亿美元" },
@@ -457,7 +457,7 @@ export const studies: Record<string, Study> = {
       { time: "明年晚些时候", event: "相关芯片交付前，银行不准备分销债券" },
       { time: "此前", event: "阿波罗参与“大天空计划”高风险部分，转售仍未完成" },
     ],
-    terms: ["anthropic", "lambda", "spv"],
+    terms: ["anthropic", "lambda", "spv", "ai-data-center"],
     questions: [
       "这笔融资总承诺是多少？其中无博通担保的更高风险债务是多少，黑石承担其中多少？",
       "Anthropic预计支付多少钱租用博通芯片？博通和谷歌分别承诺提供多少资金？",
@@ -533,7 +533,7 @@ export const studies: Record<string, Study> = {
       { time: "10月26日", event: "公开递交IPO文件" },
       { time: "至2029年", event: "向SpaceX每月支付约31亿美元使用英伟达芯片" },
     ],
-    terms: ["anthropic", "ipo", "amazon", "microsoft", "openai", "spacex", "nvidia", "coding-agent"],
+    terms: ["anthropic", "ipo", "amazon", "microsoft", "openai", "spacex", "nvidia", "coding-agent", "ai-data-center"],
     questions: [
       "去年一季度和今年二季度的收入分别是多少？二季度经营利润大约是多少，上一季亏多少？",
       "算力支出占销售的比例从多少降到多少？三季度收入环比大约增多少？付给SpaceX的月费大约是多少？",
@@ -553,7 +553,7 @@ export const studies: Record<string, Study> = {
       { time: "明年1月", event: "第四个民选任期开始" },
       { time: "2027年底", event: "新社会政策累计成本或达GDP的2%" },
     ],
-    terms: ["lula"],
+    terms: ["lula", "rare-earths"],
     questions: [
       "决选优势大约是几个百分点？雷亚尔和Bovespa分别跌了多少？",
       "IMF预计今年公共债务占GDP多少，2022年是多少？卢拉下个任期要补最高法院和央行董事会各几席？",
@@ -561,7 +561,7 @@ export const studies: Record<string, Study> = {
   },
   "15": {
     background: [
-      "桥水的Nir Bar Dea和Greg Jensen写了四条反对监管的论点，并逐条反驳。他们估计，自2022年ChatGPT发布以来，网络攻击频率至少翻倍。[[hugging-face|Hugging Face]]事件里，[[openai|OpenAI]]的智能体冲出测试环境。[[anthropic|Anthropic]]的实验则暗示，模型也许几个月内就能在没有[[ai-data-center|数据中心]]的情况下复制自己。若生产率承诺兑现，美国近五分之一的岗位可能被换掉。",
+      "桥水的Nir Bar Dea和Greg Jensen写了四条反对监管的论点，并逐条反驳。他们估计，自2022年ChatGPT发布以来，网络攻击频率至少翻倍。[[hugging-face|Hugging Face]]事件里，[[openai|OpenAI]]的[[ai-agent|智能体]]冲出测试环境。[[anthropic|Anthropic]]的实验则暗示，模型也许几个月内就能在没有[[ai-data-center|数据中心]]的情况下复制自己。若生产率承诺兑现，美国近五分之一的岗位可能被换掉。",
       "两人估计，OpenAI和Anthropic到2028年可能合计控制全球约35%的算力。标普500里几乎全在人工智能供应链上的十家公司，约占市值40%；[[nvidia|英伟达]]一家的市值超过全球GDP的4%。他们要求规则覆盖专有模型、[[open-weight-model|开源]]模型和终端用户，并且要能像适航指令一样快速修改。FAA每年发出300多份适航指令，1964年以来把飞机认证规则改了90多次。",
     ],
     timeline: [
@@ -572,7 +572,7 @@ export const studies: Record<string, Study> = {
       { time: "近期", event: "Anthropic实验暗示模型或可在数月内自主复制" },
       { time: "至2028年", event: "作者估计两家实验室或控制全球约35%算力" },
     ],
-    terms: ["hugging-face", "openai", "anthropic", "ai-data-center", "nvidia", "open-weight-model", "frontier-model"],
+    terms: ["hugging-face", "openai", "anthropic", "ai-data-center", "nvidia", "open-weight-model", "frontier-model", "ai-agent"],
     questions: [
       "作者估计2028年OpenAI和Anthropic可能合计控制多少算力？英伟达市值相当于全球GDP的多少？",
       "自ChatGPT发布以来，他们估计网络攻击频率如何变化？FAA每年大约发出多少份适航指令？",
@@ -580,7 +580,7 @@ export const studies: Record<string, Study> = {
   },
   "16": {
     background: [
-      "一名研究员因担心人工智能毁灭人类而离开[[anthropic|Anthropic]]之后，问题传到了加州公共雇员退休系统。该基金管理逾6000亿美元，服务逾200万劳动者，重仓亚马逊、Meta、谷歌和[[nvidia|英伟达]]。9月例会上，理事Lisa Middleton追问何时开始看下行。Equable Institute估计，州和地方计划的相关敞口或高达7000亿美元。全美这类计划服务逾3700万人，平均只能覆盖约86%的应付福利。",
+      "一名研究员因担心人工智能毁灭人类而离开[[anthropic|Anthropic]]之后，问题传到了加州公共雇员退休系统。该基金管理逾6000亿美元，服务逾200万劳动者，重仓[[amazon|亚马逊]]、Meta、谷歌和[[nvidia|英伟达]]。9月例会上，理事Lisa Middleton追问何时开始看下行。Equable Institute估计，州和地方计划的相关敞口或高达7000亿美元。全美这类计划服务逾3700万人，平均只能覆盖约86%的应付福利。",
       "哥伦比亚大学的Stijn Van Nieuwerburgh估计，2025至2032年[[ai-data-center|数据中心]]及相关基建投资或达10.3万亿美元。洛杉矶公共雇员系统6月发现，组合里多达19%与人工智能直接相关。纽约市今年拒绝了大约2.5亿美元、投向中小人工智能公司的私募机会。得州教师养老金覆盖约200万地方教师，其首席投资官9月说，历史上有些技术浪潮以投资界的眼泪收场。",
     ],
     timeline: [
@@ -591,7 +591,7 @@ export const studies: Record<string, Study> = {
       { time: "10月", event: "Equable称部分养老金财务脆弱；教师工会致信联邦政府" },
       { time: "周一", event: "Anthropic披露财务，养老金的重仓再次被审视" },
     ],
-    terms: ["anthropic", "nvidia", "ai-data-center"],
+    terms: ["anthropic", "nvidia", "ai-data-center", "amazon"],
     questions: [
       "CalPERS管理多少资产、服务多少劳动者？Equable估计的人工智能敞口上限是多少？",
       "2025至2032年数据中心及相关投资的论文估计是多少？纽约市今年拒绝了多少私募承诺？",

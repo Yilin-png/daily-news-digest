@@ -342,7 +342,7 @@ export const studies: Record<string, Study> = {
   },
   "2": {
     background: [
-      "10 月 4 日首轮，弗拉维奥以约 47% 领先，卢拉落后约 2 个百分点，两人 10 月 25 日决选。下届任期 2027 年 1 月 5 日开始，人口约 2.14 亿。",
+      "10 月 4 日首轮，弗拉维奥以约 47% 领先，[[lula|卢拉]]落后约 2 个百分点，两人 10 月 25 日决选。下届任期 2027 年 1 月 5 日开始，人口约 2.14 亿。",
       "治安、经济和 [[banco-master|Banco Master]] 同时压着卢拉。联邦警察估计欺诈约 120 亿雷亚尔。弗拉维奥被指收取约 1200 万美元。德莫赖斯妻子的律所与该行签有 1.3 亿雷亚尔合同，文本写明目前无证据显示他实际提供帮助。",
     ],
     timeline: [
@@ -354,7 +354,7 @@ export const studies: Record<string, Study> = {
       { time: "10 月 25 日", event: "第二轮决选" },
       { time: "12 月中旬", event: "最高法院全体会议再议是否调查德莫赖斯" },
     ],
-    terms: ["banco-master"],
+    terms: ["banco-master", "lula"],
     questions: [
       "首轮差距约 2 个百分点。2022 年卢拉险胜的幅度，文本用的是不是同一组「不到 2 个百分点」？",
       "1200 万美元和 1.3 亿雷亚尔合同都指向同一家银行。哪一句写明德莫赖斯本人否认不当行为？",
@@ -372,7 +372,7 @@ export const studies: Record<string, Study> = {
       { time: "2026 年 4 月", event: "西班牙启动无证移民合法化" },
       { time: "10 月 27 日", event: "以色列议会选举" },
     ],
-    terms: [],
+    terms: ["lula"],
     questions: [
       "以色列反对党同样拒绝 1967 年国境线和巴勒斯坦建国。和利库德的差别，文本写成方案不同，还是执行方式不同？",
       "约 50 万人的合法化仍在推进。作者为什么仍把西班牙写成少数例外？",
@@ -425,7 +425,7 @@ export const studies: Record<string, Study> = {
       { time: "第三季度", event: "降至 9860 亿美元，超大交易 10 宗" },
       { time: "11 月", event: "中期选举可能改变反垄断环境" },
     ],
-    terms: ["iran-war"],
+    terms: ["iran-war", "us-china-trade-war", "antitrust", "kkr"],
     questions: [
       "9860 亿美元仍是很大的季度。说热潮提前结束，依据是跌破 1 万亿，还是落后于 2021 年？",
       "4000 亿美元的合并被取消。170 亿美元、130 亿欧元和 125 亿美元，哪一笔被写成已经完成？",
@@ -443,7 +443,7 @@ export const studies: Record<string, Study> = {
       { time: "9 月 28 日以来", event: "七艘船被击中，其中数艘被认定为穿梭油轮" },
       { time: "9 月下旬", event: "日租金突破 120 万美元；船队增至 39 艘" },
     ],
-    terms: ["hormuz", "iran-war", "vlcc", "suez"],
+    terms: ["hormuz", "iran-war", "vlcc", "suez", "gnss"],
     questions: [
       "2.5 万美元写在海员每趟往返的奖励上，4000 万美元写在船东一趟往返上。标题里的「单程」对应的是哪一笔？",
       "约三分之二的沙特原油仍将经霍尔木兹。这是已经运出的比例，还是管道即便部分重启之后的判断？",
@@ -538,7 +538,7 @@ export const studies: Record<string, Study> = {
   "13": {
     background: [
       "10 月 4 日首轮，弗拉维奥以 47% 对 45% 领先，10 月 25 日决选。自 1985 年恢复民主以来，首轮落后者从未在决选翻盘。自由党参议院席位增至 81 席中的 28 席。",
-      "1.58 亿合格选民中逾 3300 万人未投票。沃尔卡罗被控策划巴西史上最大的银行欺诈，9 月中旬民调显示选民更可能因此惩罚卢拉。博索纳罗派在参议院的盟友被写成恰好够弹劾大法官所需的三分之二。",
+      "1.58 亿合格选民中逾 3300 万人未投票。沃尔卡罗被控策划巴西史上最大的银行欺诈，9 月中旬民调显示选民更可能因此惩罚[[lula|卢拉]]。博索纳罗派在参议院的盟友被写成恰好够弹劾大法官所需的三分之二。",
     ],
     timeline: [
       { time: "1985", event: "巴西恢复民主；此后首轮落后者从未在决选翻盘" },
@@ -547,7 +547,7 @@ export const studies: Record<string, Study> = {
       { time: "10 月 4 日", event: "首轮 47% 对 45%，弃权逾 3300 万" },
       { time: "10 月 25 日", event: "决选" },
     ],
-    terms: [],
+    terms: ["lula"],
     questions: [
       "47% 对 45%，其余候选人合计近 8%。自 1985 年以来，首轮落后的人在决选里翻盘过吗？",
       "三分之二被写成「恰好足以」凑齐弹劾所需。文本有没有写弹劾已经启动？",
@@ -728,7 +728,7 @@ export const studies: Record<string, Study> = {
       { time: "9 月", event: "英伟达宣布以近 130 亿美元收购 Hugging Face" },
       { time: "本周", event: "LASST 起诉；白宫召集自愿协议" },
     ],
-    terms: ["openai", "ai-agent", "hugging-face", "anthropic", "nvidia", "agent-misalignment"],
+    terms: ["openai", "ai-agent", "hugging-face", "anthropic", "nvidia", "agent-misalignment", "coding-agent"],
     questions: [
       "Hugging Face 说自己未必起诉。收购价却被当事人说成可能因此变高。损失写在哪一笔账上？",
       "联邦法要证明故意，加州法被写成证明「明知」即可。LASST 选择州法院，绕开的是哪一个要件？",
@@ -748,7 +748,7 @@ export const studies: Record<string, Study> = {
       { time: "9 月", event: "OpenAI 承诺 10 亿美元网络安全计划" },
       { time: "本周", event: "Lind 加入 OpenAI" },
     ],
-    terms: ["openai", "anthropic", "hugging-face", "ai-agent"],
+    terms: ["openai", "anthropic", "hugging-face", "ai-agent", "frontier-model"],
     questions: [
       "Lind 带来的是已经签署的行政令，还是 OpenAI 内部的一个职位？",
       "框架 8 月初已经生效。白宫拒绝公开它。文本写明它是否涵盖开源模型了吗？",

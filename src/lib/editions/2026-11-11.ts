@@ -331,7 +331,7 @@ export const studies: Record<string, Study> = {
         event: "大摩预计亚洲及欧洲、中东和非洲可能合计承接的外溢建设需求",
       },
     ],
-    terms: ["ai-data-center", "gigawatt", "hyperscaler", "openai", "project-jupiter", "orbital-datacenter"],
+    terms: ["ai-data-center", "gigawatt", "hyperscaler", "openai", "project-jupiter", "orbital-datacenter", "anthropic", "spacex", "oracle", "microsoft", "amazon", "coreweave"],
     questions: [
       "九个已承诺或已实施暂停新建的州，合计占全美在建及拟建容量的多少？得州规划容量是多少吉瓦？",
       "摩根士丹利认为约多少吉瓦会延期？全国正在建设、受影响较小的产能是多少吉瓦？",
@@ -405,7 +405,7 @@ export const studies: Record<string, Study> = {
         event: "中国联通青海数据中心约2.3万颗国产芯片中采用平头哥芯片的比例",
       },
     ],
-    terms: ["annualized-revenue", "ipo", "ascend", "nvidia", "h20"],
+    terms: ["annualized-revenue", "ipo", "ascend", "nvidia", "h20", "ai-data-center"],
     questions: [
       "真武系列截至2026年4月累计出货多少片？传闻中的IPO目标募资规模是多少？",
       "2026年上半年中国人工智能加速器市场里，英伟达、华为和平头哥的出货或市占分别是多少？",
@@ -442,7 +442,7 @@ export const studies: Record<string, Study> = {
         event: "被扣押的Aperia首席执行官房产价值",
       },
     ],
-    terms: ["nvidia", "chip-export-controls"],
+    terms: ["nvidia", "chip-export-controls", "ai-data-center"],
     questions: [
       "Megaspeed的资产负债表从多少飙升到多少？新加坡占英伟达营收的开票比例和实际入境比例分别是多少？",
       "2025年2月的突击搜查涉及多少处地点、逮捕多少人？被扣押房产价值多少新元？",
@@ -479,7 +479,7 @@ export const studies: Record<string, Study> = {
         event: "9月非农就业净增人数，失业持续时间中位数为11.5周",
       },
     ],
-    terms: ["kevin-warsh", "pce", "nonfarm", "mortgage-rate", "fed-funds-rate"],
+    terms: ["kevin-warsh", "pce", "nonfarm", "mortgage-rate", "fed-funds-rate", "energy-storage", "ai-data-center"],
     questions: [
       "10月暂停加息的表决比是多少？三季度GDP和9月总体、核心PCE分别是多少？",
       "9月非农就业净增多少？初次申领失业救济在截至10月24日当周是多少人？",
@@ -516,7 +516,7 @@ export const studies: Record<string, Study> = {
         event: "另一家风投通过特殊目的载体按1.5万亿美元估值出售的股份",
       },
     ],
-    terms: ["anthropic", "nvidia", "microsoft", "ipo", "annualized-revenue", "openai", "spv"],
+    terms: ["anthropic", "nvidia", "microsoft", "ipo", "annualized-revenue", "openai", "spv", "spacex"],
     questions: [
       "申报股价区间和完全稀释估值区间分别是多少？战略投资者合计认购多少？",
       "Anthropic所称10月年化营收和第三季度营收是多少？OpenAI第三季度营收是多少？",
@@ -553,7 +553,7 @@ export const studies: Record<string, Study> = {
         event: "卢泽蒂现在预计连同9月在内、四次25个基点加息的合计幅度",
       },
     ],
-    terms: ["kevin-warsh"],
+    terms: ["kevin-warsh", "amazon"],
     questions: [
       "截至10月的三个月核心消费物价折年率是多少？两年期美债收益率当天升到多少？",
       "柴油价格在9月和本周分别大约是多少？卢泽蒂预计接下来怎么加息？",
@@ -590,7 +590,7 @@ export const studies: Record<string, Study> = {
         event: "俄亥俄州燃气电厂的装机，造价330亿美元，毗邻8吉瓦数据中心",
       },
     ],
-    terms: ["gigawatt", "openai", "ai-data-center"],
+    terms: ["gigawatt", "openai", "ai-data-center", "anthropic", "nvidia"],
     questions: [
       "软银这次盈利冲击是多少？累计预订的汽轮机远超多少吉瓦？股价自6月以来跌了多少？",
       "俄亥俄州燃气电厂的造价和装机是多少？毗邻、计划租给OpenAI的数据中心是多少吉瓦？",
@@ -599,7 +599,7 @@ export const studies: Record<string, Study> = {
   9: {
     background: [
       "华尔街日报报道，[[nvidia|英伟达]]支持的[[neocloud|新云]][[coreweave|CoreWeave]]截至9月底在手订单达到1325亿美元，三个月前约1040亿美元；管理层对当季收入给出约48亿美元的展望。股价自5月高点以来已下跌约65%。公司仅今年就已发行逾100亿美元无担保债务。据MarketAxess，票息9.625%、2032年到期的债券到周二收益率约15%。首席执行官迈克尔·因特拉托说，不会在当前收益率水平使用无担保债市融资。",
-      "今年资本开支目前预计最高可达390亿美元，仅未来三个月的客户预付款和保证金就约90亿美元。公司目标是到2030年把已安装算力至少提升至8[[gigawatt|吉瓦]]，目前为1.7吉瓦。穆迪今年4月指出，某笔有担保融资中的[[force-majeure|不可抗力]]风险仍然存在；9月[[oracle|甲骨文]]计划承租的一个数据中心项目就出现过延误并可能导致不可抗力声明。",
+      "今年资本开支目前预计最高可达390亿美元，仅未来三个月的客户预付款和保证金就约90亿美元。公司目标是到2030年把已安装算力至少提升至8[[gigawatt|吉瓦]]，目前为1.7吉瓦。穆迪今年4月指出，某笔有担保融资中的[[force-majeure|不可抗力]]风险仍然存在；9月[[oracle|甲骨文]]计划承租的一个[[ai-data-center|数据中心]]项目就出现过延误并可能导致不可抗力声明。",
     ],
     timeline: [
       {
@@ -627,7 +627,7 @@ export const studies: Record<string, Study> = {
         event: "2030年已安装算力目标，目前为1.7吉瓦",
       },
     ],
-    terms: ["nvidia", "neocloud", "coreweave", "gigawatt", "force-majeure", "oracle"],
+    terms: ["nvidia", "neocloud", "coreweave", "gigawatt", "force-majeure", "oracle", "ai-data-center"],
     questions: [
       "CoreWeave截至9月底的在手订单和当季收入展望分别是多少？股价自5月高点跌了多少？",
       "2032年到期债券的收益率大约到了多少？2030年的算力目标和目前的装机分别是多少吉瓦？",
@@ -660,7 +660,7 @@ export const studies: Record<string, Study> = {
         event: "美洲开发银行研究人员估计十年内人工智能可能带来的地区GDP增幅",
       },
     ],
-    terms: ["lula", "ai-data-center"],
+    terms: ["lula", "ai-data-center", "tech-sovereignty"],
     questions: [
       "字节跳动宣布向塞阿拉设施投资多少雷亚尔？首期项目的投资和功率是多少？",
       "2024年1月至2026年7月，拉美宣布了多少个新数据中心项目、合计投资多少？",
@@ -668,7 +668,7 @@ export const studies: Record<string, Study> = {
   },
   11: {
     background: [
-      "彭博报道，字节跳动计划在未来数周发布一款类似[[muse|Muse]]的[[ai-agent|智能体]]，以强化视频生成上的领先。张一鸣在内部会上说，公司能够在[[frontier-model|前沿]]与[[anthropic|Anthropic]]、OpenAI竞争，但至少要到2029年或2030年。他最关心数据：Seed大语言模型预训练所用数据集，比前沿竞争对手小几个数量级。这些努力的核心是一项最高可达700亿美元的投入，并把Seedance做成视频平台。",
+      "彭博报道，字节跳动计划在未来数周发布一款类似[[muse|Muse]]的[[ai-agent|智能体]]，以强化[[generative-video|视频生成]]上的领先。张一鸣在内部会上说，公司能够在[[frontier-model|前沿]]与[[anthropic|Anthropic]]、[[openai|OpenAI]]竞争，但至少要到2029年或2030年。他最关心数据：Seed大语言模型预训练所用数据集，比前沿竞争对手小几个数量级。这些努力的核心是一项最高可达700亿美元的投入，并把Seedance做成视频平台。",
       "张一鸣重申，公司不应依赖[[distillation|蒸馏]]。随着阿里巴巴、[[moonshot|月之暗面]]和Z.ai等对手被指蒸馏美国模型，字节跳动的Seed仍是主要竞争者中唯一尚未发布触及全球基准测试上沿的大语言模型、也未向开发者开放[[open-weight-model|模型权重]]的一家。视频生成是其实质性领先的板块。约1000人的Seed团队由2025年从谷歌[[deepmind|DeepMind]]挖来的吴永辉领导。今年10月，Seed成为中国首个设立独立安全与对齐部门的主要实验室，并聘请了约10名核心研究人员。金融时报8月曾报道，公司正在训练一个参数多达10万亿的模型。",
     ],
     timeline: [
@@ -693,7 +693,7 @@ export const studies: Record<string, Study> = {
         event: "今年10月独立安全与对齐部门聘请的核心研究人员人数",
       },
     ],
-    terms: ["muse", "ai-agent", "frontier-model", "anthropic", "distillation", "moonshot", "open-weight-model", "deepmind"],
+    terms: ["muse", "ai-agent", "frontier-model", "anthropic", "distillation", "moonshot", "open-weight-model", "deepmind", "openai", "generative-video"],
     questions: [
       "张一鸣认为最快什么时候才能缩小与美国前沿实验室的差距？投入计划最高可达多少？",
       "Seed团队大约多少人、由谁领导？独立安全与对齐部门聘请了大约多少名核心研究人员？",
@@ -879,7 +879,7 @@ export const studies: Record<string, Study> = {
   17: {
     background: [
       "纽约时报报道，[[anthropic|Anthropic]]周二开始向投资者推介首次公开募股，估值可能高达1.4万亿美元。根据招股书，[[nvidia|英伟达]]计划在上市完成后立即投资约100亿美元，大约相当于Anthropic本月预计筹集的新现金总额（包括[[ipo|IPO]]部分）的10%。作为现有最大投资方之一，Alphabet此前计划按既定承诺注资100亿美元。这些公司将购买没有投票权的股票。此次上市最多可为Anthropic筹集1000亿美元。英伟达股价过去一周下跌超过五分之一，市值蒸发逾5000亿美元。",
-      "去年9月，Anthropic季度销售额超过10亿美元，但难以从现有伙伴获得足够芯片和数据中心，遂转向同为竞争对手[[openai|OpenAI]]重要盟友的英伟达和[[microsoft|微软]]，并于去年11月签署首批重大协议。黄仁勋在Dwarkesh播客上承认，Alphabet和亚马逊在投资上比英伟达更积极，“那是我的失误。”未发生的投资也带来其他后果：Anthropic对这两家开发的、旨在与英伟达竞争的芯片表现出更强烈的兴趣，并在招股书中将“多芯片计算方式”列为提升财务表现的关键竞争优势。达里奥·阿莫迪今年1月在世界经济论坛上说，允许英伟达[[chip-export-controls|向中国公司出售芯片]]，相当于美国为了“给波音公司带来一些利润”而允许向朝鲜出售核武器。此次上市最多可筹集1000亿美元，以帮助支付向英伟达以及为Anthropic提供算力的公司（包括[[spacex|SpaceX]]）采购先进芯片的费用。",
+      "去年9月，Anthropic季度销售额超过10亿美元，但难以从现有伙伴获得足够芯片和[[ai-data-center|数据中心]]，遂转向同为竞争对手[[openai|OpenAI]]重要盟友的英伟达和[[microsoft|微软]]，并于去年11月签署首批重大协议。黄仁勋在Dwarkesh播客上承认，Alphabet和[[amazon|亚马逊]]在投资上比英伟达更积极，“那是我的失误。”未发生的投资也带来其他后果：Anthropic对这两家开发的、旨在与英伟达竞争的芯片表现出更强烈的兴趣，并在招股书中将“多芯片计算方式”列为提升财务表现的关键竞争优势。达里奥·阿莫迪今年1月在世界经济论坛上说，允许英伟达[[chip-export-controls|向中国公司出售芯片]]，相当于美国为了“给波音公司带来一些利润”而允许向朝鲜出售核武器。此次上市最多可筹集1000亿美元，以帮助支付向英伟达以及为Anthropic提供算力的公司（包括[[spacex|SpaceX]]）采购先进芯片的费用。",
     ],
     timeline: [
       {
@@ -907,7 +907,7 @@ export const studies: Record<string, Study> = {
         event: "Anthropic去年9月那个季度的销售额",
       },
     ],
-    terms: ["anthropic", "nvidia", "ipo", "openai", "microsoft", "chip-export-controls", "spacex"],
+    terms: ["anthropic", "nvidia", "ipo", "openai", "microsoft", "chip-export-controls", "spacex", "ai-data-center", "amazon"],
     questions: [
       "英伟达计划在上市完成后投资多少？这大约相当于Anthropic本月新筹资的多少？",
       "IPO估值可能高达多少、最多筹集多少？英伟达过去一周蒸发了多少市值？",
@@ -936,7 +936,7 @@ export const studies: Record<string, Study> = {
         event: "截至这一天，Planet Labs和Vantor仍限制加沙和黎巴嫩南部图像",
       },
     ],
-    terms: ["iran-war", "info-vacuum"],
+    terms: ["iran-war", "info-vacuum", "amazon"],
     questions: [
       "Planet Labs在什么质询之后发邮件限制图像？它说自己是在应谁的要求？",
       "截至11月1日，哪些公司仍在限制哪些地方的图像？记者追问的女子小学死亡人数是多少？",
@@ -1043,7 +1043,7 @@ export const studies: Record<string, Study> = {
         event: "40项限制性公投中位于俄亥俄州的数量",
       },
     ],
-    terms: ["ai-data-center", "third-party-audit"],
+    terms: ["ai-data-center", "third-party-audit", "chip-export-controls", "frontier-model"],
     questions: [
       "11月3日有多少项数据中心地方公投？其中多少项倾向设限？哪个州是例外？",
       "皮夸市的禁令针对多大用电需求？认为数据中心监管不足的民主党人和共和党人分别占多少？",
@@ -1080,7 +1080,7 @@ export const studies: Record<string, Study> = {
         event: "Anthropic第三季度营收，较第二季度增长47%",
       },
     ],
-    terms: ["openai", "annualized-revenue", "burn-rate", "anthropic", "coding-agent"],
+    terms: ["openai", "annualized-revenue", "burn-rate", "anthropic", "coding-agent", "ai-agent"],
     questions: [
       "OpenAI第三季度营收是多少、较上一季增长多少？它寻求以多少估值融资？",
       "Anthropic第三季度营收是多少？OpenAI第三季度付费用户接近多少，当季新增了多少付费用户？",
@@ -1117,7 +1117,7 @@ export const studies: Record<string, Study> = {
         event: "加尔曼所称自动路由在部分工程工作中降低费用的幅度",
       },
     ],
-    terms: ["aws", "anthropic", "openai", "coding-agent", "token", "amazon", "nvidia", "microsoft"],
+    terms: ["aws", "anthropic", "openai", "coding-agent", "token", "amazon", "nvidia", "microsoft", "ai-agent", "frontier-model"],
     questions: [
       "HubSpot工程师经常使用内部工具的比例从年初的多少升到9月下旬的多少？Workday的月度起点预算是多少？",
       "苹果和微软分别怎样调整了工程师预算？加尔曼说自动路由把部分工程费用降低了多少？",
@@ -1126,7 +1126,7 @@ export const studies: Record<string, Study> = {
   24: {
     background: [
       "《信息报》报道，洛杉矶企业Cleverly的首席执行官使用谷歌搜索广告已有七年，大约八个月前发现每天约2000美元的预算有一部分花不出去。10月29日，也就是Alphabet公布第三季度搜索广告同比增速从第二季度的17%放缓至12%的次日，股价下跌近13%。首席商务官菲利普·辛德勒将部分放缓归因于“人工智能模式”变现较弱。搜索广告是每年2245亿美元的业务。[[openai|OpenAI]]也在进入广告市场，Meta的广告收入增速已达到谷歌搜索广告的两倍以上。",
-      "曾在谷歌广告产品部门工作的弗雷德·瓦拉伊斯根据Optmyzr管理的约2.1万个账户估算，第三季度广告点击转化为销售的比例较第二季度下降1.4%，广告支出回报率下降2.9%，第二季度回报率曾下降3.8%。谷歌称，人工智能模式中的查询大约是传统搜索的三倍长。公司9月发布了用[[gemini|Gemini]] Omni和Nano Banana生成广告图像和视频的Asset Studio，并在探索收购用于制作广告的人工智能工具。Meta的[[muse|Muse]]智能体并不会在主社交信息流里插入与视频和帖子抢位的广告。",
+      "曾在谷歌广告产品部门工作的弗雷德·瓦拉伊斯根据Optmyzr管理的约2.1万个账户估算，第三季度广告点击转化为销售的比例较第二季度下降1.4%，广告支出回报率下降2.9%，第二季度回报率曾下降3.8%。谷歌称，人工智能模式中的查询大约是传统搜索的三倍长。公司9月发布了用[[gemini|Gemini]] Omni和Nano Banana生成广告图像和视频的Asset Studio，并在探索收购用于制作广告的人工智能工具。Meta的[[muse|Muse]][[ai-agent|智能体]]并不会在主社交信息流里插入与视频和帖子抢位的广告。",
     ],
     timeline: [
       {
@@ -1154,7 +1154,7 @@ export const studies: Record<string, Study> = {
         event: "谷歌所称人工智能模式中的查询相对传统搜索的长度",
       },
     ],
-    terms: ["openai", "gemini", "muse"],
+    terms: ["openai", "gemini", "muse", "ai-agent"],
     questions: [
       "第三季度搜索广告增速从第二季度的多少放缓到多少？公布次日股价跌了多少？",
       "Optmyzr样本里，第三季度转化率和广告支出回报率分别下降了多少？人工智能模式的查询大约是传统搜索的几倍长？",

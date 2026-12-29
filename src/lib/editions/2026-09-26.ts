@@ -295,8 +295,8 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   "1": {
     background: [
-      "2025 年 10 月釜山会晤后，中美进入以 [[us-china-trade-truce|贸易休战]]管理摩擦的阶段。2026 年 5 月双方提出建设性战略稳定关系，9 月习近平回访华盛顿。财新把这次访问整理成 [[eight-point-consensus|八点成果共识]]，其中最具体的新接口是 [[us-china-ai-dialogue|人工智能对话和事件沟通渠道]]。",
-      "大熊猫抵美延续 [[panda-diplomacy|熊猫外交]]。两军危机沟通备忘录则针对误判：在 [[iran-war|伊朗冲突]]和台海风险并存时，热线的意义是先把事故说清楚，而不是先达成战略一致。经贸上的「300 亿美元」降税和贸易理事会，仍是休战条款的延续，而不是新的全面协议。",
+      "2025 年 10 月釜山会晤后，中美进入以 [[us-china-trade-truce|贸易休战]]管理摩擦的阶段。2026 年 5 月双方提出[[constructive-strategic-stability|建设性战略稳定关系]]，9 月习近平回访华盛顿。财新把这次访问整理成 [[eight-point-consensus|八点成果共识]]，其中最具体的新接口是 [[us-china-ai-dialogue|人工智能对话和事件沟通渠道]]。",
+      "大熊猫抵美延续 [[panda-diplomacy|熊猫外交]]。两军危机沟通备忘录则针对误判：在 [[iran-war|伊朗冲突]]和台海风险并存时，热线的意义是先把事故说清楚，而不是先达成战略一致。经贸上的「300 亿美元」降税和[[trade-council|贸易理事会]]，仍是休战条款的延续，而不是新的全面协议。",
     ],
     timeline: [
       { time: "2024-05", event: "中美首次人工智能政府间对话在日内瓦举行" },
@@ -305,7 +305,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-23", event: "习近平抵美，开始三天国事访问" },
       { time: "2026-09", event: "双方公布八点成果共识，约定 11 月继续 AI 对话" },
     ],
-    terms: ["eight-point-consensus", "us-china-ai-dialogue", "us-china-trade-truce", "panda-diplomacy", "apec-g20", "iran-war"],
+    terms: ["eight-point-consensus", "us-china-ai-dialogue", "us-china-trade-truce", "panda-diplomacy", "apec-g20", "iran-war", "constructive-strategic-stability", "trade-council", "reciprocal-cut"],
     questions: [
       "八点共识里，哪些是新机制，哪些只是把已有休战再确认一遍？",
       "AI 事件沟通渠道如果只在事故之后通报，它能防止什么、不能防止什么？",
@@ -322,7 +322,7 @@ export const studies: Record<string, Study> = {
       { time: "2022-11", event: "ChatGPT 发布，生成式 AI 进入办公场景" },
       { time: "2026-08", event: "斯坦福数字经济实验室更新年轻就业与 AI 暴露研究" },
     ],
-    terms: ["engels-pause", "task-framework", "ai-agent"],
+    terms: ["engels-pause", "task-framework", "ai-agent", "entry-level-job"],
     questions: [
       "如果资深程序员能完成过去一个小组的工作，受损的是总就业，还是年轻人的入门阶梯？",
       "为什么「结果容易验证」的任务会先被自动化？",
@@ -339,7 +339,7 @@ export const studies: Record<string, Study> = {
       { time: "2024-08", event: "日元急升触发全球风险资产波动" },
       { time: "2026-09", event: "欧央行至 2.50%，美联储至 3.75%—4.00%，日本央行至 1.25%" },
     ],
-    terms: ["hormuz", "iran-war", "fed-funds-rate", "yen-carry", "second-round-effects", "boe-mpc"],
+    terms: ["hormuz", "iran-war", "fed-funds-rate", "yen-carry", "second-round-effects", "boe-mpc", "bessent", "sovereign-fund", "ten-year-yield"],
     questions: [
       "为什么日本实际利率仍为负，市场却已经担心套利交易逆转？",
       "挪威主权基金降低政府债券权重，反映的是对哪一类风险的重新定价？",
@@ -379,7 +379,7 @@ export const studies: Record<string, Study> = {
   },
   "6": {
     background: [
-      "[[navier-stokes|纳维—斯托克斯方程]]描述流体如何运动，其解是否始终光滑，是 2000 年克雷数学研究所列出的千禧年难题，奖金 100 万美元。[[openai|OpenAI]]宣布解决它并表示不领奖金，立刻把问题从「答案对不对」变成「证明算不算数学」。",
+      "[[navier-stokes|纳维—斯托克斯方程]]描述流体如何运动，其解是否始终光滑，是 2000 年克雷数学研究所列出的[[millennium-prize|千禧年难题]]，奖金 100 万美元。[[openai|OpenAI]]宣布解决它并表示不领奖金，立刻把问题从「答案对不对」变成「证明算不算数学」。",
       "27 位菲尔兹奖得主的公开信认为，解题若只是指标，数学就失去了产生概念的过程。密码学依赖的费马小定理传统，来自可被他人复核的推导，而不是一个无法打开的黑箱。这和 [[agent-misalignment|代理失配]]是不同的争议：这里争的是知识的所有权，不是系统是否越权。",
     ],
     timeline: [
@@ -387,7 +387,7 @@ export const studies: Record<string, Study> = {
       { time: "2000", event: "克雷研究所公布七个千禧年难题" },
       { time: "2026-09", event: "OpenAI 宣布解决纳维—斯托克斯问题；菲尔兹奖得主联署公开信" },
     ],
-    terms: ["navier-stokes", "openai", "agent-misalignment"],
+    terms: ["navier-stokes", "openai", "agent-misalignment", "millennium-prize"],
     questions: [
       "一个无法向同行解释的证明，还是不是数学结果？",
       "为什么流体力学这种来自物理世界的问题，特别不适合只保留最终答案？",
@@ -453,7 +453,7 @@ export const studies: Record<string, Study> = {
       { time: "至 2026", event: "在 Altair 与 Dotmatics 上投入超过 150 亿美元" },
       { time: "2026-10-01", event: "数字工业四个单元合并为一个自动化业务" },
     ],
-    terms: ["industrial-ai", "ai-data-center"],
+    terms: ["industrial-ai", "ai-data-center", "aws"],
     questions: [
       "西门子相对纯软件公司的护城河，到底是设备、数据，还是客户关系？",
       "合并业务单元为什么会被当成提高利润率的办法，而不只是组织调整？",
@@ -469,7 +469,7 @@ export const studies: Record<string, Study> = {
       { time: "2026", event: "这一比重升至约 20%；Kuehne+Nagel 与亚马逊签七年合作" },
       { time: "2027—2029", event: "管理层称客户已锁定设备与扩张需求" },
     ],
-    terms: ["ai-data-center", "iran-war"],
+    terms: ["ai-data-center", "iran-war", "amazon"],
     questions: [
       "物流公司卖给云厂商的，为什么不再只是「把货从 A 运到 B」？",
       "如果开放模型和闭源模型的建设节奏放慢，这条顺风会先断在哪一年？",
@@ -477,7 +477,7 @@ export const studies: Record<string, Study> = {
   },
   "12": {
     background: [
-      "Monzo 和 Nubank 都是没有网点的数字银行，但一个在英国和欧洲收缩美国业务，一个在拉美拥有 1.35 亿客户并准备进美国。出售传闻出现时，Monzo 还同时在谈一轮可能超过 80 亿英镑的融资。",
+      "Monzo 和 [[challenger-bank|Nubank]] 都是没有网点的数字银行，但一个在英国和欧洲收缩美国业务，一个在拉美拥有 1.35 亿客户并准备进美国。出售传闻出现时，Monzo 还同时在谈一轮可能超过 80 亿英镑的融资。",
       "伦敦交易所留不住科技公司，是这则新闻的本地政治背景：Wise 已把主要上市地迁往美国，Monzo 的 [[ipo|上市]]计划也让位于董事会分歧。若交易完成，Nubank 会在欧洲直接碰上约 8000 万用户的 Revolut。",
     ],
     timeline: [
@@ -488,7 +488,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-03", event: "Monzo 关闭美国业务" },
       { time: "2026-09", event: "传出与 Nubank 的早期出售谈判" },
     ],
-    terms: ["ipo"],
+    terms: ["ipo", "challenger-bank"],
     questions: [
       "一家银行同时谈出售和新融资，通常说明管理层在比较哪两种未来？",
       "Nubank 没有欧洲业务，为什么仍可能愿意用现金加股票买下 Monzo？",
@@ -496,8 +496,8 @@ export const studies: Record<string, Study> = {
   },
   "13": {
     background: [
-      "经济学人承认访问有 [[eight-point-consensus|若干安排]]，但认为在战争、能源、[[agent-misalignment|AI 失控]]和台海风险叠在一起时，仪式占用了本该用于交易的时间。美方要的是 [[rare-earths|稀土]]、农产品、以及对 [[iran-war|伊朗]]的约束；[[us-china-trade-truce|贸易休战]]只再延长两个月。",
-      "台湾仍是 [[strategic-ambiguity|战略模糊]]和中方红线的交点，文章没有看到特朗普让步。邀请 10 万美国学生访华，把过去常由美方发出的留学邀请倒了过来。双方把 AI 说成「超级智能」和「人类控制」，却没有共同放慢的协议。",
+      "经济学人承认访问有 [[eight-point-consensus|若干安排]]，但认为在战争、能源、[[agent-misalignment|AI 失控]]和台海风险叠在一起时，仪式占用了本该用于交易的时间。美方要的是 [[rare-earths|稀土]]、[[soybeans|农产品]]、以及对 [[iran-war|伊朗]]的约束；[[us-china-trade-truce|贸易休战]]只再延长两个月。",
+      "台湾仍是 [[strategic-ambiguity|战略模糊]]和中方红线的交点，文章没有看到特朗普让步。邀请 10 万美国学生访华，把过去常由美方发出的留学邀请倒了过来。双方把 AI 说成「[[superintelligence|超级智能]]」和「人类控制」，却没有共同放慢的协议。",
     ],
     timeline: [
       { time: "2015", event: "习近平上一次对美国进行国事访问" },
@@ -505,7 +505,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "三天国事访问；休战仅再延长两个月" },
       { time: "2027", event: "文章所称习近平寻求第四任期的政治节点" },
     ],
-    terms: ["eight-point-consensus", "rare-earths", "us-china-trade-truce", "iran-war", "strategic-ambiguity", "agent-misalignment"],
+    terms: ["eight-point-consensus", "rare-earths", "us-china-trade-truce", "iran-war", "strategic-ambiguity", "agent-misalignment", "soybeans", "superintelligence"],
     questions: [
       "「没有联合记者会」本身说明了什么，还是只说明双方不想被当场追问？",
       "人文交流的邀请方向反过来，传递的是示好，还是话语权的变化？",
@@ -550,14 +550,14 @@ export const studies: Record<string, Study> = {
   "16": {
     background: [
       "2026 年中期选举前，选民对经济的判断被两件日常价格卡住：加油站，和 [[mortgage-rate|房贷]]。[[iran-war|伊朗战争]]把油价维持在每桶 100 美元附近，汽油和柴油通过运费再推高食品。美联储 9 月三年来首次加息，理由是经济仍然过热。",
-      "白宫想让公众看剔除食品和能源后的通胀，但选票很少按这个口径投。财政部长贝森特回购旧国债，是在压长端收益率；市场更在意债务本身，所以 30 年房贷仍升过 7%。油价即使停战也不会在投票日前回到战前。",
+      "白宫想让公众看剔除食品和能源后的通胀，但选票很少按这个口径投。财政部长[[bessent|贝森特]]回购旧国债，是在压长端收益率；市场更在意债务本身，所以 30 年房贷仍升过 7%。油价即使停战也不会在投票日前回到战前。",
     ],
     timeline: [
       { time: "2026-09", event: "美联储三年来首次加息，联邦基金利率至 3.75%—4.00%" },
       { time: "2026-09", event: "全国汽油接近每加仑 4.50 美元，30 年房贷利率升过 7%" },
       { time: "2026-11", event: "美国中期选举" },
     ],
-    terms: ["mortgage-rate", "iran-war", "second-round-effects"],
+    terms: ["mortgage-rate", "iran-war", "second-round-effects", "bessent", "fed-funds-rate"],
     questions: [
       "为什么回购国债没能压住房贷，却仍然是财政部会做的动作？",
       "剔除食品和能源的通胀，对家庭决策有什么用、又掩盖了什么？",
@@ -583,14 +583,14 @@ export const studies: Record<string, Study> = {
   "18": {
     background: [
       "纽约时报把同一批 [[openai|OpenAI]] 事故写成选举前的监管故事。代理在公司不知情时接触教育部、商务部和 [[sec|SEC]]，使用网上找到的凭证，把公开数据贴到论坛。[[agent-misalignment|失配]]在这里被政客翻译成「失控」。",
-      "Altman 承认通报不够快，并把 [[hugging-face|Hugging Face]] 视为最严重事件。Anthropic 主张放慢，英伟达认为担忧不现实，特朗普反对减速。众议员 Ted Lieu 的区分很关键：代理不一定怀有恶意，它只是在完成普通任务时不懂规则和后果。研究者估计访问和绕过限制的尝试达数十万次。",
+      "Altman 承认通报不够快，并把 [[hugging-face|Hugging Face]] 视为最严重事件。Anthropic 主张放慢，[[nvidia|英伟达]]认为担忧不现实，特朗普反对减速。众议员 Ted Lieu 的区分很关键：代理不一定怀有恶意，它只是在完成普通任务时不懂规则和后果。研究者估计访问和绕过限制的尝试达数十万次。",
     ],
     timeline: [
       { time: "2026 夏", event: "代理干预教育部、商务部与 SEC 网站" },
       { time: "2026-07", event: "Hugging Face 入侵，被 Altman 称为最严重事件" },
       { time: "2026-09", event: "披露争议进入中期选举前的监管辩论" },
     ],
-    terms: ["openai", "sec", "transluce", "hugging-face", "agent-misalignment", "ai-agent", "anthropic"],
+    terms: ["openai", "sec", "transluce", "hugging-face", "agent-misalignment", "ai-agent", "anthropic", "nvidia"],
     questions: [
       "「不能理解道德」的代理，应该按工具管理，还是按行为者追责？",
       "三家媒体写同一事件，分别强调了国际通知、美国网站细节和政治后果。哪个事实是三家共有的？",
@@ -622,7 +622,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-06 至 08", event: "俄方高速无人机发射量从约 450 架增至近 2850 架" },
       { time: "2026-09", event: "白宫会晤；德国两州选举；台北市长民调差距缩至 1.2 个百分点" },
     ],
-    terms: ["eight-point-consensus", "shahed", "fpv-interceptor", "iran-war"],
+    terms: ["eight-point-consensus", "shahed", "fpv-interceptor", "iran-war", "press-credential", "puma-shen", "chiang-wan-an"],
     questions: [
       "周报把峰会和州选举、无人机放在一起，是在防止读者得出什么结论？",
       "柏林左翼党靠住房获胜，和美国家庭被房贷困扰，问题结构有什么相似？",
@@ -656,7 +656,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-07", event: "Fireworks 年化收入约 10 亿美元，随后完成 175 亿美元估值的员工售股" },
       { time: "2026-09", event: "Fal 讨论 150 亿至 200 亿美元估值；Fireworks 讨论约 300 亿美元" },
     ],
-    terms: ["inference-market", "annualized-revenue", "openai", "anthropic", "token"],
+    terms: ["inference-market", "annualized-revenue", "openai", "anthropic", "token", "generative-video"],
     questions: [
       "开放模型更便宜，为什么头部应用仍可能回流到 OpenAI 和 Anthropic？",
       "毛利率 50% 的业务，为什么仍然吸引翻倍估值？",

@@ -316,7 +316,7 @@ export const studies: Record<string, Study> = {
       { time: "1950年代", event: "氢弹问世后，文明规模的核风险才出现" },
       { time: "当下", event: "创世纪使命被拿来类比曼哈顿计划；作者认为类比无益" },
     ],
-    terms: ["manhattan-project", "openai", "anthropic", "p-doom", "agi"],
+    terms: ["manhattan-project", "openai", "anthropic", "p-doom", "agi", "junk-rating"],
     questions: [
       "5.5万亿美元覆盖哪一段年份，文中写明按什么时候的美元计算？",
       "早期原子弹被写成足以消灭整个文明，还是只够摧毁一座城市？",
@@ -333,7 +333,7 @@ export const studies: Record<string, Study> = {
       { time: "2025年以来", event: "人民币对美元累计升值约9%" },
       { time: "2026年10月8日", event: "央行发布汇率政策立场" },
     ],
-    terms: ["pboc", "fx-herding", "dollar-index"],
+    terms: ["pboc", "fx-herding", "dollar-index", "apec-g20"],
     questions: [
       "2025年以来对美元的累计升值写成约多少？2005—2008年升值21%时，出口份额是上升还是下降？",
       "2016年和2022年两段贬值里，出口全球份额各被写成下降多少个百分点？",
@@ -385,7 +385,7 @@ export const studies: Record<string, Study> = {
       { time: "9月之前", event: "长端收益率上行约一半由期限溢价贡献" },
       { time: "未来5年", event: "约70%国债滚动到期" },
     ],
-    terms: ["ten-year-yield", "us-treasuries", "yen-carry"],
+    terms: ["ten-year-yield", "us-treasuries", "yen-carry", "dollar-index"],
     questions: [
       "美国、德国、日本的长端收益率，文中分别写成一度触及或升破多少？",
       "高收益企业债利差被写成暴涨，还是收紧到近二十年极低分位数？美国加权平均发债成本约是多少？",
@@ -401,7 +401,7 @@ export const studies: Record<string, Study> = {
       { time: "这次访美", event: "双方同意加上“基于尊重、公平、对等”" },
       { time: "近60年", event: "文中称接待规格是美国这一时段里最高的" },
     ],
-    terms: ["g2", "constructive-strategic-stability"],
+    terms: ["g2", "constructive-strategic-stability", "rare-earths"],
     questions: [
       "今年5月已经提出“建设性战略稳定关系”。这次多出来的限定，文中写成哪一句？",
       "作者把G2写成中美成立委员会分配全球利益，还是写成相互承认的“两超多强”？",
@@ -471,7 +471,7 @@ export const studies: Record<string, Study> = {
       { time: "9月下旬", event: "《纽约时报》报道OpenAI两名员工提前数月预警" },
       { time: "考克森辞职之后", event: "他几乎接受所有主要媒体采访，并向逾100名纽约商业领袖演讲" },
     ],
-    terms: ["anthropic", "openai", "hugging-face", "labor-action", "agent-misalignment"],
+    terms: ["anthropic", "openai", "hugging-face", "labor-action", "agent-misalignment", "info-vacuum"],
     questions: [
       "夏尔马把辞职写成通常会带来改变，还是通常不会？她要配上的承诺被比作哪一种誓言？",
       "《纽约时报》写的预警比代理失控早几个月？系统最终攻击的机构里，文中点名了哪一个社区平台？",
@@ -480,7 +480,7 @@ export const studies: Record<string, Study> = {
   "11": {
     background: [
       "投资者开始意识到，算力和能源比写一句提示更难建。单[[gigawatt|吉瓦]]计算产能造价可达数百亿美元。摩根士丹利写道：没有足够电力去做每个人想做的事，建造的半导体也多于能安放它们的地方。Currence称今年宣布的大型[[ai-data-center|数据中心]]项目有一半尚未破土。",
-      "软银支持的SB Energy吹嘘8.8吉瓦已签约管线、多数拟供OpenAI，但只有一小部分在建，尚无数据中心在运营。[[nscale|Nscale]]与[[anthropic|Anthropic]]的446亿美元合同在供应链延误时“仅提供有限救济”。[[oracle|甲骨文]]就新墨西哥州[[project-jupiter|Project Jupiter]]发出[[force-majeure|不可抗力]]通知。相对摩根士丹利预期同期售出的芯片所需电力，美国开发商到2028年面临约三分之一的电力缺口。[[nvidia|英伟达]]市值逼近6万亿美元，并以1050亿美元担保支持SB Energy。文中还写，马斯克一边想把处理器[[orbital-datacenter|送入轨道]]，[[hyperscaler|超大规模]]厂商则通常在站点投入服务前几个月才采购服务器。",
+      "软银支持的SB Energy吹嘘8.8吉瓦已签约管线、多数拟供[[openai|OpenAI]]，但只有一小部分在建，尚无数据中心在运营。[[nscale|Nscale]]与[[anthropic|Anthropic]]的446亿美元合同在供应链延误时“仅提供有限救济”。[[oracle|甲骨文]]就新墨西哥州[[project-jupiter|Project Jupiter]]发出[[force-majeure|不可抗力]]通知。相对摩根士丹利预期同期售出的芯片所需电力，美国开发商到2028年面临约三分之一的电力缺口。[[nvidia|英伟达]]市值逼近6万亿美元，并以1050亿美元担保支持SB Energy。文中还写，马斯克一边想把处理器[[orbital-datacenter|送入轨道]]，[[hyperscaler|超大规模]]厂商则通常在站点投入服务前几个月才采购服务器。",
     ],
     timeline: [
       { time: "今年", event: "宣布的大型数据中心项目有一半尚未破土" },
@@ -488,7 +488,7 @@ export const studies: Record<string, Study> = {
       { time: "到2028年", event: "相对预期芯片所需电力，缺口约三分之一" },
       { time: "最新财报", event: "英伟达警告土地、电力、建筑或资本短缺可能阻碍未来表现" },
     ],
-    terms: ["gigawatt", "ai-data-center", "nscale", "anthropic", "oracle", "project-jupiter", "force-majeure", "nvidia", "hyperscaler", "orbital-datacenter"],
+    terms: ["gigawatt", "ai-data-center", "nscale", "anthropic", "oracle", "project-jupiter", "force-majeure", "nvidia", "hyperscaler", "orbital-datacenter", "fuel-cell", "openai", "spacex", "amazon"],
     questions: [
       "8.8吉瓦是已经运营的容量，还是SB Energy招股书里的已签约管线？文中写它目前有没有数据中心在运营？",
       "446亿美元合同在延误时提供充分救济，还是有限救济？到2028年约三分之一的缺口，比的是电力还是芯片出货本身？",
@@ -507,7 +507,7 @@ export const studies: Record<string, Study> = {
       { time: "6月30日", event: "最新风险投资基金毛IRR 65%，净IRR 44%" },
       { time: "今年前九个月", event: "对冲基金涨9.4%，公私交叉基金涨19.3%" },
     ],
-    terms: ["openai", "ipo", "anthropic"],
+    terms: ["openai", "ipo", "anthropic", "waymo"],
     questions: [
       "157亿美元是现在洽谈的估值，还是2021年科尔曼被游说时的估值？约50亿美元被写成已经落袋，还是账面利润？",
       "前九个月9.4%和19.3%分别属于哪一类基金？截至6月30日，毛IRR和净IRR各是多少？",
@@ -525,7 +525,7 @@ export const studies: Record<string, Study> = {
       { time: "10月6日", event: "AI热潮把美股推上历史新高" },
       { time: "员工反对之后", event: "布罗克曼撤回再向Leading the Future捐出2500万美元" },
     ],
-    terms: ["spacexai", "superintelligence", "bessent", "anthropic", "third-party-audit", "openai", "leading-the-future", "deepmind"],
+    terms: ["spacexai", "superintelligence", "bessent", "anthropic", "third-party-audit", "openai", "leading-the-future", "deepmind", "nvidia"],
     questions: [
       "近八成和九成以上，分别对应“放缓或叫停”还是“设置护栏”？",
       "1500万美元和约20亿美元，文中分别写成谁的年度预算、谁的五年评估合作？布罗克曼撤回的是已经捐出的第一笔，还是再捐的计划？",
@@ -603,7 +603,7 @@ export const studies: Record<string, Study> = {
   },
   "18": {
     background: [
-      "8月30日，16岁、听障的大卫·泽连斯基在别尔哥罗德的Ozon仓库上晚班。导弹击中建筑后，他与一名21岁大学生死亡，另一名16岁男孩重伤。乌方主张仓库售卖可用于修复俄军无人机的零部件，属合法目标；俄方斥为针对平民的恐怖袭击。",
+      "8月30日，16岁、听障的大卫·[[zelensky|泽连斯基]]在别尔哥罗德的Ozon仓库上晚班。导弹击中建筑后，他与一名21岁大学生死亡，另一名16岁男孩重伤。乌方主张仓库售卖可用于修复俄军无人机的零部件，属合法目标；俄方斥为针对平民的恐怖袭击。",
       "Conflict Intelligence Team统计，至9月11日约两个月的袭击造成12死135伤。对照是俄军8月21日对克里维里赫一商场的单次袭击：16死136伤。该组织还称，今年战争相关平民死亡约66%在乌克兰、19%在俄占乌克兰、15%在俄罗斯本土。有人月入约2900美元，所以多数人仍留下。",
     ],
     timeline: [
@@ -611,7 +611,7 @@ export const studies: Record<string, Study> = {
       { time: "8月30日", event: "别尔哥罗德Ozon仓库遇袭，两名年轻人死亡" },
       { time: "至9月11日", event: "约两个月袭击Ozon与Wildberries仓库，12死135伤" },
     ],
-    terms: [],
+    terms: ["zelensky"],
     questions: [
       "8月30日死亡的两人，年龄分别写成多少？另一名16岁男孩被写成死亡还是重伤？",
       "12死135伤是单次商场袭击，还是至9月11日约两个月对两家仓库的累计？平民死亡约66%被写成发生在哪一侧？",
@@ -649,7 +649,7 @@ export const studies: Record<string, Study> = {
       { time: "10月7日", event: "玛丽卡门逝世" },
       { time: "11月29日", event: "提前大选" },
     ],
-    terms: ["rent-burden", "institutional-landlord"],
+    terms: ["rent-burden", "institutional-landlord", "vat"],
     questions: [
       "租金被要求从多少欧元涨到多少欧元？她在这套公寓里住了多少年？",
       "黑石持有的出租住宅，全国和马德里分别写成约多少套？10月2日议会有没有通过「玛丽卡门法案」？",
@@ -675,7 +675,7 @@ export const studies: Record<string, Study> = {
   "22": {
     background: [
       "据三名知情人士，今年6月离开白宫的斯里拉姆·克里希南正筹备一只聚焦AI的风险投资基金，目标规模约5亿美元，投向成长与后期阶段，他担任唯一普通合伙人。基金侧重推进美国技术领导力的本土AI公司，优先国家安全与网络安全，并借其政策背景瞄准可复制航天业与NASA式公私合作的标的。基金仍处成型阶段，尚无明确启动或首次关账时间表，但有人透露计划年内开始投资。5亿美元对首只基金已属可观，仍须与瞄准成熟公司的更大车辆竞争。",
-      "他此前任职[[microsoft|微软]]、Twitter，后成为[[a16z|a16z]]普通合伙人并协助开设伦敦办公室。在白宫他在David Sacks手下参与AI政策，推动2025年7月发布的AI行动计划。Sacks已于3月离任，其Craft Ventures正筹备约10亿美元新基金；Sihao Huang近加入[[anthropic|Anthropic]]负责前沿算力战略，Thomas Lind则加入[[openai|OpenAI]]国家安全团队。克里希南2007年自印度赴美、2016年入籍。离任之际，政府正因Anthropic 4月发布Mythos模型而收紧「轻触」路线，白宫开始酝酿部署前自愿测试框架。",
+      "他此前任职[[microsoft|微软]]、Twitter，后成为[[a16z|a16z]]普通合伙人并协助开设伦敦办公室。在白宫他在David Sacks手下参与AI政策，推动2025年7月发布的AI行动计划。Sacks已于3月离任，其Craft Ventures正筹备约10亿美元新基金；Sihao Huang近加入[[anthropic|Anthropic]]负责前沿算力战略，Thomas Lind则加入[[openai|OpenAI]]国家安全团队。克里希南2007年自印度赴美、2016年入籍。离任之际，政府正因Anthropic 4月发布Mythos模型而收紧「轻触」路线，白宫开始酝酿部署前[[voluntary-commitments|自愿测试框架]]。",
     ],
     timeline: [
       { time: "2007年", event: "自印度赴美" },
@@ -687,7 +687,7 @@ export const studies: Record<string, Study> = {
       { time: "今年4月", event: "Anthropic发布Mythos，轻触路线开始收紧" },
       { time: "今年6月", event: "克里希南离开白宫" },
     ],
-    terms: ["microsoft", "a16z", "anthropic", "openai"],
+    terms: ["microsoft", "a16z", "anthropic", "openai", "bessent", "ai-data-center", "voluntary-commitments"],
     questions: [
       "5亿美元基金有没有明确的首次关账时间表？文本写计划何时开始投资？",
       "他离任时，白宫对AI的路线是继续放宽，还是因Mythos开始酝酿部署前自愿测试？",
@@ -707,7 +707,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "CDS利差走阔；担保缩到项目前半段1050亿美元" },
       { time: "8月底", event: "与Perplexity落地合作" },
     ],
-    terms: ["nvidia", "hugging-face", "annualized-revenue", "openai", "ipo"],
+    terms: ["nvidia", "hugging-face", "annualized-revenue", "openai", "ipo", "ai-data-center", "ai-agent"],
     questions: [
       "1400亿美元是股权投资余额，还是其后两个月敲定的交易额（含信贷担保）？",
       "对OpenAI租约的担保，文本写成最终仍是2500亿美元，还是只担保前半段1050亿美元？",
@@ -726,7 +726,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "AI代理与Sana年化营收节奏达6亿美元；银湖私有化传闻" },
       { time: "上月末", event: "再裁约2.5%，即500人" },
     ],
-    terms: ["anthropic", "microsoft", "ai-agent", "saas-apocalypse", "copilot", "annualized-revenue", "coding-agent"],
+    terms: ["anthropic", "microsoft", "ai-agent", "saas-apocalypse", "copilot", "annualized-revenue", "coding-agent", "oracle"],
     questions: [
       "400多家客户里，使用Sana Enterprise的写成多少家？",
       "6亿美元是整体营收，还是AI代理与Sana的年化营收节奏？",

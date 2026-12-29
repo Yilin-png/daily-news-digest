@@ -348,6 +348,7 @@ export const studies: Record<string, Study> = {
       "mortgage-rate",
       "yen-carry",
       "ten-year-yield",
+      "carry-trade",
     ],
     questions: [
       "9月中东原油日出口恢复到多少万桶？相对战前约1880万桶，仍缺大约多少万桶？",
@@ -469,7 +470,7 @@ export const studies: Record<string, Study> = {
   },
   5: {
     background: [
-      "大型基金经理告诉英国《金融时报》，固定收益投资者在周二投票前转向场边观望。普信的格雷格·彼得斯称之为“暂停时刻”，并说本轮[[midterm-convention|中期选举]]是很长很长时间以来最具分量的一届。纳斯达克100指数周五已跌入技术性回调；Alphabet、亚马逊与Meta本周公布了逊于预期的三季报，并详述仍需筹集的巨额资金。",
+      "大型基金经理告诉英国《金融时报》，固定收益投资者在周二投票前转向场边观望。普信的格雷格·彼得斯称之为“暂停时刻”，并说本轮[[midterm-convention|中期选举]]是很长很长时间以来最具分量的一届。纳斯达克100指数周五已跌入技术性回调；Alphabet、[[amazon|亚马逊]]与Meta本周公布了逊于预期的三季报，并详述仍需筹集的巨额资金。",
       "摩根士丹利投资管理的维沙尔·坎杜贾以分裂国会为基本情形，整体对债市偏多，因为财政约束可能加强。他认为共和党大胜“或最偏空”，而且“市场几乎未计价”。纽约梅隆的杰森·格拉内特说，州长结果对[[ai-data-center|数据中心]]建设意义更大，两大数据中心枢纽得克萨斯与俄亥俄的州长选情胶着。",
     ],
     timeline: [
@@ -499,6 +500,7 @@ export const studies: Record<string, Study> = {
       "ai-data-center",
       "hyperscaler",
       "ten-year-yield",
+      "amazon",
     ],
     questions: [
       "彼得斯如何形容投票前的债市？他如何评价本轮中期选举的分量？",
@@ -545,7 +547,7 @@ export const studies: Record<string, Study> = {
   7: {
     background: [
       "贷款机构开始挑标的、收紧条款。知情人士称，[[coreweave|CoreWeave]]、Nebius与[[nscale|Nscale]]等靠大举借债出售算力的[[neocloud|新兴云]]，最近几周实际上已无法在债券市场融资。即便[[spacex|SpaceX]]与Meta发行的债券也在大幅折价。SpaceX上周完成400亿美元AI芯片融资，数小时后博通敲定630亿美元交易，向[[anthropic|Anthropic]]出租芯片。",
-      "美国银行称，美国企业债市场中AI相关债务发行2025年达3940亿美元，今年截至10月中旬达6550亿美元，分析人士预计明年新发行接近1万亿美元。CoreWeave今年早些时候以9.75%票面发行的债券，二级收益率已超15%。Alphabet周四市值蒸发约5000亿美元；英特尔周五暴跌29%；纳斯达克综合指数跌2.9%。Lambda把新一轮目标估值从145亿美元下调至130亿美元。",
+      "美国银行称，美国企业债市场中AI相关债务发行2025年达3940亿美元，今年截至10月中旬达6550亿美元，分析人士预计明年新发行接近1万亿美元。CoreWeave今年早些时候以9.75%票面发行的债券，二级收益率已超15%。Alphabet周四市值蒸发约5000亿美元；英特尔周五暴跌29%；纳斯达克综合指数跌2.9%。[[lambda|Lambda]]把新一轮目标估值从145亿美元下调至130亿美元。",
     ],
     timeline: [
       {
@@ -582,6 +584,11 @@ export const studies: Record<string, Study> = {
       "anthropic",
       "hyperscaler",
       "ai-data-center",
+      "openai",
+      "gigawatt",
+      "oracle",
+      "microsoft",
+      "lambda",
     ],
     questions: [
       "美银称今年截至10月中旬AI相关债务发行达到多少亿美元？明年新发行预计接近多少？",
@@ -591,7 +598,7 @@ export const studies: Record<string, Study> = {
   8: {
     background: [
       "《纽约时报》上周四报道，美国官员担忧一项以[[nvidia|英伟达]]首席执行官黄仁勋为目标的中国间谍计划。在Alice Huang执掌新加坡云计算公司Megaspeed期间，美国情报部门因怀疑她为中国情报人员而实施监视。数月来Megaspeed屡被指涉嫌违反针对英伟达最高性能芯片的[[chip-export-controls|出口管制]]。英伟达称，区域客户得到的是普通商业信息，去年针对转运芯片的指控已经过调查并被推翻。",
-      "黄仁勋上周四对彭博称，公司已核实Megaspeed没有把AI芯片运往中国，并说Alice Huang已不在Megaspeed任职。纽约大学的张正麒指出，现行高性能芯片出口规定基本上管不到通过云服务租用的算力。亚洲协会的李其则说，中国不一定需要拿到实物芯片，也可以经由东南亚数据中心的合法商业安排使用英伟达算力。",
+      "黄仁勋上周四对彭博称，公司已核实Megaspeed没有把AI芯片运往中国，并说Alice Huang已不在Megaspeed任职。纽约大学的张正麒指出，现行高性能芯片出口规定基本上管不到通过云服务租用的算力。亚洲协会的李其则说，中国不一定需要拿到实物芯片，也可以经由东南亚[[ai-data-center|数据中心]]的合法商业安排使用英伟达算力。",
     ],
     timeline: [
       {
@@ -619,6 +626,7 @@ export const studies: Record<string, Study> = {
       "nvidia",
       "chip-export-controls",
       "h200",
+      "ai-data-center",
     ],
     questions: [
       "时报报道把间谍担忧指向哪家新加坡云计算公司的哪位高管？",
@@ -668,7 +676,7 @@ export const studies: Record<string, Study> = {
   10: {
     background: [
       "苹果股价自6月末低点累计上涨约25%，市值增加约1万亿美元，前瞻市盈率约36倍，几乎是标普500的两倍，处于历史估值百分位的99%。华尔街预期财年第四季度营收增11%至1135亿美元、净利增6%至292亿美元。新[[foldable-iphone|折叠屏iPhone Duo]]起售价1999美元，彭博情报估计其或在2027财年贡献280亿至320亿美元销售。",
-      "上周Alphabet与亚马逊逊于预期的业绩令资金离开AI敞口，费城半导体指数周五暴跌7.2%，苹果仅跌1.2%。周五苹果以约5.03万亿美元市值自7月以来首次重夺全球市值第一。2026财年自由现金流料增逾40%至1415亿美元，而Alphabet、Meta与亚马逊的自由现金流预计仍为赤字。追踪的分析师里推荐买入者不足60%，苹果也是“七巨头”中唯一股价高于平均目标价的股票。",
+      "上周Alphabet与[[amazon|亚马逊]]逊于预期的业绩令资金离开AI敞口，费城半导体指数周五暴跌7.2%，苹果仅跌1.2%。周五苹果以约5.03万亿美元市值自7月以来首次重夺全球市值第一。2026财年自由现金流料增逾40%至1415亿美元，而Alphabet、Meta与亚马逊的自由现金流预计仍为赤字。追踪的分析师里推荐买入者不足60%，苹果也是“七巨头”中唯一股价高于平均目标价的股票。",
     ],
     timeline: [
       {
@@ -696,6 +704,9 @@ export const studies: Record<string, Study> = {
       "foldable-iphone",
       "hyperscaler",
       "wealth-effect",
+      "microsoft",
+      "amazon",
+      "nvidia",
     ],
     questions: [
       "苹果自6月末累计上涨大约多少，市值增加大约多少万亿美元？前瞻市盈率大约是多少倍？",
@@ -705,7 +716,7 @@ export const studies: Record<string, Study> = {
   11: {
     background: [
       "彭博根据已公布数据推算，标普500高管讨论三季报时，通胀及相关表述将被引用逾1100次；若兑现，将是2022年物价冲击以来最大的同比跃升。此次物价远低于当年CPI逾9%的高点，但[[iran-war|伊朗战争]]已推动燃料价格持续上行，剔除食品与能源后的核心CPI在10月亦高于预期。截至10月30日，约占市值61%的公司已公布业绩，1127次的估算由已录得的691次外推得出。",
-      "约58%的标普500成分股三季度净利率超出预期，为彭博情报数据中自2022年四季度以来最小比例之一。好时警告消费支出可能受财务压力影响，福特称明年利润将趋平，卡特彼勒也提到更高成本通胀。互换交易员已完全计价1月会议前[[fed-funds-rate|加息]]。EFG的丹尼尔·默里把临界点放在油价可持续地稳定在约每桶125美元上方。",
+      "约58%的标普500成分股三季度净利率超出预期，为彭博情报数据中自2022年四季度以来最小比例之一。好时警告消费支出可能受财务压力影响，福特称明年利润将趋平，卡特彼勒也提到更高成本通胀。互换交易员已完全计价1月会议前[[fed-funds-rate|加息]]。EFG的丹尼尔·默里把[[tipping-point|临界点]]放在油价可持续地稳定在约每桶125美元上方。",
     ],
     timeline: [
       {
@@ -734,6 +745,7 @@ export const studies: Record<string, Study> = {
       "fed-funds-rate",
       "second-round-effects",
       "pce",
+      "tipping-point",
     ],
     questions: [
       "推算的三季报通胀相关表述大约多少次？这个数字由已录得的多少次外推而来？",
@@ -803,6 +815,7 @@ export const studies: Record<string, Study> = {
       "anthropic",
       "hugging-face",
       "frontier-model",
+      "microsoft",
     ],
     questions: [
       "朝鲜去年盗取的加密货币大约是多少亿美元？10月29日币安被窃多少亿美元？",
@@ -919,6 +932,10 @@ export const studies: Record<string, Study> = {
       "open-weight-model",
       "embodied-ai",
       "chip-export-controls",
+      "ai-data-center",
+      "frontier-model",
+      "tencent",
+      "recursive-self-improvement",
     ],
     questions: [
       "弗里德曼给出的2025年中国贸易顺差是多少万亿美元？他预计今年会到多少？",
@@ -927,7 +944,7 @@ export const studies: Record<string, Study> = {
   },
   17: {
     background: [
-      "过去一个月，中国推动对数十项技术出口设限，范围包括无人机、人工智能模型与智能体，以及先进药物开发和太阳能电池板制造的部分工艺。印度正在用中国制造的盾构机在喜马拉雅挖隧道；从下月起，北京很可能得以决定印度还能不能买到这些机器。分析人士认为，这是在加倍押注“让中国工厂对世界不可或缺”，即便多国正在推动[[de-risking|去风险]]。",
+      "过去一个月，中国推动对数十项技术出口设限，范围包括无人机、人工智能模型与[[ai-agent|智能体]]，以及先进药物开发和太阳能电池板制造的部分工艺。印度正在用中国制造的盾构机在喜马拉雅挖隧道；从下月起，北京很可能得以决定印度还能不能买到这些机器。分析人士认为，这是在加倍押注“让中国工厂对世界不可或缺”，即便多国正在推动[[de-risking|去风险]]。",
       "清华学者孙成昊说，中国正在更系统地考虑哪些装备可以出口、卖给谁、最终用途是什么。复旦学者赵明昊担心[[rare-earths|稀土]]牌过于成功，美欧正抢建替代来源，所以这轮管制部分是为了建立新的杠杆。战略与国际研究中心的斯科特·肯尼迪则警告，对技术自给的执念会带来更慢的增长和更高的债务。印度的经验是，中国早在2024年、正式列入清单之前，就已经拖延盾构机出口。",
     ],
     timeline: [
@@ -958,6 +975,8 @@ export const studies: Record<string, Study> = {
       "de-risking",
       "us-china-trade-truce",
       "open-weight-model",
+      "us-china-trade-war",
+      "ai-agent",
     ],
     questions: [
       "这轮拟议出口限制覆盖哪些大类？盾构机的例子发生在哪条边境附近的工程上？",
@@ -1035,6 +1054,10 @@ export const studies: Record<string, Study> = {
       "pjm",
       "spacexai",
       "stargate",
+      "openai",
+      "anthropic",
+      "datacenter-nda",
+      "paxton",
     ],
     questions: [
       "盖洛普五月民调里，反对在自家附近建数据中心的美国人大约占多少？运营中的数据中心有多少座？",
@@ -1110,6 +1133,7 @@ export const studies: Record<string, Study> = {
       "talarico",
       "paxton",
       "midterm-convention",
+      "iran-war",
     ],
     questions: [
       "民主党要取得参议院51席多数，至少需要净增多少席？共和党目前占多少席？",
@@ -1118,7 +1142,7 @@ export const studies: Record<string, Study> = {
   },
   22: {
     background: [
-      "谷歌前人工智能负责人Sebastian Thrun与Adrian Aoun今年早些时候在旧金山创办Dulo，近日完成1.3亿美元种子轮。投资人包括前谷歌首席执行官Eric Schmidt、Kleiner Perkins董事长John Doerr，以及DST Global、Construct Capital和Lowercarbon Capital。Thrun创办过谷歌X，也参与早期的Google Brain，并启动了后来的Waymo。Aoun此前创办的Torch今年被[[openai|OpenAI]]收购。",
+      "谷歌前人工智能负责人Sebastian Thrun与Adrian Aoun今年早些时候在旧金山创办Dulo，近日完成1.3亿美元种子轮。投资人包括前谷歌首席执行官Eric Schmidt、Kleiner Perkins董事长John Doerr，以及DST Global、Construct Capital和Lowercarbon Capital。Thrun创办过谷歌X，也参与早期的Google Brain，并启动了后来的[[waymo|Waymo]]。Aoun此前创办的Torch今年被[[openai|OpenAI]]收购。",
       "Dulo要做“硬件设计基础模型”：用户按规格提示模型设计飞机或汽车，制造则留给别人。贝索斯的Prometheus、拉里·佩奇的Dynatomics走的是相近方向。[[gpt-6|GPT-6 Astra]]发布后，用户很快发现它擅长用工程软件做零件的CAD模型，但距离从零设计整辆车仍然很远。前Autodesk首席执行官Carl Bass正担任顾问。",
     ],
     timeline: [
@@ -1143,6 +1167,8 @@ export const studies: Record<string, Study> = {
       "openai",
       "gpt-6",
       "industrial-ai",
+      "anthropic",
+      "waymo",
     ],
     questions: [
       "Dulo这一轮种子融资是多少亿美元？文中点名的两位个人投资人是谁？",
@@ -1182,6 +1208,15 @@ export const studies: Record<string, Study> = {
       "ipo",
       "stargate",
       "pjm",
+      "openai",
+      "frontier-model",
+      "gigawatt",
+      "datacenter-nda",
+      "oracle",
+      "microsoft",
+      "nscale",
+      "amazon",
+      "nvidia",
     ],
     questions: [
       "36个州长选举州里，有多少个州至少一名主要提名人支持暂停？文章说有望影响到的胜负场次最多是多少？",
@@ -1221,6 +1256,10 @@ export const studies: Record<string, Study> = {
       "catl",
       "nvidia",
       "chip-export-controls",
+      "zhipu",
+      "openai",
+      "anthropic",
+      "xiaohongshu",
     ],
     questions: [
       "这一轮大约多少名投资人、合计出资多少亿元人民币？投后估值大约是多少亿元？国资占本轮的比例是多少？",

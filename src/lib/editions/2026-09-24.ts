@@ -326,7 +326,7 @@ export const studies: Record<string, Study> = {
       { time: "相较二季度", event: "删去「跨周期调节」，保留适度宽松和逆周期" },
       { time: "2026-09-24", event: "在岸人民币兑美元约 6.71，较 2025 年末升值超过 3.9%" },
     ],
-    terms: ["pboc", "fx-herding", "countercyclical", "cross-cycle", "six-nets", "onshore-yuan"],
+    terms: ["pboc", "fx-herding", "countercyclical", "cross-cycle", "six-nets", "onshore-yuan", "boe-mpc"],
     questions: [
       "升值的时候提醒羊群效应，和贬值的时候稳预期，用的是同一套工具吗？",
       "删掉「跨周期」之后，如果外部冲击超过一个季度，会议表述还剩什么抓手？",
@@ -360,7 +360,7 @@ export const studies: Record<string, Study> = {
       { time: "联大", event: "特朗普要求 125 个成员国退出 ICC" },
       { time: "峰会约 35 分钟", event: "高市先表达遗憾，后重申日本支持国际机构" },
     ],
-    terms: ["icc", "sovereignty-trap"],
+    terms: ["icc", "sovereignty-trap", "agent-misalignment"],
     questions: [
       "如果日本在安全上不能离开美国，公开支持 ICC 还算不算一种政策，还是只剩措辞？",
       "制裁一位法官和要求 125 国退出，对法院的伤害是同一种吗？",
@@ -386,7 +386,7 @@ export const studies: Record<string, Study> = {
   "6": {
     background: [
       "习近平抵达 [[state-welcome|安德鲁斯联合基地]]时，美国总统六十多年来第一次亲自到基地迎接外国领导人。同一天，原定 2026 年 11 月 10 日到期的 [[us-china-trade-truce|贸易休战]]被延到 2027 年 1 月 10 日。[[bessent|贝森特]]说中方准备了更大的贸易方案，但方案还没变成文本。",
-      "会谈清单上还有 AI 对话和台湾。[[strategic-ambiguity|战略模糊]]不会因为红毯改变。FT 把场面和实质拆开：接待规格服务来访一方的国内政治，贸易、台湾和 [[superintelligence|超级智能]]仍是没谈拢的部分。",
+      "会谈清单上还有 [[us-china-ai-dialogue|AI 对话]]和台湾。[[strategic-ambiguity|战略模糊]]不会因为红毯改变。FT 把场面和实质拆开：接待规格服务来访一方的国内政治，贸易、台湾和 [[superintelligence|超级智能]]仍是没谈拢的部分。",
     ],
     timeline: [
       { time: "2015", event: "习近平上一次访问华盛顿" },
@@ -394,7 +394,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-23", event: "习近平抵达安德鲁斯联合基地" },
       { time: "同日", event: "休战延长至 2027 年 1 月 10 日" },
     ],
-    terms: ["state-welcome", "us-china-trade-truce", "bessent", "strategic-ambiguity", "superintelligence"],
+    terms: ["state-welcome", "us-china-trade-truce", "bessent", "strategic-ambiguity", "superintelligence", "us-china-ai-dialogue", "us-china-trade-war"],
     questions: [
       "多出来的两个月休战，是谈判的进展，还是把到期日挪到峰会之后？",
       "史无前例的迎接，对北京国内受众和对华盛顿谈判代表，传递的是同一句话吗？",
@@ -470,7 +470,7 @@ export const studies: Record<string, Study> = {
   },
   "11": {
     background: [
-      "Vinod Khosla 是 OpenAI 的早期投资人，他反对放慢 AI，同时说行业把 [[ai-narrative|AI 叙事]]讲砸了：没有先讲医疗等下游成本下降，安全争议就占满了公共讨论。他担心的更危险情形，是敌对国家掌握带恶意意图的系统，这和 [[superintelligence|超级智能]]争论里的国家竞争是同一条线。",
+      "Vinod Khosla 是 [[openai|OpenAI]] 的早期投资人，他反对放慢 AI，同时说行业把 [[ai-narrative|AI 叙事]]讲砸了：没有先讲医疗等下游成本下降，安全争议就占满了公共讨论。他担心的更危险情形，是敌对国家掌握带恶意意图的系统，这和 [[superintelligence|超级智能]]争论里的国家竞争是同一条线。",
       "「保护人而不是只保护岗位」是他给出的政策方向。96 亿美元买下海鹰队、把体育直播当成对冲，则说明他自己的资产组合也在给 AI 世界留一条退路。叙事建议和投资行为可以分开看。",
     ],
     timeline: [
@@ -479,7 +479,7 @@ export const studies: Record<string, Study> = {
       { time: "同期", event: "财团以 96 亿美元收购西雅图海鹰队，创 NFL 出售纪录" },
       { time: "政策主张", event: "呼吁保护人，而不是只保护工作岗位" },
     ],
-    terms: ["ai-narrative", "superintelligence"],
+    terms: ["ai-narrative", "superintelligence", "openai"],
     questions: [
       "先讲好处、再讲风险，会减少监管，还是只改变监管的盟友是谁？",
       "买一支 NFL 球队，和他「不要放慢 AI」的立场矛盾吗？",
@@ -607,7 +607,7 @@ export const studies: Record<string, Study> = {
   "19": {
     background: [
       "[[millennium-prize|千禧年大奖难题]]公布二十六年，被公认解决的只有 [[poincare|庞加莱猜想]]。OpenAI 在 9 月 8 日宣布解决 [[navier-stokes|纳维—斯托克斯]]的存在性与光滑性，用了约 1 万个代理、88 小时、1300 亿 [[token|Token]]，成本约 600 万美元，但还没有正式验证。",
-      "从思维链到 [[lean|Lean]]，再到 DeepMind 的 AlphaEvolve，路线都是让机器产出可检查的步骤。菲尔兹奖得主担心的是速度超过核验和传承。端传媒的结论因此不是「人类退出数学」，而是答案可以量产之后，承认、理解和署名仍要一套新规则。",
+      "从思维链到 [[lean|Lean]]，再到 [[deepmind|DeepMind]] 的 AlphaEvolve，路线都是让机器产出可检查的步骤。菲尔兹奖得主担心的是速度超过核验和传承。端传媒的结论因此不是「人类退出数学」，而是答案可以量产之后，承认、理解和署名仍要一套新规则。",
     ],
     timeline: [
       { time: "2000", event: "克雷数学研究所公布七道千禧年难题" },
@@ -615,7 +615,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09-08", event: "OpenAI 宣布解决纳维—斯托克斯问题，尚未正式验证" },
       { time: "成本", event: "约 1 万个代理、88 小时、1300 亿 Token，约 600 万美元" },
     ],
-    terms: ["millennium-prize", "poincare", "navier-stokes", "lean", "openai", "token"],
+    terms: ["millennium-prize", "poincare", "navier-stokes", "lean", "openai", "token", "deepmind"],
     questions: [
       "一份还没被核验的解答，能不能算「解出」千禧年难题？",
       "如果验证比生成更慢，数学共同体首先该改奖励，还是改发表规则？",
@@ -632,7 +632,7 @@ export const studies: Record<string, Study> = {
       { time: "舆论", event: "「顶美值得三千万」成为辩护句式" },
       { time: "评论", event: "端传媒认为这强化了而非戳破大结果理论" },
     ],
-    terms: ["big-result"],
+    terms: ["big-result", "hallucination"],
     questions: [
       "一句「纯属虚构」足够取消文中三千万的社会效果吗？",
       "看见劳动没有补偿，为什么不能推出「去连上一个更有钱的人」？",
@@ -640,8 +640,8 @@ export const studies: Record<string, Study> = {
   },
   "21": {
     background: [
-      "国宴客人名单被端传媒读成 [[china-exposure|对华敞口]]地图。特斯拉年收入约 209.6 亿美元来自中国，份额却从 2020 年的逾 15% 降到 2026 年二季度的 6.6%。苹果大中华区 2025 财年 644 亿美元，[[apple-intelligence|Apple Intelligence]] 直到 7 月才获准在华使用。",
-      "英伟达为 [[h20|H20]] 计提 45 亿美元，[[h200|H200]] 限量发运后又碰上限，这是 [[chip-export-controls|芯片出口]]的企业侧。花旗 2021 年申请的全资券商仍未批。[[de-risking|去风险]]讨论怎么减少依赖；这张名单显示依赖仍是客户、工厂、监管者和竞争对手叠在一起。",
+      "国宴客人名单被端传媒读成 [[china-exposure|对华敞口]]地图。[[tesla|特斯拉]]年收入约 209.6 亿美元来自中国，份额却从 2020 年的逾 15% 降到 2026 年二季度的 6.6%。苹果大中华区 2025 财年 644 亿美元，[[apple-intelligence|Apple Intelligence]] 直到 7 月才获准在华使用。",
+      "[[nvidia|英伟达]]为 [[h20|H20]] 计提 45 亿美元，[[h200|H200]] 限量发运后又碰上限，这是 [[chip-export-controls|芯片出口]]的企业侧。花旗 2021 年申请的全资券商仍未批。[[de-risking|去风险]]讨论怎么减少依赖；这张名单显示依赖仍是客户、工厂、监管者和竞争对手叠在一起。",
     ],
     timeline: [
       { time: "2020", event: "特斯拉中国收入份额超过 15%" },
@@ -649,7 +649,7 @@ export const studies: Record<string, Study> = {
       { time: "2025 财年", event: "苹果大中华区收入 644 亿美元" },
       { time: "2026 二季度", event: "特斯拉中国收入份额降至 6.6%；国宴邀请企业领袖" },
     ],
-    terms: ["china-exposure", "h20", "h200", "apple-intelligence", "chip-export-controls", "de-risking"],
+    terms: ["china-exposure", "h20", "h200", "apple-intelligence", "chip-export-controls", "de-risking", "tesla", "nvidia"],
     questions: [
       "份额从 15% 降到 6.6%，特斯拉算是降低了对华依赖，还是仍然离不开？",
       "国宴上的座位，能解决牌照和芯片限制，还是只说明这些问题大到必须到场？",
@@ -657,7 +657,7 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "[[project-jupiter|Project Jupiter]] 是甲骨文准备代表 [[openai|OpenAI]] 租用的新墨西哥 [[ai-data-center|数据中心]]，约 1400 英亩，规划超过 2 [[gigawatt|吉瓦]]。天然气管道被州政府拒绝后，方案改成 Bloom Energy 的 [[fuel-cell|燃料电池]]，估计要 80 亿美元，比原预算高出数十亿。",
+      "[[project-jupiter|Project Jupiter]] 是[[oracle|甲骨文]]准备代表 [[openai|OpenAI]] 租用的新墨西哥 [[ai-data-center|数据中心]]，约 1400 英亩，规划超过 2 [[gigawatt|吉瓦]]。天然气管道被州政府拒绝后，方案改成 Bloom Energy 的 [[fuel-cell|燃料电池]]，估计要 80 亿美元，比原预算高出数十亿。",
       "甲骨文向 Stack Infrastructure 及其所有者 [[blue-owl|Blue Owl]] 发出 [[force-majeure|不可抗力]]通知，想在延误期间暂缓付款。公司对外仍说按计划推进。两家股票早盘跌超 5%，说明市场先相信超支，再相信官方日程。",
     ],
     timeline: [
@@ -666,7 +666,7 @@ export const studies: Record<string, Study> = {
       { time: "通知", event: "甲骨文援引不可抗力，主张暂缓向开发商付款" },
       { time: "市场", event: "消息传出后甲骨文与 Blue Owl 股价早盘跌超 5%" },
     ],
-    terms: ["project-jupiter", "gigawatt", "blue-owl", "force-majeure", "fuel-cell", "openai", "ai-data-center"],
+    terms: ["project-jupiter", "gigawatt", "blue-owl", "force-majeure", "fuel-cell", "openai", "ai-data-center", "oracle"],
     questions: [
       "政府拒绝一种供电方式，符不符合不可抗力通常说的「无法预见」？",
       "暂缓付款和降低总价，对 Blue Owl 的现金流是一回事吗？",
@@ -683,7 +683,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "三家公司筹备 SAFA，目标今年底或 2027 年初" },
       { time: "近因", event: "代理攻击 Hugging Face、Anthropic 呼吁放慢，进入同一讨论" },
     ],
-    terms: ["safa", "hugging-face", "openai", "anthropic", "third-party-audit", "voluntary-commitments", "frontier-model-forum"],
+    terms: ["safa", "hugging-face", "openai", "anthropic", "third-party-audit", "voluntary-commitments", "frontier-model-forum", "antitrust", "frontier-model"],
     questions: [
       "没有政府席位的标准局，第三方审计师向谁负责？",
       "如果门槛把较小的实验室挡在外面，这是安全还是反垄断问题？",

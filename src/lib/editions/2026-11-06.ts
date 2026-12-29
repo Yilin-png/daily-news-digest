@@ -310,7 +310,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   1: {
     background: [
-      "1940年《投资顾问法》把经纪商与投资顾问分开：前者适用“适合性”原则，后者适用受托人原则。三条主线是卖方投顾、独立投资顾问RIA，以及变化最快的买方投顾。1975年取消固定佣金后，卖方转向按资产规模收取年费1%—2%的包费账户。危机后RIA迎来黄金十年，目前全美约有1.5万家在SEC注册的RIA。",
+      "1940年《投资顾问法》把经纪商与投资顾问分开：前者适用“适合性”原则，后者适用受托人原则。三条主线是卖方投顾、独立投资顾问RIA，以及变化最快的买方投顾。1975年取消固定佣金后，卖方转向按资产规模收取年费1%—2%的包费账户。危机后RIA迎来黄金十年，目前全美约有1.5万家在[[sec|SEC]]注册的RIA。",
       "买方投顾被写成“投顾的投顾”。贝莱德模型组合规模已逾数千亿美元；[[vanguard|先锋]]个人顾问服务PAS管理规模已超3000亿美元、收费约0.3%。中国自2019年起推出基金投顾试点，已有60多家机构获资格。作者认为不可照搬美国：没有去利益冲突的独立RIA群体，客户也尚未习惯按资产付咨询费。",
     ],
     timeline: [
@@ -341,6 +341,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "vanguard",
+      "sec",
     ],
     questions: [
       "全美约有多少家在SEC注册的RIA？卖方包费账户的年费区间大约是多少？",
@@ -429,7 +430,7 @@ export const studies: Record<string, Study> = {
   },
   4: {
     background: [
-      "凯蒂·马丁写道，科技股再度重挫，已是过去几周内第三次震荡。国际清算银行指出，AI公司近29%的投资交易投向其他AI公司，超过一半流入AI公司的投资也来自其他AI公司。油价跌破每桶100美元，上月末曾高达118美元。多个州把数据中心议题放上选票，几乎每一次选民都投下反对。",
+      "凯蒂·马丁写道，科技股再度重挫，已是过去几周内第三次震荡。国际清算银行指出，AI公司近29%的投资交易投向其他AI公司，超过一半流入AI公司的投资也来自其他AI公司。油价跌破每桶100美元，上月末曾高达118美元。多个州把[[ai-data-center|数据中心]]议题放上选票，几乎每一次选民都投下反对。",
       "周四纳斯达克综合指数跌5%，为19个月最大跌幅。[[coreweave|CoreWeave]]当日跌10%，自5月峰值累计跌70%；Sandisk跌22%，美光跌17%。TS Lombard的Dario Perkins勾勒的最坏情形，是美股至少蒸发30%，并引发至多2000亿美元信贷损失。这些被写成[[ai-bubble|人工智能泡沫]]警报不再只是演习的理由。",
     ],
     timeline: [
@@ -461,6 +462,9 @@ export const studies: Record<string, Study> = {
     terms: [
       "coreweave",
       "ai-bubble",
+      "iran-war",
+      "ai-data-center",
+      "us-treasuries",
     ],
     questions: [
       "国际清算银行说，AI公司的投资交易中有多少投向其他AI公司？流入AI公司的投资又有多少来自AI公司？",
@@ -470,7 +474,7 @@ export const studies: Record<string, Study> = {
   5: {
     background: [
       "硅谷与特朗普的结盟在中期选举里让共和党付出代价。共和党竞选组织从科技捐赠者手中收下逾6亿美元。[[a16z|马克·安德森]]被政治行动委员会Tomorrow Together写成海报上的“感谢”对象。马斯克在得州砸下逾2亿美元，该州数十年来首次把参议院与州长都交给民主党；中期后[[spacex|SpaceX]]与[[tesla|特斯拉]]合计市值蒸发4200亿美元。",
-      "候任州长Gina Hinojosa誓言暂停新[[ai-data-center|数据中心]]，可能危及马斯克再建第三座Colossus，以及Grimes县的Terafab。OpenAI联合创始人Greg Brockman夫妇向[[leading-the-future|Leading the Future]]捐赠2500万美元后，未兑现再捐2500万的承诺。亚利桑那民主党众议员Yassamin Ansari称，民主党议程第一天就应暂停先进AI开发并禁止[[superintelligence|人工超级智能]]。",
+      "候任州长Gina Hinojosa誓言暂停新[[ai-data-center|数据中心]]，可能危及马斯克再建第三座Colossus，以及Grimes县的Terafab。[[openai|OpenAI]]联合创始人Greg Brockman夫妇向[[leading-the-future|Leading the Future]]捐赠2500万美元后，未兑现再捐2500万的承诺。亚利桑那民主党众议员Yassamin Ansari称，民主党议程第一天就应暂停先进AI开发并禁止[[superintelligence|人工超级智能]]。",
     ],
     timeline: [
       {
@@ -505,6 +509,8 @@ export const studies: Record<string, Study> = {
       "ai-data-center",
       "leading-the-future",
       "superintelligence",
+      "openai",
+      "nvidia",
     ],
     questions: [
       "共和党竞选组织从科技捐赠者手中大约收下多少钱？马斯克在得州砸了大约多少？",
@@ -586,6 +592,7 @@ export const studies: Record<string, Study> = {
       "ai-data-center",
       "datacenter-nda",
       "anthropic",
+      "hyperscaler",
     ],
     questions: [
       "Brad Gerstner说明年美国计划中的数据中心建设有多少现已承险？",
@@ -625,6 +632,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "nvidia",
+      "ai-data-center",
     ],
     questions: [
       "周四英伟达、博通和戴尔分别跌了多少？纳斯达克抹去了大约多少市值？",
@@ -664,6 +672,9 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "prediction-market",
+      "bessent",
+      "anthropic",
+      "spacex",
     ],
     questions: [
       "周四标普500跌了多少？摩根大通与高盛大约跌了多少？",
@@ -704,6 +715,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "nvidia",
       "chip-export-controls",
+      "ai-data-center",
     ],
     questions: [
       "成为英伟达在东南亚的官方云合作伙伴，新增了什么条件？机群智能默认会不会把位置交给美国政府？",
@@ -748,6 +760,7 @@ export const studies: Record<string, Study> = {
       "anthropic",
       "openai",
       "ipo",
+      "amazon",
     ],
     questions: [
       "自1996年以来，伯克希尔每年大约落后质量指数和纳斯达克100多少？",
@@ -795,7 +808,7 @@ export const studies: Record<string, Study> = {
   },
   13: {
     background: [
-      "11月5日标普500跌约4%，纳斯达克跌逾5%。得克萨斯州承接美国未来约两年计划新增算力产能的约三分之一，民主党候任州长支持延长新建审批暂停。跌幅最重的包括[[coreweave|CoreWeave]]等[[neocloud|新云]]、AMD、美光、英伟达及应用材料。摩根士丹利跌约6%，阿波罗跌逾4%。",
+      "11月5日标普500跌约4%，纳斯达克跌逾5%。得克萨斯州承接美国未来约两年计划新增算力产能的约三分之一，民主党候任州长支持延长新建审批暂停。跌幅最重的包括[[coreweave|CoreWeave]]等[[neocloud|新云]]、AMD、美光、[[nvidia|英伟达]]及应用材料。摩根士丹利跌约6%，阿波罗跌逾4%。",
       "Alphabet、[[amazon|亚马逊]]、Meta、[[microsoft|微软]]这四大[[hyperscaler|超大规模云厂商]]大致仍回到选举日收盘附近。有人买入国债，选后两日[[ten-year-yield|十年期美债收益率]]累计下行约0.13个百分点。标普500回到七月水平，距上月历史高点仅约6%，自三月低点仍上涨16%。",
     ],
     timeline: [
@@ -831,6 +844,11 @@ export const studies: Record<string, Study> = {
       "microsoft",
       "hyperscaler",
       "ten-year-yield",
+      "ai-data-center",
+      "fuel-cell",
+      "anthropic",
+      "homogenization",
+      "nvidia",
     ],
     questions: [
       "11月5日标普500和纳斯达克大约跌了多少？得州承接的未来约两年新增算力大约占多少？",
@@ -915,6 +933,8 @@ export const studies: Record<string, Study> = {
     terms: [
       "patriot",
       "iran-war",
+      "houthi",
+      "electronic-warfare",
     ],
     questions: [
       "战争高峰期伊朗向巴林发射了大约多少枚导弹与攻击无人机？阿联酋上一轮面对的合计大约是多少？",
@@ -996,6 +1016,8 @@ export const studies: Record<string, Study> = {
       "iran-war",
       "hormuz",
       "paxton",
+      "us-china-trade-war",
+      "netanyahu",
     ],
     questions: [
       "截至7月底，民主党在国会选票上领先大约多少？全国国会总票数的落后幅度大约是多少？",
@@ -1074,6 +1096,8 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "ai-data-center",
+      "us-china-trade-war",
+      "iran-war",
     ],
     questions: [
       "扬斯敦那场造势会大约有多少座位、来了多少人？特朗普在俄亥俄的净支持率大约是多少？",
@@ -1114,6 +1138,8 @@ export const studies: Record<string, Study> = {
     terms: [
       "talarico",
       "red-state-formula",
+      "us-china-trade-war",
+      "iran-war",
     ],
     questions: [
       "奥索夫在佐治亚全州的胜幅大约是多少？富尔顿郡95%开出后，他的得票和领先大约是多少？",
@@ -1193,6 +1219,9 @@ export const studies: Record<string, Study> = {
     terms: [
       "dual-class",
       "open-weight-model",
+      "ai-agent",
+      "openai",
+      "tesla",
     ],
     questions: [
       "切斯基持有爱彼迎大约多少股权、多少投票权？实验室收购知识产权花了多少现金？",
@@ -1247,7 +1276,7 @@ export const studies: Record<string, Study> = {
   24: {
     background: [
       "云安全初创Cyera正筹备由Cyberstarts领投、规模约8亿美元的新一轮融资，估值约200亿美元，高于六月的120亿美元。公司扫描客户的云存储、数据库与邮件系统，[[annualized-revenue|年经常性收入]]已达数亿美元量级。五年前的种子轮只投了420万美元，估值1500万美元；Cyberstarts此后持续跟投，并撮合Cyera在今年早些时候以约10亿美元收购Oasis。",
-      "这笔估值被放在人工智能抬高的网络安全需求里。自[[anthropic|Anthropic]]今春发布Mythos以来，业界警告模型会帮助黑客发现新漏洞。谷歌今年三月以约340亿美元收购Wiz，是Cyberstarts近年回报的一部分。Palo Alto据报考虑以约5亿美元收购专管AI智能体密码与认证码的Clutch。作者预期，未来数月网络安全交易还会加速。",
+      "这笔估值被放在人工智能抬高的网络安全需求里。自[[anthropic|Anthropic]]今春发布Mythos以来，业界警告模型会帮助黑客发现新漏洞。谷歌今年三月以约340亿美元收购Wiz，是Cyberstarts近年回报的一部分。Palo Alto据报考虑以约5亿美元收购专管AI[[ai-agent|智能体]]密码与认证码的Clutch。作者预期，未来数月网络安全交易还会加速。",
     ],
     timeline: [
       {
@@ -1278,6 +1307,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "annualized-revenue",
       "anthropic",
+      "ai-agent",
     ],
     questions: [
       "Cyera这一轮拟融资大约多少、估值大约多少？六月的估值大约是多少？",

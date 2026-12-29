@@ -1,4 +1,5 @@
-import { concepts, type Concept } from "@/lib/concepts";
+import { concepts, identifiedConcepts, type Concept } from "@/lib/concepts";
+import { articleMentionsConcept } from "@/lib/identify-concepts";
 import { allArticles, editions, type Article } from "@/lib/news";
 import type { Study } from "@/lib/study";
 
@@ -42,13 +43,27 @@ function uniq<T>(xs: T[]): T[] {
   return [...new Set(xs)];
 }
 
-/** All concepts an article links to: its study terms plus inline refs in the background. */
-export function articleConceptIds(article: Pick<Article, "date" | "id">): string[] {
+function articleBlob(article: Article, study: Study | undefined): string {
+  return [
+    article.title,
+    ...article.paragraphs,
+    ...(study?.background ?? []),
+    ...(study?.timeline.map((item) => item.event) ?? []),
+    ...(study?.questions ?? []),
+  ].join("\n");
+}
+
+/** Study links, plus concepts the identification rule attaches from this article's own text. */
+export function articleConceptIds(article: Article): string[] {
   const study = getStudy(article);
-  if (!study) return [];
-  return uniq([...study.terms, ...study.background.flatMap(extractRefs)]).filter((id) =>
-    conceptMap.has(id),
-  );
+  const fromStudy = study
+    ? [...study.terms, ...study.background.flatMap(extractRefs)].filter((id) => conceptMap.has(id))
+    : [];
+  const blob = articleBlob(article, study);
+  const identified = identifiedConcepts
+    .filter((concept) => articleMentionsConcept(blob, concept))
+    .map((concept) => concept.id);
+  return uniq([...fromStudy, ...identified]);
 }
 
 const articleConceptIndex = new Map(

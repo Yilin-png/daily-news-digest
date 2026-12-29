@@ -374,7 +374,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-09", event: "泽连斯基在联大期间再次要求制裁" },
       { time: "2026 年底或 2027 年初", event: "泽连斯基称 Rassvet 可能投入使用" },
     ],
-    terms: ["zelensky", "rassvet", "starlink"],
+    terms: ["zelensky", "rassvet", "starlink", "iran-war", "spacex"],
     questions: [
       "封锁已经发生。基辅现在担心的是通信中断，还是替代网络会把精确打击重新接上？",
       "特朗普说支持、但要问马斯克。使用范围的开关目前写在谁的答复上？",
@@ -390,7 +390,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-01", event: "特朗普政府推翻马杜罗，专栏将其部分归因于拉美影响力" },
       { time: "2026-09", event: "习近平访美赠送两只大熊猫，并称陷阱可以被克服" },
     ],
-    terms: ["great-game", "thucydides-trap", "panda-diplomacy", "soybeans", "rare-earths", "chancay", "hormuz", "bessent"],
+    terms: ["great-game", "thucydides-trap", "panda-diplomacy", "soybeans", "rare-earths", "chancay", "hormuz", "bessent", "us-china-trade-war"],
     questions: [
       "贸易让步如果已经发生，专栏为什么仍把两国写成战略冲突？",
       "中等强国切换阵营。决定胜负的是中美各自的野心，还是这些国家选边？",
@@ -407,7 +407,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-07", event: "伯纳姆任命斯特里廷为国防大臣" },
       { time: "2026-11 中旬", event: "最终报价据称到期" },
     ],
-    terms: ["skynet-6", "buy-british"],
+    terms: ["skynet-6", "buy-british", "spacex"],
     questions: [
       "「在英国组装」和「设计权威在英国」，哪一条更能定义买英国货？",
       "两家都会挨批。批评针对的是卫星性能，还是把关键通信交给谁？",
@@ -416,7 +416,7 @@ export const studies: Record<string, Study> = {
   "7": {
     background: [
       "[[hyundai|现代汽车]]用仍赚钱的车，给 [[boston-dynamics|波士顿动力]] 和 [[waymo|Waymo]] 的 [[robotaxi|Robotaxi]] 付钱。[[tesla|特斯拉]]的路径是停掉有人驾驶的车，把产线让给机器人。",
-      "两条路都叫 [[embodied-ai|物理AI]]。差别在截止期：Roadster 的亮相再次延期，现代把 3 万台的产量写在 2028 年。穆尼奥斯说时机由轨道式的截止日期绑死，不是由愿景绑死。",
+      "两条路都叫 [[embodied-ai|物理AI]]。差别在截止期：[[roadster|Roadster]] 的亮相再次延期，现代把 3 万台的产量写在 2028 年。穆尼奥斯说时机由轨道式的截止日期绑死，不是由愿景绑死。",
     ],
     timeline: [
       { time: "2020", event: "新 Roadster 原先承诺的年份" },
@@ -424,7 +424,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-10", event: "Roadster 亮相因得州天气再延期；现代发布新途胜" },
       { time: "2028", event: "现代计划年产 3 万台波士顿动力机器人" },
     ],
-    terms: ["hyundai", "boston-dynamics", "waymo", "robotaxi", "tesla", "embodied-ai"],
+    terms: ["hyundai", "boston-dynamics", "waymo", "robotaxi", "tesla", "embodied-ai", "spacex", "cybercab", "roadster", "starlink"],
     questions: [
       "两家都做机器人。谁在用今天的利润给明天付钱？",
       "产量目标写在 2028 年，为什么仍不等于机器人已经在岗？",
@@ -488,7 +488,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-04 起六个月", event: "期货与期权名义成交已超上一整年 11%" },
       { time: "2026-10", event: "主席在新德里提出持仓限额和结算规则调整" },
     ],
-    terms: ["sebi", "physical-delivery"],
+    terms: ["sebi", "physical-delivery", "soybeans"],
     questions: [
       "一开始就要求实物交割，挡住的是投机，还是本来想对冲的人？",
       "名义成交已经很大。监管者为什么仍说这不等于流动性？",
@@ -521,7 +521,7 @@ export const studies: Record<string, Study> = {
       { time: "2025", event: "美国深科技初创 12,752 家，中国 3,466 家" },
       { time: "2026", event: "美国政治与运营风险指标降至第 36" },
     ],
-    terms: ["gii", "genius-act", "stablecoin", "deep-tech"],
+    terms: ["gii", "genius-act", "stablecoin", "deep-tech", "ai-data-center"],
     questions: [
       "算力居首和风险排名下滑可以同时出现。指数最后取的是哪一个？",
       "沙特的名次上升来自实验室，还是来自减少审批？",
@@ -570,7 +570,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-10 当周", event: "副驾驶袭击机长，飞机在沙特紧急降落" },
       { time: "袭击后", event: "特拉维夫航班暂停，直至另行通知" },
     ],
-    terms: ["flydubai-attack", "abraham-accords"],
+    terms: ["flydubai-attack", "abraham-accords", "netanyahu"],
     questions: [
       "暂停的是这一班飞机，还是以色列经迪拜前往亚洲的路径？",
       "检察长定性为恐怖行动。公开信息里，哪一部分已经说明了是否另有他人？",
@@ -586,7 +586,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-06 以来", event: "四州总统支持率再跌约 5 点" },
       { time: "2026-09", event: "时报 / 锡耶纳民调：得州、阿拉斯加、俄亥俄领先" },
     ],
-    terms: ["times-siena", "red-state-formula", "talarico"],
+    terms: ["times-siena", "red-state-formula", "talarico", "ai-data-center", "mortgage-rate", "paxton"],
     questions: [
       "五州都认为民主党「太左」，却仍可能投民主党候选人。党和人被分开评了吗？",
       "共和党只要把可靠选民拉回来。资金已经够，缺的是哪一种动员？",
@@ -603,7 +603,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-03", event: "帕克斯顿在初选中击败考宁" },
       { time: "2026-09-21 至 30", event: "时报 / 锡耶纳民调给塔拉里科 6 点领先" },
     ],
-    terms: ["talarico", "paxton", "times-siena"],
+    terms: ["talarico", "paxton", "times-siena", "ai-data-center"],
     questions: [
       "民调领先 6 点，和党在县一级没有主席，哪一个更能预测 11 月？",
       "过了一定的广告开支之后，亨森为什么认为再砸钱的作用会变小？",
@@ -669,7 +669,7 @@ export const studies: Record<string, Study> = {
       { time: "2026 年夏", event: "与微软谈过出租算力" },
       { time: "2026-11", event: "计划上线约 42 万颗 GPU" },
     ],
-    terms: ["spacex", "spacexai", "anthropic", "microsoft", "nvidia", "h100", "ai-data-center"],
+    terms: ["spacex", "spacexai", "anthropic", "microsoft", "nvidia", "h100", "ai-data-center", "gigawatt", "neocloud"],
     questions: [
       "去年拒绝做云，今年每月有数十亿美元级的承诺。改变的是模型成绩，还是闲置的芯片？",
       "上线日期从 10 月 31 日推到 11 月。客户承诺已经签下时，延误先打到谁的账上？",
@@ -684,7 +684,7 @@ export const studies: Record<string, Study> = {
       { time: "2026-08 底", event: "完成 9.26 亿美元优先有担保定期贷款" },
       { time: "2026-10", event: "宣布逾 10 亿美元 DDTL，采购 GB300 与 VR200" },
     ],
-    terms: ["lambda", "ddtl", "nvidia", "coreweave", "neocloud"],
+    terms: ["lambda", "ddtl", "nvidia", "coreweave", "neocloud", "ai-data-center"],
     questions: [
       "贷款是投资级。评级看的是芯片，还是签了合同的客户？",
       "可以延迟提款。钱还没全部取出时，GPU 算不算已经买到手？",

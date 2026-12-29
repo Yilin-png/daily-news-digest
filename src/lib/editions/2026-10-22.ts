@@ -307,7 +307,7 @@ export const studies: Record<string, Study> = {
   "1": {
     background: [
       "10月22日，1月9日[[ipo|上市]]的MiniMax跌破165港元发行价，盘中最低158.1港元，收报160.7港元、跌6.52%，市值约566.4亿港元。3月18日股价高点1330港元，正是发布M2.7当天，当前较该高点回撤逾88%。公司直至10月19日才更新主打性价比的M3.1 Flash，称综合使用成本较M3降低70%；6月1日发布M3时曾大幅提价，一周后API永久半价。同期[[zhipu|智谱]]推出GLM-5.2与GLM-5.3，[[deepseek-v4|DeepSeek]]推出V4系列以及号称全面超过V4 Pro的V4.1-Flash，[[moonshot|月之暗面]]推出Kimi K2.7 Code和参数量2.8万亿的[[open-weight-model|开源模型]]Kimi K3。",
-      "上半年收入1.17亿美元，同比增283.1%；亏损3.58亿美元，同比收窄11%。毛利率17.9%，低于智谱的26.4%。闫俊杰称，随着文本模型效率提升、[[token|Token]]规模扩大，文本模型会拉动毛利率，并说8月年度经常性收入达8亿美元；智谱同期为16亿美元。按收盘价，MiniMax对应的市值与这项[[annualized-revenue|年化收入]]之比约9倍，智谱约18倍。7月31日开源[[generative-video|视频模型]]H3曾冲击Seedance 2.0。美国[[frontier-model|前沿模型]]仍在更新：OpenAI推出[[gpt-6|GPT-6.1-Sol]]，Anthropic推出5.5系列，谷歌推出[[gemini|Gemini 4 Argon]]。同日智谱跌7.10%，收报460.8港元。",
+      "上半年收入1.17亿美元，同比增283.1%；亏损3.58亿美元，同比收窄11%。毛利率17.9%，低于智谱的26.4%。闫俊杰称，随着文本模型效率提升、[[token|Token]]规模扩大，文本模型会拉动毛利率，并说8月年度经常性收入达8亿美元；智谱同期为16亿美元。按收盘价，MiniMax对应的市值与这项[[annualized-revenue|年化收入]]之比约9倍，智谱约18倍。7月31日开源[[generative-video|视频模型]]H3曾冲击Seedance 2.0。美国[[frontier-model|前沿模型]]仍在更新：[[openai|OpenAI]]推出[[gpt-6|GPT-6.1-Sol]]，[[anthropic|Anthropic]]推出5.5系列，谷歌推出[[gemini|Gemini 4 Argon]]。同日智谱跌7.10%，收报460.8港元。",
     ],
     timeline: [
       { time: "1月9日", event: "MiniMax登陆港交所，发行价165港元" },
@@ -317,7 +317,7 @@ export const studies: Record<string, Study> = {
       { time: "10月19日", event: "更新M3.1 Flash，称综合成本较M3降低70%" },
       { time: "10月22日", event: "收报160.7港元，跌破发行价" },
     ],
-    terms: ["ipo", "zhipu", "deepseek-v4", "moonshot", "open-weight-model", "token", "annualized-revenue", "generative-video", "frontier-model", "gpt-6", "gemini"],
+    terms: ["ipo", "zhipu", "deepseek-v4", "moonshot", "open-weight-model", "token", "annualized-revenue", "generative-video", "frontier-model", "gpt-6", "gemini", "openai", "anthropic", "spacexai"],
     questions: [
       "10月22日收盘价和跌幅是多少？较3月18日高点回撤大约多少？",
       "上半年收入和亏损各是多少？8月年度经常性收入是多少，对应市值大约是它的几倍？",
@@ -325,7 +325,7 @@ export const studies: Record<string, Study> = {
   },
   "2": {
     background: [
-      "华泰证券分析师从开放计算项目峰会和美西半导体展回来后写道：主要矛盾已经从[[process-node|2纳米]]和[[hbm|HBM]]转向万亿美元建设资金，以及如何把电送进机房。彭博行业研究10月12日的口径是，到2030年全球[[ai-data-center|数据中心]]相关资本开支约2.8万亿美元，其中AI芯片占1.4万亿美元。微软、谷歌、亚马逊、Meta、甲骨文五家2026年经营现金流合计被预期超过7000亿美元；即便此后每年增20%，到2030年也只有约1.5万亿美元，中间约1.3万亿美元要靠别人补上，这就是报道里的[[funding-gap|融资缺口]]。截至6月30日单季，微软、Meta、谷歌、亚马逊四家[[hyperscaler|云厂商]]经营现金流合计约1717亿美元，资本开支1651亿美元。",
+      "华泰证券分析师从开放计算项目峰会和美西半导体展回来后写道：主要矛盾已经从[[process-node|2纳米]]和[[hbm|HBM]]转向万亿美元建设资金，以及如何把电送进机房。彭博行业研究10月12日的口径是，到2030年全球[[ai-data-center|数据中心]]相关资本开支约2.8万亿美元，其中AI芯片占1.4万亿美元。[[microsoft|微软]]、谷歌、[[amazon|亚马逊]]、Meta、[[oracle|甲骨文]]五家2026年经营现金流合计被预期超过7000亿美元；即便此后每年增20%，到2030年也只有约1.5万亿美元，中间约1.3万亿美元要靠别人补上，这就是报道里的[[funding-gap|融资缺口]]。截至6月30日单季，微软、Meta、谷歌、亚马逊四家[[hyperscaler|云厂商]]经营现金流合计约1717亿美元，资本开支1651亿美元。",
       "路透9月29日援引的材料称，[[anthropic|Anthropic]]未来十年基础设施支出计划不少于5180亿美元，其中约80%不可取消或属于[[take-or-pay|照付不议]]。[[coreweave|CoreWeave]]2032年到期美元债的到期收益率，从6月18日的9.48%升到10月15日的14.54%，五年期CDS接近1100个基点。Meta在路易斯安那规划的园区一期2[[gigawatt|吉瓦]]、远期5吉瓦。美国能源信息署预计，数据中心用电量将从2025年的224太瓦时增至2030年的426太瓦时。Meta 9月推出的个人助理[[muse|Muse]]，发布22天下载超过500万。",
     ],
     timeline: [
@@ -335,7 +335,7 @@ export const studies: Record<string, Study> = {
       { time: "10月12日至16日", event: "纳斯达克跌4.5%；彭博给出2030年资本开支口径" },
       { time: "10月15日", event: "CoreWeave该只债券到期收益率升至14.54%" },
     ],
-    terms: ["process-node", "hbm", "ai-data-center", "funding-gap", "hyperscaler", "anthropic", "take-or-pay", "coreweave", "gigawatt", "muse"],
+    terms: ["process-node", "hbm", "ai-data-center", "funding-gap", "hyperscaler", "anthropic", "take-or-pay", "coreweave", "gigawatt", "muse", "data-retention", "openai", "annualized-revenue", "oracle", "microsoft", "amazon"],
     questions: [
       "到2030年数据中心相关资本开支大约多少，其中AI芯片占多少？四家云厂商单季资本开支和经营现金流各是多少？",
       "Anthropic十年基础设施支出计划不少于多少，其中大约多少不可取消？CoreWeave 2032年债券10月15日的到期收益率是多少？",
@@ -361,7 +361,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "金融时报专栏作家Soumaya Keynes写道，至少目前人工智能还不是整体通胀的主要驱动。凯投宏观的数据显示，8月主要发达市场年化通胀率约3%，其中能源价格贡献了近一个百分点。给模型请求供电或许有一点作用，但[[iran-war|伊朗战争]]可能更大。欧洲央行首席经济学家Philip Lane指出，受影响的手机、笔记本和汽车在支出里占比很小，所以[[eurozone-inflation|欧元区通胀]]受到一层保护。美国数据中心所用芯片的生产者价格在飙升，但这一类支出占比同样有限。",
+      "金融时报专栏作家Soumaya Keynes写道，至少目前人工智能还不是整体通胀的主要驱动。凯投宏观的数据显示，8月主要发达市场年化通胀率约3%，其中能源价格贡献了近一个百分点。给模型请求供电或许有一点作用，但[[iran-war|伊朗战争]]可能更大。欧洲央行首席经济学家Philip Lane指出，受影响的手机、笔记本和汽车在支出里占比很小，所以[[eurozone-inflation|欧元区通胀]]受到一层保护。美国[[ai-data-center|数据中心]]所用芯片的生产者价格在飙升，但这一类支出占比同样有限。",
       "高盛本月初把直接影响和间接影响加在一起：人工智能零部件与软件、争夺同类零部件的电子产品、电力，以及数据中心建材。总体估算大约为年化通胀贡献0.5个百分点，去掉部分统计误测后约0.3个百分点，而且关税可能还混在里面。芝加哥大学的Elisa Rubbo估计，2000年至2019年大约一半通胀波动可以用相对价格变动解释，所以行业冲击抬高总体物价并非没有先例。若家庭和企业因为预期太乐观而提前支出，一次性冲击就更容易通过定价扩散，这是央行担心[[second-round-effects|二轮效应]]的原因。专栏把最终问题收成：人工智能能不能兑现生产率。",
     ],
     timeline: [
@@ -369,7 +369,7 @@ export const studies: Record<string, Study> = {
       { time: "8月", event: "主要发达市场年化通胀率约3%，能源贡献近1个百分点" },
       { time: "本月初", event: "高盛估算人工智能相关价格压力约0.5个百分点，修正后约0.3" },
     ],
-    terms: ["iran-war", "eurozone-inflation", "second-round-effects"],
+    terms: ["iran-war", "eurozone-inflation", "second-round-effects", "ai-data-center"],
     questions: [
       "8月主要发达市场年化通胀率大约多少，能源价格贡献了多少？",
       "高盛对人工智能相关价格压力的总体估算和剔除误测后的估算分别是多少？",
@@ -385,7 +385,7 @@ export const studies: Record<string, Study> = {
       { time: "周三", event: "法国十年期收益率升破5%，为2002年以来首次" },
       { time: "周四", event: "布伦特涨至每桶112美元；法国十年期收益率升至5.11%" },
     ],
-    terms: ["spot-brent", "iran-war", "houthi", "ten-year-yield", "france-oats"],
+    terms: ["spot-brent", "iran-war", "houthi", "ten-year-yield", "france-oats", "us-treasuries"],
     questions: [
       "布伦特涨到每桶多少？沪深300周四跌多少，自6月以来累计跌多少？",
       "美国和法国的十年期收益率周四分别是多少？法德利差升到多少？",
@@ -422,7 +422,7 @@ export const studies: Record<string, Study> = {
       { time: "2024年", event: "哈萨比斯与江珀获得诺贝尔化学奖" },
       { time: "今年夏天", event: "他起草前沿模型发布前测试的方案" },
     ],
-    terms: ["deepmind", "agi", "frontier-model", "openai", "p-doom", "third-party-audit"],
+    terms: ["deepmind", "agi", "frontier-model", "openai", "p-doom", "third-party-audit", "ai-anxiety"],
     questions: [
       "哈萨比斯现在预计通用人工智能多久可以实现？他所说的爱因斯坦测试用的知识截止到哪一年？",
       "谷歌哪一年、以多少钱收购DeepMind？AlphaFold预测了大约多少种蛋白质结构？",
@@ -440,7 +440,7 @@ export const studies: Record<string, Study> = {
       { time: "9月30日", event: "SEC提出扩大散户投资私募基金渠道的拟议新规" },
       { time: "上个月", event: "近6000人参加亨廷顿海滩的Future Proof Festival" },
     ],
-    terms: ["blue-owl", "kkr", "sec"],
+    terms: ["blue-owl", "kkr", "sec", "data-retention", "oracle"],
     questions: [
       "今年前三季度，面向散户的私募信贷基金估计遭赎回多少？Blue Owl的赎回要求大约多少？",
       "黑石的BCRED持有大约多少资产？SEC哪一天提出扩大散户渠道的拟议新规？",
@@ -467,7 +467,7 @@ export const studies: Record<string, Study> = {
   "10": {
     background: [
       "英国政界开始用人工智能生成的焦点小组试政策话术。伦敦公司Synthetic Respondents每个项目收费16美元，自称大约是传统焦点小组成本的千分之一。2024年当选、现任英国人工智能大臣的卡尼什卡·纳拉扬说，当选后最先做的事之一，就是用合成焦点小组思考要传递的信息。前首相办公厅首席秘书达伦·琼斯告诉彭博，他在[[anthropic|Anthropic]]的Claude里用民调、选举结果和人口数据自建了一组，用来在每月市政厅会议之前猜测情绪。皮尤研究中心上月的结论是，模型不足以替代传统民调：近300道题上，人工智能和人类平均相差12个百分点。",
-      "Electric Twin自称，合成受众和真实回应的差距大约4.5个百分点，测试方法和皮尤不同。局限也写得很清楚：合成选民在少数派观点和训练数据不足的新议题上表现最差。耶鲁大学的克劳迪奥·诺维利说，这些智能体并不投票。伦敦政经学院的达里奥·克尔潘等人警告，政客可能开始把合成参与者当成真人。用调查和人口数据拼出一组会反应的人，和用行为记录做[[voter-profile|选民画像]]是相邻的做法，只是这里的对象由模型生成。GWI的杰森·曼德说，这永远不会等于去和一个代表性样本真正交谈。",
+      "Electric Twin自称，合成受众和真实回应的差距大约4.5个百分点，测试方法和皮尤不同。局限也写得很清楚：合成选民在少数派观点和训练数据不足的新议题上表现最差。耶鲁大学的克劳迪奥·诺维利说，这些[[ai-agent|智能体]]并不投票。伦敦政经学院的达里奥·克尔潘等人警告，政客可能开始把合成参与者当成真人。用调查和人口数据拼出一组会反应的人，和用行为记录做[[voter-profile|选民画像]]是相邻的做法，只是这里的对象由模型生成。GWI的杰森·曼德说，这永远不会等于去和一个代表性样本真正交谈。",
     ],
     timeline: [
       { time: "2023年", event: "Electric Twin创办" },
@@ -476,7 +476,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "皮尤称近300道题上人工智能与人类平均相差12个百分点" },
       { time: "本月", event: "GWI推出面向企业的合成产品" },
     ],
-    terms: ["anthropic", "voter-profile"],
+    terms: ["anthropic", "voter-profile", "ai-data-center", "ai-agent"],
     questions: [
       "Synthetic Respondents每个项目收费多少？它自称大约是传统焦点小组成本的多少？",
       "皮尤研究里，人工智能和人类在近300道题上平均相差多少？Electric Twin自称的差距是多少？",
@@ -493,7 +493,7 @@ export const studies: Record<string, Study> = {
       { time: "近日", event: "豪根对NPR说，内部员工是面对超级智能的最后一道防线" },
       { time: "同期上映", event: "两部电影分别回看Theranos与Facebook" },
     ],
-    terms: ["superintelligence", "anthropic", "p-doom", "frontier-model"],
+    terms: ["superintelligence", "anthropic", "p-doom", "frontier-model", "datacenter-nda"],
     questions: [
       "豪根对NPR把什么称作面对超级智能负面结果的最后一道防线？",
       "电影里《华尔街日报》记者说自己还缺什么，才肯根据豪根的线报发稿？",
@@ -502,14 +502,14 @@ export const studies: Record<string, Study> = {
   "12": {
     background: [
       "[[amazon|亚马逊]]威胁情报部门说，广泛使用的编程语言PHP有两处漏洞，黑客在公开数日前就已经尝试利用。漏洞周三披露，维护者同一天发布补丁，并敦促用户立即采用。亚马逊称，10月17日它用于追踪网络犯罪的蜜罐上已经看到利用尝试；披露之后，漏洞被描述为正被广泛利用，但报告没有给出受害方。NCC Group的马特·赫尔说，从漏洞被人知道到组织打完补丁，这段窗口很关键，脆弱系统有可能已经被植入后门。",
-      "帕洛阿尔托网络称已识别逾2260万个含这些漏洞的暴露实例。Orange周四暂停部分网站和应用以便打补丁。日本的瑞穗、静冈银行和三菱日联旗下公司，以及奥地利、荷兰、芬兰、法国、丹麦、澳大利亚、加拿大、德国、比利时和英国的一些政府与机构，都在周三或周四下线修复。Alphabet旗下Wiz估计漏洞影响大约70%的互联网，并称它已潜伏逾十年；公司说，借助前沿模型，一名研究员一周内完成了以往团队数月的工作。美国国家网络主任办公室正在和联邦调查局、网络安全与基础设施安全局、国家安全局协调补救。",
+      "帕洛阿尔托网络称已识别逾2260万个含这些漏洞的暴露实例。Orange周四暂停部分网站和应用以便打补丁。日本的瑞穗、静冈银行和三菱日联旗下公司，以及奥地利、荷兰、芬兰、法国、丹麦、澳大利亚、加拿大、德国、比利时和英国的一些政府与机构，都在周三或周四下线修复。Alphabet旗下Wiz估计漏洞影响大约70%的互联网，并称它已潜伏逾十年；公司说，借助[[frontier-model|前沿模型]]，一名研究员一周内完成了以往团队数月的工作。美国国家网络主任办公室正在和联邦调查局、网络安全与基础设施安全局、国家安全局协调补救。",
     ],
     timeline: [
       { time: "10月17日", event: "亚马逊蜜罐识别出公开披露前的利用尝试" },
       { time: "周三", event: "PHP漏洞披露，维护者发布补丁；多国网站下线" },
       { time: "周四", event: "Orange暂停部分网站和应用以部署补丁" },
     ],
-    terms: ["amazon"],
+    terms: ["amazon", "openai", "frontier-model"],
     questions: [
       "亚马逊说利用尝试最早出现在哪一天？漏洞哪一天公开？",
       "帕洛阿尔托识别出大约多少个暴露实例？Wiz估计漏洞影响大约多少比例的互联网？",
@@ -517,7 +517,7 @@ export const studies: Record<string, Study> = {
   },
   "13": {
     background: [
-      "《经济学人》认为，人工智能和公债各自都可能砸盘，但只有过度悲观的人才会认为两件事同时发生。今年大部分时间，主权债务更让政府担心：2月底至10月初，美国30年期国债收益率上升整整一个百分点。近几周，市场更怕人工智能收入迟迟不来。出租数据中心的[[neocloud|新云]]公司[[coreweave|CoreWeave]]，五年期债券收益率从7月的10%升到15%，股价近一个月大约跌了三分之一。[[anthropic|Anthropic]]收入增速放缓，让投资者担心这些公司需要的现金来不及偿债。与此同时，十年期[[ten-year-yield|美债收益率]]回落了大约五分之一个百分点，因为下行时资金会逃向[[us-treasuries|美国国债]]。",
+      "《经济学人》认为，人工智能和公债各自都可能砸盘，但只有过度悲观的人才会认为两件事同时发生。今年大部分时间，主权债务更让政府担心：2月底至10月初，美国30年期国债收益率上升整整一个百分点。近几周，市场更怕人工智能收入迟迟不来。出租[[ai-data-center|数据中心]]的[[neocloud|新云]]公司[[coreweave|CoreWeave]]，五年期债券收益率从7月的10%升到15%，股价近一个月大约跌了三分之一。[[anthropic|Anthropic]]收入增速放缓，让投资者担心这些公司需要的现金来不及偿债。与此同时，十年期[[ten-year-yield|美债收益率]]回落了大约五分之一个百分点，因为下行时资金会逃向[[us-treasuries|美国国债]]。",
       "文章认为，只有类似2007至2009年的深度崩盘，两种风险才会撞在一起：政府已经赤字累累，衰退会通过税收下降和福利上升把缺口放大，长期收益率甚至可能在短期利率下降时上升。那是[[debt-spiral|债务螺旋]]在衰退里的一种形态。但它认为今天没有理由预期如此深度的崩盘。行业的融资网比当年住房证券更好懂，银行资产负债表更稳，业内相当一部分由坐拥现金的[[nvidia|英伟达]]撑着。人工智能资产占许多股指很大一块，占家庭财富的比重却小于住房，所以更好的对照是互联网泡沫，而不是主权债挤兑。[[france-oats|法国国债]]仍因为政治危机难以喘息。文章把眼下的价格波动放在[[ai-bubble|人工智能泡沫]]会不会收成温和衰退的问题上，同时说真正严重的是发达经济体的主权债挤兑。",
     ],
     timeline: [
@@ -526,7 +526,7 @@ export const studies: Record<string, Study> = {
       { time: "近一个月", event: "CoreWeave股价大约跌三分之一，债券收益率升至15%" },
       { time: "近几周", event: "十年期美债收益率回落约0.2个百分点" },
     ],
-    terms: ["neocloud", "coreweave", "anthropic", "ten-year-yield", "us-treasuries", "debt-spiral", "nvidia", "france-oats", "ai-bubble"],
+    terms: ["neocloud", "coreweave", "anthropic", "ten-year-yield", "us-treasuries", "debt-spiral", "nvidia", "france-oats", "ai-bubble", "iran-war", "ai-data-center"],
     questions: [
       "CoreWeave五年期债券收益率从7月的多少升到多少？它的股价近一个月大约跌了多少？",
       "2月底至10月初，美国30年期国债收益率上升了多少？十年期美债收益率近几周回落了大约多少？",
@@ -542,7 +542,7 @@ export const studies: Record<string, Study> = {
       { time: "长征途中", event: "张国焘另立中央，率部与毛建议的方向背道而驰" },
       { time: "本月", event: "官媒推出英语纪录片，国家电视台播出《伟大远征》" },
     ],
-    terms: ["party-congress"],
+    terms: ["party-congress", "ai-data-center"],
     questions: [
       "《伟大远征》的副题把和谁保持步调一致写成要旨？",
       "影片上线的党建应用叫什么？报道说党员使用怎样被要求？",
@@ -577,7 +577,7 @@ export const studies: Record<string, Study> = {
       { time: "今年4月", event: "在华盛顿展会推出数据中心涂料套装" },
       { time: "最近一季", event: "总销售额增7%至45亿美元；数据中心涂料今年预计增至三倍" },
     ],
-    terms: ["ai-data-center", "nvidia", "openai", "anthropic"],
+    terms: ["ai-data-center", "nvidia", "openai", "anthropic", "microsoft", "amazon"],
     questions: [
       "PPG预计今年数据中心涂料销售额是去年的多少倍？最近一季总销售额是多少、增长多少？",
       "单栋数据中心的涂料开支大约是多少？斯坦福报告称美国大约有多少座数据中心？",
@@ -605,14 +605,14 @@ export const studies: Record<string, Study> = {
   "18": {
     background: [
       "去年10月，特朗普制裁俄罗斯两家大石油公司，并抱怨与普京谈结束乌克兰战争就是哪儿也去不了。大约一年后，他宣布美国将购买俄罗斯柴油，没有向普京索取回报，还施压[[zelensky|泽连斯基]]停止打击炼油厂，并搁置他自己刚刚签署成法的对俄制裁。他称俄罗斯在乌克兰问题上一直表现不错。克里姆林宫周三说，普京会见特使Steve Witkoff之后，同意下月与乌克兰及美国举行会谈，但只派相对低级别的代表。一名俄罗斯官员也淡化了眼下达成全面协议的可能。",
-      "《纽约时报》报道，俄美已经讨论由包括美国政府在内的投资者集团收购卢克石油的国际资产，美方谈判者还在推销欧洲恢复经乌克兰管道大量购买俄罗斯天然气。普京提议谈化肥。经济特使Kirill Dmitriev说，双方还谈到数据中心和能源项目。周三，俄罗斯释放被美国国务院称为遭错误拘押的密歇根74岁教师Stephen James Hubbard。特朗普先说美国不必给出任何回报，稍后又说如果制裁还在，俄罗斯不会放人。卡内基的Alexander Gabuev认为，即便这种程度的正常化，也足以让美国作为乌克兰潜在帮助者失活。欧洲对外关系委员会的Jeremy Shapiro则说，赢得美国人已经不再是整盘棋。",
+      "《纽约时报》报道，俄美已经讨论由包括美国政府在内的投资者集团收购卢克石油的国际资产，美方谈判者还在推销欧洲恢复经乌克兰管道大量购买俄罗斯天然气。普京提议谈化肥。经济特使Kirill Dmitriev说，双方还谈到[[ai-data-center|数据中心]]和能源项目。周三，俄罗斯释放被美国国务院称为遭错误拘押的密歇根74岁教师Stephen James Hubbard。特朗普先说美国不必给出任何回报，稍后又说如果制裁还在，俄罗斯不会放人。卡内基的Alexander Gabuev认为，即便这种程度的正常化，也足以让美国作为乌克兰潜在帮助者失活。欧洲对外关系委员会的Jeremy Shapiro则说，赢得美国人已经不再是整盘棋。",
     ],
     timeline: [
       { time: "去年10月", event: "特朗普制裁俄罗斯两家大石油公司" },
       { time: "10月9日", event: "特朗普宣布美国将购买俄罗斯柴油" },
       { time: "周三", event: "普京会见Witkoff；俄方同意下月低级别会谈，并释放Hubbard" },
     ],
-    terms: ["zelensky"],
+    terms: ["zelensky", "ai-data-center"],
     questions: [
       "特朗普宣布购买俄罗斯柴油时，向普京索取了什么回报？他施压乌克兰停止做什么？",
       "周三被释放的美国教师叫什么名字、多少岁？克里姆林宫同意的下月会谈由什么级别的人参加？",
@@ -631,7 +631,7 @@ export const studies: Record<string, Study> = {
       { time: "10月6日", event: "专案组开始三次搜索，共8处" },
       { time: "10月21日", event: "新北地检署起诉五名男子" },
     ],
-    terms: ["puma-shen"],
+    terms: ["puma-shen", "gnss"],
     questions: [
       "K承诺的报酬是多少新台币？冲撞发生在哪一天，黄逸豪伤在哪里？",
       "检方为什么没有按《反渗透法》起诉？建请的刑期区间是多少？",

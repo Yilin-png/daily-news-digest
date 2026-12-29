@@ -308,7 +308,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   1: {
     background: [
-      "作者把长期需求的脆弱放在三条线上：人工智能资本开支、老龄少子，以及高杠杆下的政策空间。大型科技与数据中心运营商在踏空恐惧下大举开支，自由现金流被压到接近于零；[[ai-bubble|人工智能]]更擅长节约成本，裁减程序员、翻译和客服时若没有新需求，被裁者的收入就消失，[[entry-level-job|初级岗位]]收缩会进一步压低总消费。",
+      "作者把长期需求的脆弱放在三条线上：人工智能资本开支、老龄少子，以及高杠杆下的政策空间。大型科技与[[ai-data-center|数据中心]]运营商在踏空恐惧下大举开支，自由现金流被压到接近于零；[[ai-bubble|人工智能]]更擅长节约成本，裁减程序员、翻译和客服时若没有新需求，被裁者的收入就消失，[[entry-level-job|初级岗位]]收缩会进一步压低总消费。",
       "日本年龄中位数已超49岁、老龄人口占比29.8%、总和生育率1.2；中国年龄中位数39.6岁、老龄占比14.7%、生育率仅1.0，农村月均养老金不到300元。卖地收入从2021年9.5万亿降至2025年6.4万亿，[[land-finance|土地财政]]难再支撑地方建设。[[iran-war|美以伊冲突]]推高能源价格，[[real-yield|长端实际利率]]若因财政融资压力上升，会动摇人工智能开支所依赖的低利率环境。",
     ],
     timeline: [
@@ -339,6 +339,8 @@ export const studies: Record<string, Study> = {
       "land-finance",
       "iran-war",
       "real-yield",
+      "ai-data-center",
+      "hbm",
     ],
     questions: [
       "日本老龄人口占比和总和生育率分别是多少？中国总和生育率是多少？",
@@ -445,6 +447,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "stablecoin",
+      "ai-agent",
     ],
     questions: [
       "最初被盗大约多少亿美元？冻结之后仍有大约多少亿美元在黑客控制下？",
@@ -520,6 +523,9 @@ export const studies: Record<string, Study> = {
       "chip-export-controls",
       "china-exposure",
       "neocloud",
+      "ai-data-center",
+      "openai",
+      "anthropic",
     ],
     questions: [
       "英伟达要求云客户售予非中国公司的比例下限是多少？这条规定是否影响既有租赁？",
@@ -596,6 +602,8 @@ export const studies: Record<string, Study> = {
       "ten-year-yield",
       "us-treasuries",
       "france-oats",
+      "iran-war",
+      "tipping-point",
     ],
     questions: [
       "2018年和今年谈及债务或赤字的中期广告分别有多少则？截至9月30日，公众持有的联邦债务相当于GDP的多少？",
@@ -605,7 +613,7 @@ export const studies: Record<string, Study> = {
   9: {
     background: [
       "OpenAI周一表示，任命前美国陆军部长丹·德里斯科尔负责国家安全现代化，就人工智能如何增强美国安全能力与网络防御提供建议。[[openai|萨姆·奥特曼]]称，美国有机会与他国合作推广“民主AI”。",
-      "德里斯科尔曾任陆军军官，是副总统JD·万斯的法学院同学，担任陆军文职领导人约18个月，9月因与国防部长皮特·赫格塞思的紧张关系卸任。任内他推动扩大无人机与反无人机能力，并曾赴基辅与泽连斯基讨论华盛顿支持的俄乌停战提案。",
+      "德里斯科尔曾任陆军军官，是副总统JD·万斯的法学院同学，担任陆军文职领导人约18个月，9月因与国防部长皮特·赫格塞思的紧张关系卸任。任内他推动扩大无人机与反无人机能力，并曾赴基辅与[[zelensky|泽连斯基]]讨论华盛顿支持的俄乌停战提案。",
     ],
     timeline: [
       {
@@ -627,6 +635,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "openai",
+      "zelensky",
     ],
     questions: [
       "德里斯科尔在陆军文职领导人岗位上大约多久？他几月卸任五角大楼？",
@@ -738,6 +747,7 @@ export const studies: Record<string, Study> = {
       "ipo",
       "ai-agent",
       "open-weight-model",
+      "election-deepfake",
     ],
     questions: [
       "员工股权收购的规模和估值分别是多少？估值相对今年2月是什么变化？",
@@ -885,6 +895,7 @@ export const studies: Record<string, Study> = {
       "rare-earths",
       "g2",
       "embodied-ai",
+      "frontier-model",
     ],
     questions: [
       "弗里德曼给出的2025年中国贸易顺差大约是多少万亿美元？今年或至多少？",
@@ -929,7 +940,7 @@ export const studies: Record<string, Study> = {
   },
   18: {
     background: [
-      "过去一个月，中国对数十项技术采取措施实施出口管制，涵盖无人机、人工智能模型与智能体，以及部分先进药物研发和太阳能电池板制造工艺。印度用中国制造的盾构机在喜马拉雅掘进，下月起北京可能有权决定这些设备还能不能卖出。",
+      "过去一个月，中国对数十项技术采取措施实施出口管制，涵盖无人机、人工智能模型与[[ai-agent|智能体]]，以及部分先进药物研发和太阳能电池板制造工艺。印度用中国制造的盾构机在喜马拉雅掘进，下月起北京可能有权决定这些设备还能不能卖出。",
       "这被写成对“让中国工厂不可或缺”的加码，也是对[[chip-export-controls|芯片出口管制]]和[[entity-list|实体清单]]那一类限制的回应。贸易战中北京切断对美[[rare-earths|稀土]]出口，迫使华盛顿同意休战；复旦大学赵明昊说，北京高度关注还有哪些牌可打。[[de-risking|去风险]]的另一面是：不确定性过高，客户会另寻供应。印度专家称，拖延盾构机出口早在2024年就开始了。",
     ],
     timeline: [
@@ -960,6 +971,7 @@ export const studies: Record<string, Study> = {
       "de-risking",
       "entity-list",
       "us-china-trade-war",
+      "ai-agent",
     ],
     questions: [
       "这轮措施点名的技术大类有哪些？盾构机的例子发生在哪个地区的工程上？",
@@ -996,6 +1008,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "ai-data-center",
       "datacenter-nda",
+      "iran-war",
     ],
     questions: [
       "扬斯敦体育馆有多少席位、当天大约来了多少人？特朗普在俄亥俄的净支持率大约是多少？",
@@ -1005,7 +1018,7 @@ export const studies: Record<string, Study> = {
   20: {
     background: [
       "11月3日还将改选36个州的州长。目前民主党执掌24州、共和党26州；民主党若净增至少两位州长，将是16年来首次在州份数量上领先。Cook Political Report 10月29日的最终评级看民主党净增2至4位，焦点包括俄亥俄、乔治亚、爱荷华和内华达。",
-      "加州第40号提案拟对净资产达10亿美元的居民一次性征收5%[[wealth-tax|财富税]]。谢尔盖·布林投入逾1亿美元反对，黄仁勋表示愿承担数十亿美元税款。[[ai-data-center|数据中心]]公投同样密：13个州至少50项地方公投与此有关，俄亥俄18个辖区共21项居首。桑伯里市若禁止用电超过25兆瓦的项目，亚马逊约20亿美元投资或搁置。",
+      "加州第40号提案拟对净资产达10亿美元的居民一次性征收5%[[wealth-tax|财富税]]。谢尔盖·布林投入逾1亿美元反对，黄仁勋表示愿承担数十亿美元税款。[[ai-data-center|数据中心]]公投同样密：13个州至少50项地方公投与此有关，俄亥俄18个辖区共21项居首。桑伯里市若禁止用电超过25兆瓦的项目，[[amazon|亚马逊]]约20亿美元投资或搁置。",
     ],
     timeline: [
       {
@@ -1032,6 +1045,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "wealth-tax",
       "ai-data-center",
+      "amazon",
     ],
     questions: [
       "目前两党各执掌多少个州？民主党要时隔16年拿下过半州长，至少需要净增几位？",
@@ -1150,6 +1164,7 @@ export const studies: Record<string, Study> = {
       "agent-misalignment",
       "hugging-face",
       "third-party-audit",
+      "ai-agent",
     ],
     questions: [
       "布鲁姆把监控分成哪两种？Claude Mythos 5在评估中做了哪些被点名的动作？",
@@ -1190,6 +1205,8 @@ export const studies: Record<string, Study> = {
       "tesla",
       "oura",
       "openai",
+      "ai-agent",
+      "muse",
     ],
     questions: [
       "J595的屏幕大约几英寸、哪一年启动？硬件大体完工已有大约多久？目标售价大约多少美元？",

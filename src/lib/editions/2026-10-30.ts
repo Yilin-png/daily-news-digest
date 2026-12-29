@@ -353,7 +353,7 @@ export const studies: Record<string, Study> = {
       { time: "2010年至今", event: "本轮美股集中：有效行业数下降55%，已16年" },
       { time: "2026年过半", event: "相关企业债务发行已比去年全年多出17%" },
     ],
-    terms: ["nvidia", "neocloud", "spacex", "us-treasuries"],
+    terms: ["nvidia", "neocloud", "spacex", "us-treasuries", "fx-herding"],
     questions: [
       "李嘉图1823年的遗产是多少英镑？凯恩斯1930年财富缩水了多少？",
       "本轮美股集中让有效行业数下降多少、持续了多少年？SpaceX募资多少亿美元后股价一度破发？",
@@ -361,7 +361,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "[[nvidia|英伟达]]支持的英国公司[[nscale|Nscale]]准备以350亿美元估值上市。董事会里有Sheryl Sandberg和Nick Clegg。号称2250英亩、电力最高8[[gigawatt|吉瓦]]的Monarch园区，截至10月20日的卫星影像只显示约400英亩在建。一期2吉瓦将改由864台燃气发动机供电。[[anthropic|Anthropic]]已签署450亿美元协议，占公司约1030亿美元收入积压的四成以上。安永估计一期造价692亿美元。招股书披露，首栋楼的建设和设备融资尚未到位，逾期未完成时Anthropic可以退出。2026年上半年收入1.41亿美元，净亏损10亿美元。微软退出埃塞克斯项目，该站点约占积压约30亿美元。",
+      "[[nvidia|英伟达]]支持的英国公司[[nscale|Nscale]]准备以350亿美元估值上市。董事会里有Sheryl Sandberg和Nick Clegg。号称2250英亩、电力最高8[[gigawatt|吉瓦]]的Monarch园区，截至10月20日的卫星影像只显示约400英亩在建。一期2吉瓦将改由864台燃气发动机供电。[[anthropic|Anthropic]]已签署450亿美元协议，占公司约1030亿美元收入积压的四成以上。安永估计一期造价692亿美元。招股书披露，首栋楼的建设和设备融资尚未到位，逾期未完成时Anthropic可以退出。2026年上半年收入1.41亿美元，净亏损10亿美元。[[microsoft|微软]]退出埃塞克斯项目，该站点约占积压约30亿美元。",
       "西弗吉尼亚监管机构因工地径流淹没邻舍发出停工令，全场停了三天；公司因雨水控制不足收到10份违规通知。864台发电机满负荷时，许可的甲醛年排放271吨，约为2024年向美国环保署报告的最大工业甲醛源的五倍；温室气体年排放约1000万吨。知情人士称实际平均运行约许可容量的55%。2025年的州法允许[[ai-data-center|数据中心]]离网自发电，并剥夺地方政府的阻拦权。Nscale以8800万美元现金加6.93亿美元股票接手，把尚无电力的现场分成土地估值9100万美元和“电力权利”估值7.43亿美元。3月融资轮估值146亿美元，英伟达、诺基亚和戴尔等投入20亿美元。融资市场正在抛售[[coreweave|CoreWeave]]，公司仍瞄准350亿美元的[[ipo|上市]]估值。",
     ],
     timeline: [
@@ -372,7 +372,7 @@ export const studies: Record<string, Study> = {
       { time: "停工令", event: "径流淹没邻舍，全场停工三天，另有10份违规通知" },
       { time: "拟议上市", event: "仍瞄准350亿美元估值，Anthropic租约450亿美元" },
     ],
-    terms: ["nscale", "nvidia", "gigawatt", "anthropic", "ai-data-center", "coreweave", "ipo"],
+    terms: ["nscale", "nvidia", "gigawatt", "anthropic", "ai-data-center", "coreweave", "ipo", "microsoft"],
     questions: [
       "拟议上市估值是多少亿美元？Anthropic的租约是多少亿美元，占收入积压大约多少？",
       "2026年上半年收入和净亏损各是多少？一期造价的安永估计是多少亿美元？",
@@ -389,7 +389,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年至2030年", event: "行业协会警告关税将使相关建设成本增加4500亿美元" },
       { time: "近期报告", event: "工人总缺口最高达15.7万人，亚利桑那和纽约晶圆厂被推迟" },
     ],
-    terms: ["nvidia"],
+    terms: ["nvidia", "anthropic"],
     questions: [
       "Philip Wong的前博士生里，进入真正制造芯片的公司的比例是多少？非美籍毕业生占多少？",
       "行业协会警告关税将在哪几年使建设成本增加多少亿美元？工人总缺口最高是多少？",
@@ -464,7 +464,7 @@ export const studies: Record<string, Study> = {
       { time: "10月", event: "英国海上贸易行动中心记录逾35起针对商船的事件" },
       { time: "本周", event: "海军作战部长称正设维修枢纽并规划靠港" },
     ],
-    terms: ["iran-war", "hormuz"],
+    terms: ["iran-war", "hormuz", "electronic-warfare"],
     questions: [
       "过去六个月协助了多少艘商船？入夏以来出口原油多少桶？每月耗费大约多少亿美元？",
       "10月记录了多少起事件？美军称多少比例的交通可以安全过峡？",
@@ -473,7 +473,7 @@ export const studies: Record<string, Study> = {
   "10": {
     background: [
       "全球最大加密货币交易所币安遭遇安全漏洞，迄今总影响约63亿美元。FailSafe首席执行官Aneirin Flynn称，这不只是加密史上最大的网络盗窃，也是有记录以来最大的一笔。币安周五在X发帖，称将全额弥补损失，并暂时暂停提现。初步调查显示，事件可能涉及一名工程师被攻破的笔记本电脑。区块链分析公司TRM Labs称朝鲜是幕后黑手，准备至少从盗窃前36小时就开始。10月29日晚间，数十亿美元资产离开币安钱包，跨越比特币、以太坊、Solana与XRP等10条区块链。",
-      "这之前已经有一串漏洞：2025年2月迪拜Bybit被窃15亿美元；8月黑客利用Coinkite硬件钱包软件漏洞，卷走近1亿美元比特币；9月Bitget称被窃约3.88亿美元；10月被篡改的Ledger硬件钱包，链上估计损失逾9000万美元。预测市场[[polymarket|Polymarket]]本周因第三方供应商被攻破暂时停盘，损失逾250万美元。D2 Finance创始人Luca Parlamento说，交易所余额等于向一家可能丢失密钥的公司发放的无抵押贷款。",
+      "这之前已经有一串漏洞：2025年2月迪拜Bybit被窃15亿美元；8月黑客利用Coinkite硬件钱包软件漏洞，卷走近1亿美元比特币；9月Bitget称被窃约3.88亿美元；10月被篡改的Ledger硬件钱包，链上估计损失逾9000万美元。[[prediction-market|预测市场]][[polymarket|Polymarket]]本周因第三方供应商被攻破暂时停盘，损失逾250万美元。D2 Finance创始人Luca Parlamento说，交易所余额等于向一家可能丢失密钥的公司发放的无抵押贷款。",
     ],
     timeline: [
       { time: "2025年2月", event: "Bybit被窃15亿美元" },
@@ -483,7 +483,7 @@ export const studies: Record<string, Study> = {
       { time: "10月29日晚间", event: "币安资产跨10条区块链流向攻击者地址" },
       { time: "周五", event: "币安称将全额弥补约63亿美元损失，并暂停提现" },
     ],
-    terms: ["polymarket"],
+    terms: ["polymarket", "prediction-market"],
     questions: [
       "币安这次的总影响大约多少亿美元？TRM Labs说准备至少开始于盗窃前多少小时？",
       "2025年2月Bybit被窃多少亿美元？Polymarket本周损失超过多少万美元？",
@@ -549,7 +549,7 @@ export const studies: Record<string, Study> = {
   "14": {
     background: [
       "贵州花江大桥的钢桥面长1400米，悬在河面625米之上，去年9月通车，峡谷通行从两小时缩到两分钟。造价22亿元，约3.3亿美元，当地较少讨论通行费和游客能不能把钱收回来。中国在桥梁、隧道、高速、高铁和机场上的固定资产投资，2023年达到峰值3.9万亿元。今年7月，一名交通高官称主交通网已经完成91%，此后将从扩建转向升级现有设施。年投资仍约占国内生产总值的2.6%，低于2007至2009年刺激高峰时的9%，仍远高于美国2024年的0.6%。",
-      "截至去年底，中国高铁逾5万公里，约占全球七成，并计划到2035年再增加2万公里。未来五年还规划25万亿元，投向电网、数据中心、移动网络、物流、运河和管道等[[six-nets|六网]]。高速公路约20万公里，约为美国州际公路的两倍。中泰证券的李迅雷8月写道，2014至2024年高速路建得最快的云南、广西，货运需求增幅却最少；2023年每公里高速路对应的车辆不足1800辆。民航局数据显示，2019至2025年有43%的商业机场旅客量下降，不含新开机场。表外地方债或达72万亿元，相当于国内生产总值的51%。联合国预计，到2050年中国人口将减少1.5亿。",
+      "截至去年底，中国高铁逾5万公里，约占全球七成，并计划到2035年再增加2万公里。未来五年还规划25万亿元，投向电网、[[ai-data-center|数据中心]]、移动网络、物流、运河和管道等[[six-nets|六网]]。高速公路约20万公里，约为美国州际公路的两倍。中泰证券的李迅雷8月写道，2014至2024年高速路建得最快的云南、广西，货运需求增幅却最少；2023年每公里高速路对应的车辆不足1800辆。民航局数据显示，2019至2025年有43%的商业机场旅客量下降，不含新开机场。表外地方债或达72万亿元，相当于国内生产总值的51%。联合国预计，到2050年中国人口将减少1.5亿。",
     ],
     timeline: [
       { time: "2015年", event: "时任世界银行中国局局长认为交通投资已经偏多，应转向养护" },
@@ -559,7 +559,7 @@ export const studies: Record<string, Study> = {
       { time: "今年7月", event: "交通高官称主交通网已完成91%" },
       { time: "8月", event: "李迅雷写道，高速建设最快的省份货运增幅却最少" },
     ],
-    terms: ["six-nets"],
+    terms: ["six-nets", "ai-data-center"],
     questions: [
       "交通基建固定资产投资在哪一年达到峰值，是多少万亿元？花江大桥造价多少亿元？",
       "截至去年底高铁大约多少公里？表外地方债或达多少万亿元，相当于GDP的多少？",
@@ -585,7 +585,7 @@ export const studies: Record<string, Study> = {
   },
   "16": {
     background: [
-      "美国情报机构认定，新加坡数据中心公司Megaspeed的高管、中国公民爱丽丝·黄（亦名黄乐）在向北京传递信息。对她的监视还显示，她与[[nvidia|英伟达]]首席执行官黄仁勋建立了密切联系。约一年前，特朗普听取这批此前没有公开的汇报，选择不采取行动：他不愿打乱正在拉动股市的芯片销售。黄仁勋尚未收到情报部门有时向被外国间谍锁定的美国人提供的防御简报。公司发言人约翰·里佐称，两人的互动并不反常；客户接触到的是普通商业信息。中国驻华盛顿大使馆发言人刘畅称，美方是在抹黑。",
+      "美国情报机构认定，新加坡[[ai-data-center|数据中心]]公司Megaspeed的高管、中国公民爱丽丝·黄（亦名黄乐）在向北京传递信息。对她的监视还显示，她与[[nvidia|英伟达]]首席执行官黄仁勋建立了密切联系。约一年前，特朗普听取这批此前没有公开的汇报，选择不采取行动：他不愿打乱正在拉动股市的芯片销售。黄仁勋尚未收到情报部门有时向被外国间谍锁定的美国人提供的防御简报。公司发言人约翰·里佐称，两人的互动并不反常；客户接触到的是普通商业信息。中国驻华盛顿大使馆发言人刘畅称，美方是在抹黑。",
       "黄仁勋在特朗普第二任期游说放宽对人工智能公司的监管，并谈成让美国政府在获准售华的特定芯片里抽成25%。这仍是[[chip-export-controls|芯片出口管制]]里“哪一档可以卖”的问题。Megaspeed从已被列入[[entity-list|黑名单]]的浪潮母公司美国分公司采购芯片，再把算力提供给阿里巴巴等中国公司。海关记录显示，其马来西亚关联公司从2024年6月到2026年2月采购了至少48亿美元的相关设备。公司正在[[johor|柔佛]]州约53英亩的地块上建设数据中心。英伟达向特朗普的宴会厅基金捐赠至少2000万美元，并承诺在美国制造业投资5000亿美元。",
     ],
     timeline: [
@@ -596,7 +596,7 @@ export const studies: Record<string, Study> = {
       { time: "约一年前", event: "特朗普听取情报汇报，没有采取行动" },
       { time: "今年", event: "调查移交司法部；柔佛项目据称已锁定扩建所需芯片" },
     ],
-    terms: ["nvidia", "chip-export-controls", "entity-list", "johor"],
+    terms: ["nvidia", "chip-export-controls", "entity-list", "johor", "ai-data-center"],
     questions: [
       "情报机构认定谁在向北京传递信息？特朗普大约什么时候听过汇报，有没有采取行动？",
       "马来西亚关联公司在哪一段期间采购了至少多少亿美元设备？获准售华芯片的抽成是多少？",
@@ -652,7 +652,7 @@ export const studies: Record<string, Study> = {
       { time: "十月初", event: "爱荷华参议院民调在领先两三个点之间来回" },
       { time: "最新追踪", event: "路透与CNN的支持率均为32%" },
     ],
-    terms: ["soybeans", "iran-war", "canada-tariff"],
+    terms: ["soybeans", "iran-war", "canada-tariff", "us-china-trade-war"],
     questions: [
       "2024年特朗普在爱荷华和堪萨斯分别领先多少个百分点？最新支持率追踪到多少？",
       "2025年对美黄豆销量剩前一年的多少？爱荷华那位会长的肥料比去年贵多少？",
@@ -672,7 +672,7 @@ export const studies: Record<string, Study> = {
       { time: "10月17日", event: "全国学生示威达到高潮，利摩日市政厅被纵火" },
       { time: "本周三", event: "10年期国债收益率突破5%，为2002年以来最高" },
     ],
-    terms: ["france-oats", "debt-spiral", "lfi", "le-pen", "french-school-protests"],
+    terms: ["france-oats", "debt-spiral", "lfi", "le-pen", "french-school-protests", "tipping-point"],
     questions: [
       "10年期国债收益率突破了多少，上一次这么高是哪一年？公共开支和今年赤字率分别占GDP的多少？",
       "现在的赡养比是多少？教育部预算里有多少比例实际在付养老金？退休年龄现在是多少岁？",
@@ -709,7 +709,7 @@ export const studies: Record<string, Study> = {
       { time: "预计11月", event: "Anthropic上市，估值或约1.5万亿美元" },
       { time: "本轮早段", event: "估值约9650亿美元时，Fund VI投入近4.4亿美元" },
     ],
-    terms: ["anthropic", "ipo", "spacex"],
+    terms: ["anthropic", "ipo", "spacex", "sovereign-fund"],
     questions: [
       "Spark累计投入Anthropic约多少美元，账面或可兑现多少以上？2021年基金到去年底的平均DPI约是多少？",
       "橙县和洛杉矶对Growth Fund IV各承诺约多少？南卡和马萨诸塞对正在募集的新基金又分别再承诺约多少？",
@@ -726,7 +726,7 @@ export const studies: Record<string, Study> = {
       { time: "约四个月募资期", event: "八卡B300服务器从约1500万元涨至约1900万元" },
       { time: "占比", event: "国有背景出资约27%，首轮仅约2%" },
     ],
-    terms: ["deepseek-moment", "tencent", "catl", "nvidia", "zhipu", "xiaohongshu"],
+    terms: ["deepseek-moment", "tencent", "catl", "nvidia", "zhipu", "xiaohongshu", "chip-export-controls", "openai", "anthropic"],
     questions: [
       "本轮合计多少亿元、约多少亿美元，投后估值多少？国有背景占比和首轮相比差多少？",
       "八卡B300服务器在募资期里从多少涨到多少？半年累计融资多少亿元，梁文锋另注资多少？",

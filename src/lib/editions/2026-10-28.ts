@@ -324,7 +324,7 @@ export const studies: Record<string, Study> = {
       { time: "10月26日", event: "宣布约350亿美元股权融资，超额配售可达402.5亿美元" },
       { time: "10月27日", event: "英伟达宣布投资30亿美元认购Meta新股" },
     ],
-    terms: ["nvidia", "vera-rubin", "muse"],
+    terms: ["nvidia", "vera-rubin", "muse", "ai-agent", "tesla", "microsoft", "amazon"],
     questions: [
       "英伟达这次认购多少美元？Meta自由现金流从上年同期的多少转为多少？",
       "股权融资计划大约多少亿美元，超额配售全额行使可达多少？五年期CDS利差升到多少个基点？",
@@ -351,7 +351,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "纳指本周涨近2%。FT专栏写道，美国有Anthropic、[[openai|OpenAI]]与谷歌[[deepmind|DeepMind]]，中国有[[moonshot|月之暗面]]、[[zhipu|智谱]]、[[deepseek-moment|DeepSeek]]、MiniMax与阿里。在中国，[[ai-bubble|AI亢奋]]或许已来过一轮。今年1月智谱与MiniMax登陆港交所，首月分别涨55%、33%。MiniMax 3月见顶，现较IPO价跌约50%；智谱6月峰值较IPO涨732%，不足一月回吐63%，年内仍涨约318%。中方更习惯[[open-weight-model|开源权重]]，靠算力收费。",
+      "纳指本周涨近2%。FT专栏写道，美国有[[anthropic|Anthropic]]、[[openai|OpenAI]]与谷歌[[deepmind|DeepMind]]，中国有[[moonshot|月之暗面]]、[[zhipu|智谱]]、[[deepseek-moment|DeepSeek]]、MiniMax与阿里。在中国，[[ai-bubble|AI亢奋]]或许已来过一轮。今年1月智谱与MiniMax登陆港交所，首月分别涨55%、33%。MiniMax 3月见顶，现较IPO价跌约50%；智谱6月峰值较IPO涨732%，不足一月回吐63%，年内仍涨约318%。中方更习惯[[open-weight-model|开源权重]]，靠算力收费。",
       "恒生科技指数年内跌约30%，MSCI中国2026年亦跌约30%。Gavekal的Louis-Vincent Gave写道，中国股市已连续十周下跌，是史上首次。10年期中债收益率约1.6%，1月约1.9%，与美债利差约3.3%，为史上最宽。外资持有中债的比重仍不足5%。",
     ],
     timeline: [
@@ -361,7 +361,7 @@ export const studies: Record<string, Study> = {
       { time: "2026年", event: "恒生科技与MSCI中国年内约跌30%，股市连跌十周" },
       { time: "本周", event: "纳指涨近2%；10年期中债收益率约1.6%" },
     ],
-    terms: ["openai", "deepmind", "moonshot", "zhipu", "deepseek-moment", "ai-bubble", "open-weight-model"],
+    terms: ["openai", "deepmind", "moonshot", "zhipu", "deepseek-moment", "ai-bubble", "open-weight-model", "anthropic", "frontier-model"],
     questions: [
       "智谱和MiniMax上市首月分别涨了多少？MiniMax现在较IPO价大约跌了多少？",
       "恒生科技指数和MSCI中国2026年大约跌了多少？10年期中债收益率大约是多少？",
@@ -406,7 +406,7 @@ export const studies: Record<string, Study> = {
   },
   "7": {
     background: [
-      "参议员伊丽莎白·沃伦周二致信[[anthropic|Anthropic]]首席执行官达里奥·阿莫迪，称对IPO文件中的风险深感不安。信函有四页问题，要求不迟于11月3日给出详尽答复，包括如何确保技术不会构成[[p-doom|生存威胁]]、与亚马逊和博通等伙伴关系的细节，以及如何正当化可能接近2万亿美元的估值。公司未立即置评。",
+      "参议员伊丽莎白·沃伦周二致信[[anthropic|Anthropic]]首席执行官达里奥·阿莫迪，称对IPO文件中的风险深感不安。信函有四页问题，要求不迟于11月3日给出详尽答复，包括如何确保技术不会构成[[p-doom|生存威胁]]、与[[amazon|亚马逊]]和博通等伙伴关系的细节，以及如何正当化可能接近2万亿美元的估值。公司未立即置评。",
       "《华尔街日报》此前报道，这桩[[ipo|IPO]]筹资至多约1000亿美元，周一递交文件后最快可在感恩节前一周挂牌。招股书同时警告，AI可能催生新型生物武器并动摇地缘政治秩序。沃伦今年早些时候在华盛顿会见过阿莫迪。[[spacex|SpaceX]]今年6月上市前，她曾敦促[[sec|SEC]]推迟，最终仍按计划推进。",
     ],
     timeline: [
@@ -416,7 +416,7 @@ export const studies: Record<string, Study> = {
       { time: "周二", event: "沃伦去信，要求11月3日前答复" },
       { time: "感恩节前一周", event: "最快可能挂牌，筹资至多约1000亿美元" },
     ],
-    terms: ["anthropic", "p-doom", "ipo", "spacex", "sec"],
+    terms: ["anthropic", "p-doom", "ipo", "spacex", "sec", "amazon"],
     questions: [
       "沃伦要求在哪一天之前答复？她追问的估值大约接近多少万亿美元？",
       "这桩IPO筹资至多大约多少亿美元？SpaceX是哪个月上市的？",
@@ -451,7 +451,7 @@ export const studies: Record<string, Study> = {
       { time: "中期选举前", event: "特朗普表示不会攻击伊朗" },
       { time: "选举之后", event: "美方倾向发动短期高强度作战，下月或有新的舰艇加入" },
     ],
-    terms: ["patriot", "iran-war"],
+    terms: ["patriot", "iran-war", "netanyahu"],
     questions: [
       "美军从哪里向以色列增派爱国者系统？正在中东活动的舰队大约还有多少艘其他军舰？",
       "格罗西周二对核设施修复说了什么？最激烈阶段伊朗挺过了大约多少次打击？",
@@ -496,7 +496,7 @@ export const studies: Record<string, Study> = {
   },
   "12": {
     background: [
-      "周三[[fed-funds-rate|美联储]]将决定是否调整基准利率。Tara Sinclair与Sophia Kazinnik用[[openai|ChatGPT]]做了大约一年半的Sim Fed，围绕12名投票成员各建一个智能体，去年底发表初步论文。明尼阿波利斯联储主席尼尔·卡什卡里的虚拟分身投票按兵不动。同事常建议加入更多个人数据，Sinclair问：喝什么咖啡对货币政策重要吗？咖啡同比贵7.1%。",
+      "周三[[fed-funds-rate|美联储]]将决定是否调整基准利率。Tara Sinclair与Sophia Kazinnik用[[openai|ChatGPT]]做了大约一年半的Sim Fed，围绕12名投票成员各建一个[[ai-agent|智能体]]，去年底发表初步论文。明尼阿波利斯联储主席尼尔·卡什卡里的虚拟分身投票按兵不动。同事常建议加入更多个人数据，Sinclair问：喝什么咖啡对货币政策重要吗？咖啡同比贵7.1%。",
       "克里斯托弗·沃勒自2020年任理事，长期被视为鹰派，7月联储按兵不动时却主张降息。开发者向模型说明，显露一点鸽派可以是谋求主席职位的动作；最终主席是[[kevin-warsh|凯文·沃什]]，沃勒落选。两人对周三利率跑了七次模拟：五次按兵不动，两次加息，并非全体一致，Sim Michelle Bowman投了反对票。",
     ],
     timeline: [
@@ -506,7 +506,7 @@ export const studies: Record<string, Study> = {
       { time: "7月", event: "联储按兵不动，真沃勒主张降息" },
       { time: "周三", event: "七次模拟中五次按兵不动、两次加息" },
     ],
-    terms: ["fed-funds-rate", "openai", "kevin-warsh"],
+    terms: ["fed-funds-rate", "openai", "kevin-warsh", "ai-agent"],
     questions: [
       "Sim Fed围绕多少名投票成员建模？开发者对周三决议跑了多少次，其中多少次是按兵不动？",
       "7月真沃勒在联储按兵不动时主张什么？最终出任主席的是谁？",
@@ -580,7 +580,7 @@ export const studies: Record<string, Study> = {
       { time: "本月曼谷", event: "沃什表示不预判后续会议" },
       { time: "周三下午2点", event: "公布利率决议，2点30分举行新闻发布会" },
     ],
-    terms: ["fed-funds-rate", "kevin-warsh", "iran-war"],
+    terms: ["fed-funds-rate", "kevin-warsh", "iran-war", "us-treasuries"],
     questions: [
       "9月加息之后，联邦基金利率处在哪个区间？9月的投票结果是多少比多少？",
       "期货市场预计到明年年底大约再加几次、每次多少个基点？决议和新闻发布会分别在什么时间？",
@@ -633,7 +633,7 @@ export const studies: Record<string, Study> = {
       { time: "10月25日", event: "提前大选，武契奇当晚承认败选" },
       { time: "90天内", event: "须完成组阁；12月还有总统选举" },
     ],
-    terms: [],
+    terms: ["french-school-protests"],
     questions: [
       "分层抽样给学生名单和进步党大约各多少席？得票大约是多少万对多少万？",
       "雨棚坍塌发生在哪一天、造成多少人死亡？新政府须在多少天内组成？",
@@ -687,7 +687,7 @@ export const studies: Record<string, Study> = {
       { time: "A轮", event: "Marlinspike Partners领投，Khosla Ventures跟投" },
       { time: "产线逻辑", event: "按技能单元切换产品，而不是绑定单一型号" },
     ],
-    terms: [],
+    terms: ["ai-agent", "embodied-ai"],
     questions: [
       "Foundry这轮融资合计多少？A轮和跟投方分别是谁？",
       "首席执行官用哪三天的例子说明同一厂房可以切换产品？他认为大宗量产在未来数年仍更适合什么工厂？",
@@ -721,7 +721,7 @@ export const studies: Record<string, Study> = {
       { time: "未来一年", event: "安全向工程师或增至约27人，约翻三倍" },
       { time: "美国银行", event: "雇用约1000名承包商，用Mythos等模型打补丁" },
     ],
-    terms: ["anthropic"],
+    terms: ["anthropic", "ai-agent"],
     questions: [
       "48小时内被点名的三起警报是什么？Atomicwork计划技术员工和安全工程师按什么比例配置？",
       "美国银行雇用了大约多少名承包商打补丁？有多少位安全高管说明年将上调预算？",

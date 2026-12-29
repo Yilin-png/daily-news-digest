@@ -314,7 +314,7 @@ export const studies: Record<string, Study> = {
   "1": {
     background: [
       "赶在10月最后一周，[[anthropic|Anthropic]]向美国证监会递交招股书，计划以“ANT”代码登陆纳斯达克。[[openai|OpenAI]]已在9月宣布年内不上市。公司成立五年，私募融资近1400亿美元；2026年上半年收入163亿美元，并在二季度实现营业利润。市场估值预期在1.5万亿至2万亿美元之间，可能刷新[[spacex|SpaceX]]约四个月前近1.8万亿市值的[[ipo|IPO]]纪录。[[a16z|a16z]]的Ben Horowitz称，投资者几乎别无选择，必须持有OpenAI与Anthropic。招股书淡化ARR、突出营收暴增1300%与扭亏。",
-      "2023至2025年收入分别为4100万美元、3.86亿美元与46亿美元。2026年上半年企业按[[token|token]]计费贡献130.64亿美元，占80.1%。“违规使用被封号不退款”在截至9月30日的九个月内贡献收入约5%–7%，指向[[distillation|模型蒸馏]]风险。算力支出上半年89.45亿美元，占营收比从201%降至55%。若与微软、谷歌、[[amazon|亚马逊]]、SpaceX、AMD、[[nscale|Nscale]]、[[lambda|Lambda]]、博通等协议全部兑现，支出将超8000亿美元。2026年上半年净亏损807亿美元，其中724亿来自可转债公允价值变动。F类由创始人持有，锁定50.1%且不可稀释的投票权，但无经济权益；T类由[[ltbt|长期利益信托]]持有并选举董事会多数。作为[[pbc|公益公司]]，10月18日承诺投入5%股份设立公益基金，加上创始人与员工承诺，约20%股份将用于公益。",
+      "2023至2025年收入分别为4100万美元、3.86亿美元与46亿美元。2026年上半年企业按[[token|token]]计费贡献130.64亿美元，占80.1%。“违规使用被封号不退款”在截至9月30日的九个月内贡献收入约5%–7%，指向[[distillation|模型蒸馏]]风险。算力支出上半年89.45亿美元，占营收比从201%降至55%。若与[[microsoft|微软]]、谷歌、[[amazon|亚马逊]]、SpaceX、AMD、[[nscale|Nscale]]、[[lambda|Lambda]]、博通等协议全部兑现，支出将超8000亿美元。2026年上半年净亏损807亿美元，其中724亿来自可转债公允价值变动。F类由创始人持有，锁定50.1%且不可稀释的投票权，但无经济权益；T类由[[ltbt|长期利益信托]]持有并选举董事会多数。作为[[pbc|公益公司]]，10月18日承诺投入5%股份设立公益基金，加上创始人与员工承诺，约20%股份将用于公益。",
     ],
     timeline: [
       { time: "2023年至2025年", event: "收入分别为4100万美元、3.86亿美元与46亿美元" },
@@ -324,7 +324,7 @@ export const studies: Record<string, Study> = {
       { time: "10月最后一周", event: "向美国证监会递交招股书，代码ANT" },
       { time: "2026年上半年", event: "收入163亿美元，净亏损807亿美元，二季度营业利润9.74亿美元" },
     ],
-    terms: ["anthropic", "ipo", "pbc", "ltbt"],
+    terms: ["anthropic", "ipo", "pbc", "ltbt", "microsoft", "nvidia", "coreweave"],
     questions: [
       "2026年上半年收入是多少亿美元？净亏损多少亿美元，其中多少来自可转债公允价值变动？",
       "F类股锁定多少投票权？用于公益的股份大约占多少？",
@@ -395,7 +395,7 @@ export const studies: Record<string, Study> = {
       { time: "周四", event: "Alphabet盘前跌10.2%，纳指100期货指向跌约1.2%" },
       { time: "10月迄今", event: "纳斯达克100料跌超3%，费城半导体指数跌约7.5%" },
     ],
-    terms: ["microsoft", "ten-year-yield"],
+    terms: ["microsoft", "ten-year-yield", "ai-data-center", "openai", "anthropic"],
     questions: [
       "Alphabet盘前跌多少？纳斯达克100期货指向开盘跌多少？",
       "微软盘前涨约多少？十年期国债收益率回落到多少？",
@@ -414,7 +414,7 @@ export const studies: Record<string, Study> = {
       { time: "2028年", event: "货币政策投票再减至每年六次" },
       { time: "会后", event: "12月加息预期从78%升至85%" },
     ],
-    terms: ["fed-funds-rate", "kevin-warsh", "iran-war", "pce"],
+    terms: ["fed-funds-rate", "kevin-warsh", "iran-war", "pce", "energy-storage"],
     questions: [
       "这次投票是多少票对多少票？联邦基金利率目标区间维持在哪里？",
       "个人消费支出物价指数现在是多少？12月加息预期从多少升到多少？",
@@ -422,7 +422,7 @@ export const studies: Record<string, Study> = {
   },
   "7": {
     background: [
-      "据TechInsights，过去一年人工智能[[hyperscaler|超大规模云厂商]]的需求把闪存价格推高约五倍。两年前，苹果采购量近乎微软、亚马逊、Meta与谷歌合计的两倍；如今超大规模厂商的采购量已是苹果的两倍。苹果今年料为与2025年相近的闪存量支出约250亿美元，去年仅约60亿美元。闪存从2005年每GB约68美元跌至2023年约5美分，如今逾30美分，涨约550%。",
+      "据TechInsights，过去一年人工智能[[hyperscaler|超大规模云厂商]]的需求把闪存价格推高约五倍。两年前，苹果采购量近乎[[microsoft|微软]]、[[amazon|亚马逊]]、Meta与谷歌合计的两倍；如今超大规模厂商的采购量已是苹果的两倍。苹果今年料为与2025年相近的闪存量支出约250亿美元，去年仅约60亿美元。闪存从2005年每GB约68美元跌至2023年约5美分，如今逾30美分，涨约550%。",
       "买家为iPhone 17 Pro相对256GB基础款加倍存储，曾向苹果付200美元；当时苹果成本约15美元，现已飙至约66美元。约1亿iPhone买家去年为存储升级付费，按约85%毛利率，仅此一项毛利逾100亿美元。2005年，苹果预付12.5亿美元，锁定五家供应商至2010年的供应。2023年行业谷底，Bernstein估经营亏损190亿美元，苹果靠加售闪存毛利140亿美元。",
     ],
     timeline: [
@@ -432,7 +432,7 @@ export const studies: Record<string, Study> = {
       { time: "过去一年", event: "超大规模云厂商需求把闪存价格推高约五倍" },
       { time: "今年", event: "苹果相近闪存量的支出料约250亿美元，去年约60亿美元" },
     ],
-    terms: ["hyperscaler"],
+    terms: ["hyperscaler", "ai-data-center", "microsoft", "amazon"],
     questions: [
       "苹果今年和去年为相近闪存量的支出大约各是多少亿美元？",
       "iPhone 17 Pro加倍存储时，苹果成本从大约多少美元升到多少？按约85%毛利率，存储升级一项毛利逾多少亿美元？",
@@ -467,7 +467,7 @@ export const studies: Record<string, Study> = {
       { time: "9月", event: "Wyden与Jayapal致信；TikTok加强用户通知" },
       { time: "去年7月至12月", event: "Meta对美国政府请求的部分交数比例为88.8%" },
     ],
-    terms: ["first-amendment", "gao"],
+    terms: ["first-amendment", "gao", "antitrust"],
     questions: [
       "2025年上半年谷歌收到多少份美国政府传票？Meta去年下半年有多少比例的政府请求交出了部分数据？",
       "行政传票和司法搜查令的差别，文章怎么说？白宫发言人认为什么不受第一修正案保护？",
@@ -485,7 +485,7 @@ export const studies: Record<string, Study> = {
       { time: "过去一年", event: "智能体推高冷邮件数量；VeeBeeDee上线氛围编程平台" },
       { time: "9月末", event: "Walk宣布邮箱完备主义或将终结" },
     ],
-    terms: ["ai-agent", "hallucination", "vibe-coding"],
+    terms: ["ai-agent", "hallucination", "vibe-coding", "openai", "muse"],
     questions: [
       "Hostinger分析的10亿封邮件里，大约多少比例可能由人类撰写？",
       "Walk在哪一年说过宁可要好的冷邮件？Narayanan认为没有冷邮件会怎样？",
@@ -538,7 +538,7 @@ export const studies: Record<string, Study> = {
       { time: "上月", event: "一名顶尖并购律师跳槽至Cravath，引发挤兑式挖角" },
       { time: "当下", event: "候任最高职位的合伙人放弃就任，威嘉雇破产律师准备清盘" },
     ],
-    terms: ["cravath-system"],
+    terms: ["cravath-system", "human-capital"],
     questions: [
       "威嘉合伙人年均收入近多少万美元？它因顾问哪两家公司的破产而闻名？",
       "高盛在哪一年上市？作者认为律所和金融业在离职约束上有什么差别？",
@@ -582,7 +582,7 @@ export const studies: Record<string, Study> = {
   },
   "16": {
     background: [
-      "美国情报机构认定，新加坡数据中心公司Megaspeed高管、中国公民黄乐系中国情报资产，监控还显示她与[[nvidia|英伟达]]首席执行官黄仁勋建立了密切关系。约一年前特朗普获知相关情报，选择未采取行动：他忌惮干扰英伟达芯片销售，也忌惮进一步复杂化对华贸易。美方原本怀疑黄乐协助中国规避[[chip-export-controls|先进芯片获取限制]]。黄仁勋尚未收到防御性通报，与她有关联的公司今年仍在采购英伟达芯片。",
+      "美国情报机构认定，新加坡[[ai-data-center|数据中心]]公司Megaspeed高管、中国公民黄乐系中国情报资产，监控还显示她与[[nvidia|英伟达]]首席执行官黄仁勋建立了密切关系。约一年前特朗普获知相关情报，选择未采取行动：他忌惮干扰英伟达芯片销售，也忌惮进一步复杂化对华贸易。美方原本怀疑黄乐协助中国规避[[chip-export-controls|先进芯片获取限制]]。黄仁勋尚未收到防御性通报，与她有关联的公司今年仍在采购英伟达芯片。",
       "英伟达发言人John Rizzo称，黄仁勋与黄乐的互动“并不异常或出人意料”。Megaspeed从已被列入黑名单的浪潮母公司美国分支购芯，再向阿里巴巴等中国公司提供算力。贸易记录显示，其马来西亚姊妹公司2024年6月至2026年2月购入至少48亿美元含英伟达芯片与技术的设备。Megaspeed正推进[[johor|柔佛]]州约53英亩地块上的数据中心。黄仁勋在特朗普第二任期游说放宽对华芯片限制，并谈成让美国政府从获准售华的特定芯片中分取25%。",
     ],
     timeline: [
@@ -593,7 +593,7 @@ export const studies: Record<string, Study> = {
       { time: "约一年前", event: "特朗普获知情报，未采取行动" },
       { time: "本月", event: "Megaspeed印尼分支招聘广告仍自称英伟达优质商业伙伴" },
     ],
-    terms: ["nvidia", "chip-export-controls", "johor"],
+    terms: ["nvidia", "chip-export-controls", "johor", "ai-data-center"],
     questions: [
       "情报机构认定谁是中国情报资产？特朗普大约什么时候获知、有没有采取行动？",
       "马来西亚姊妹公司在哪一段期间购入至少多少亿美元的相关设备？美国政府从获准售华芯片中分取多少？",
@@ -713,8 +713,8 @@ export const studies: Record<string, Study> = {
   },
   "23": {
     background: [
-      "微软和谷歌周三的财报里，最醒目的是谷歌云收入已经逼近微软Azure，部分得益于对外销售张量处理单元。Alphabet营收增长25%，至约1275.8亿美元，略低于华尔街预期。因为人工智能大举开支，自由现金流为负逾90亿美元，上年同期为正逾240亿美元。最令部分投资者不安的是搜索广告只增长12%，至约633.5亿美元，为2025年二季度以来最弱。盘后股价跌近10%。微软则涨约3%。年内微软约涨12%，谷歌约涨2%。",
-      "谷歌云当季收入翻倍有余，至逾300亿美元，营业利润增至约111.2亿美元。微软Azure约330亿美元，增长48%。口径不完全可比：谷歌云包含向客户出售自建数据中心所用整机的业务，公司称这是有意义的增长贡献。微软上月承诺提高分部透明度，本季却不再披露旗舰[[copilot|Copilot]]的付费用户数。6月末为3000万，2025年底为1500万，席位费约30美元一个月。365商业云收入增长17%，至约277亿美元；整体营收增长19%，至约923亿美元。公司上月末重组Copilot，引导用户更多使用按量计费的智能体和[[vibe-coding|氛围编程]]工具。纳德拉称按量功能的付费客户季增75%。在与[[openai|OpenAI]]、[[anthropic|Anthropic]]的席位折扣战里，人工智能软件收入还能不能继续增长，变得更关键。",
+      "[[microsoft|微软]]和谷歌周三的财报里，最醒目的是谷歌云收入已经逼近微软Azure，部分得益于对外销售张量处理单元。Alphabet营收增长25%，至约1275.8亿美元，略低于华尔街预期。因为人工智能大举开支，自由现金流为负逾90亿美元，上年同期为正逾240亿美元。最令部分投资者不安的是搜索广告只增长12%，至约633.5亿美元，为2025年二季度以来最弱。盘后股价跌近10%。微软则涨约3%。年内微软约涨12%，谷歌约涨2%。",
+      "谷歌云当季收入翻倍有余，至逾300亿美元，营业利润增至约111.2亿美元。微软Azure约330亿美元，增长48%。口径不完全可比：谷歌云包含向客户出售自建[[ai-data-center|数据中心]]所用整机的业务，公司称这是有意义的增长贡献。微软上月承诺提高分部透明度，本季却不再披露旗舰[[copilot|Copilot]]的付费用户数。6月末为3000万，2025年底为1500万，席位费约30美元一个月。365商业云收入增长17%，至约277亿美元；整体营收增长19%，至约923亿美元。公司上月末重组Copilot，引导用户更多使用按量计费的[[ai-agent|智能体]]和[[vibe-coding|氛围编程]]工具。纳德拉称按量功能的付费客户季增75%。在与[[openai|OpenAI]]、[[anthropic|Anthropic]]的席位折扣战里，人工智能软件收入还能不能继续增长，变得更关键。",
     ],
     timeline: [
       { time: "周三财报", event: "Alphabet营收约1275.8亿美元，自由现金流负逾90亿美元" },
@@ -722,7 +722,7 @@ export const studies: Record<string, Study> = {
       { time: "云", event: "谷歌云逾300亿美元，Azure约330亿美元、增48%" },
       { time: "6月末", event: "Copilot付费用户3000万，本季不再披露" },
     ],
-    terms: ["copilot", "vibe-coding", "openai", "anthropic"],
+    terms: ["copilot", "vibe-coding", "openai", "anthropic", "ai-data-center", "ai-agent", "microsoft"],
     questions: [
       "谷歌云和Azure的当季收入大约各是多少？Alphabet自由现金流是多少，上年同期是多少？",
       "Copilot付费用户6月末和2025年底各是多少？按量功能的付费客户季增多少？搜索广告增长了多少？",
@@ -739,7 +739,7 @@ export const studies: Record<string, Study> = {
       { time: "12月前", event: "Goodhart预计逾25家出版商上线" },
       { time: "消费者", event: "约80%购物时用人工智能，仅7%愿让其未经批准下单" },
     ],
-    terms: ["ai-agent", "amazon", "anthropic", "openai"],
+    terms: ["ai-agent", "amazon", "anthropic", "openai", "oracle"],
     questions: [
       "《时代》从几月开始和谁合作投放智能体广告？Goodhart预计12月前有多少家出版商上线？",
       "调查里，购物时使用人工智能的消费者大约占多少，愿意让它未经批准下单的占多少？Perplexity如何定性这类广告？",

@@ -651,7 +651,7 @@ export const studies: Record<string, Study> = {
       { time: "10月13日", event: "学生抗议开始，行李箱被点燃扔进教育部" },
       { time: "10月19日", event: "抗议第七天，官方称295人受伤" },
     ],
-    terms: [],
+    terms: ["french-school-protests"],
     questions: [
       "抗议从哪一天开始，10月19日是第几天？官方称多少人受伤，其中多少是警察？",
       "截至17日有多少人被捕、多少人被提起刑事诉讼？教授联署有多少人，他们要求什么？",
@@ -669,7 +669,7 @@ export const studies: Record<string, Study> = {
       { time: "本周民调", event: "沈伯洋50.3%，领先蒋万安17个点" },
       { time: "10月31日", event: "台北市长选举首场辩论" },
     ],
-    terms: ["puma-shen", "chiang-wan-an"],
+    terms: ["puma-shen", "chiang-wan-an", "french-school-protests"],
     questions: [
       "鲁尼的全球销量和英国销量大约是多少？出版社为什么不能继续向英国市场供货？",
       "黄逸豪被撞是多少钱委托的？沈伯洋在信民民调里的支持率和领先幅度是多少？辩论哪一天举行？",
@@ -677,7 +677,7 @@ export const studies: Record<string, Study> = {
   },
   "22": {
     background: [
-      "随着Instinct、Meta的[[muse|Muse]]等人工智能助手切入购物，Stripe在“智能体如何付款”上占据领先，令Visa和万事达紧张。Stripe常常通过一次性虚拟卡完成代理购物，可能削弱卡组织对购物和支付流程的控制与可见度。两家卡组织则推出仍基于用户现有卡、能让网络看清“谁买了什么”的代币化方案，但还早。",
+      "随着Instinct、Meta的[[muse|Muse]]等人工智能助手切入购物，Stripe在“[[ai-agent|智能体]]如何付款”上占据领先，令Visa和万事达紧张。Stripe常常通过一次性虚拟卡完成代理购物，可能削弱卡组织对购物和支付流程的控制与可见度。两家卡组织则推出仍基于用户现有卡、能让网络看清“谁买了什么”的代币化方案，但还早。",
       "Meta和Instinct都把用户的卡或银行账户存进Stripe的Link钱包，再签发与用户已批准金额挂钩的限额虚拟卡。智能体看不到真实卡号，商户按普通卡收款，Stripe再向用户的卡请款。银行也倾向可以审计的支付路径。人工智能代理购物正在改写发卡、收单和卡组织之间的权力。",
     ],
     timeline: [
@@ -685,7 +685,7 @@ export const studies: Record<string, Study> = {
       { time: "Stripe路径", event: "Link钱包签发限额虚拟卡，智能体看不到真实卡号" },
       { time: "卡组织", event: "Visa与万事达推基于现有卡的代币化方案，尚早" },
     ],
-    terms: ["muse"],
+    terms: ["muse", "ai-agent"],
     questions: [
       "Stripe用什么方式完成代理购物，卡组织担心失去的是什么？",
       "Meta和Instinct把用户的卡存在哪里？虚拟卡和用户已批准的金额是什么关系？",
@@ -693,7 +693,7 @@ export const studies: Record<string, Study> = {
   },
   "23": {
     background: [
-      "《The Information》独家报道：Unusual Machines以约5200万美元收购无人机电池相关资产。首席执行官Matt Barnard原本做牧牛无人机，牧场主最终用耳标上的GPS取代了航拍跟牛，他因此改道进入动力和电池。",
+      "《The Information》独家报道：Unusual Machines以约5200万美元收购无人机电池相关资产。首席执行官Matt Barnard原本做牧牛无人机，牧场主最终用耳标上的[[gnss|GPS]]取代了航拍跟牛，他因此改道进入动力和电池。",
       "交易折射美国在无人机和国防边缘场景对本土电池供应链的迫切，也接上机器人和人工智能对高功率密度电芯的需求。",
     ],
     timeline: [
@@ -701,7 +701,7 @@ export const studies: Record<string, Study> = {
       { time: "交易", event: "以约5200万美元收购无人机电池资产" },
       { time: "需求", event: "国防边缘场景与高功率密度电芯" },
     ],
-    terms: [],
+    terms: ["gnss"],
     questions: [
       "这笔收购大约多少美元？首席执行官原来的无人机用来做什么，后来被什么取代？",
       "文章把这笔交易接上的两类需求是什么？",

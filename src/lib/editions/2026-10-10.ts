@@ -302,7 +302,7 @@ export const articles: ArticleInput[] = [
 export const studies: Record<string, Study> = {
   "1": {
     background: [
-      "Meta于9月8日发布个人[[ai-agent|智能体]][[muse|Muse]]，两周内登顶美国苹果应用商店。Sensor Tower测算，上线13天累计下载逾250万次，同期ChatGPT约310万次；Meta股价在9月暴涨约35%。OpenAI在9月30日推出个人智能体Dots，谷歌在10月8日发布Gemini智能体。",
+      "Meta于9月8日发布个人[[ai-agent|智能体]][[muse|Muse]]，两周内登顶美国苹果应用商店。Sensor Tower测算，上线13天累计下载逾250万次，同期ChatGPT约310万次；Meta股价在9月暴涨约35%。[[openai|OpenAI]]在9月30日推出个人智能体Dots，谷歌在10月8日发布Gemini智能体。",
       "10月9日财新从字节内部获悉，代号“Spell”的个人智能体可追溯至今年4月，是2025年豆包手机助手方向的延续。腾讯9月底上线可通过微信接入的LightVela，新用户可免费试用一个月；测试中的[[weixin-agent|小微]]搭载自研小参数模型。字节2025年12月发售努比亚M153，但主流App对[[on-device-ai|端侧]]操作权限存疑。QuestMobile：2026年7月中国AI综合助手合计用户约11.3亿、同比增47.3%，使用次数同比升162.8%；AI办公用户约1.02亿、同比仅增8.2%。[[tencent|腾讯]]把入口放在微信，而不是做成Muse式独立应用。",
     ],
     timeline: [
@@ -312,7 +312,7 @@ export const studies: Record<string, Study> = {
       { time: "10月8日", event: "谷歌发布Gemini智能体" },
       { time: "9月底", event: "腾讯上线云端个人助理LightVela，新用户可免费试用一个月" },
     ],
-    terms: ["ai-agent", "muse", "weixin-agent", "on-device-ai", "tencent"],
+    terms: ["ai-agent", "muse", "weixin-agent", "on-device-ai", "tencent", "openai"],
     questions: [
       "Muse上线13天的累计下载量，以及同期ChatGPT的下载量，文中分别写成多少？",
       "2026年7月中国AI综合助手合计用户约多少亿、同比增多少？AI办公赛道用户同比增多少？",
@@ -321,7 +321,7 @@ export const studies: Record<string, Study> = {
   "2": {
     background: [
       "10月9日，美国国际贸易委员会对特定垂直电力传输系统及其下游计算机系统启动337调查。涉案专利为美国专利号10,903,734。中方及相关实体包括台达、立讯精密及其东莞子公司、成都芯源与上海芯源、广达、鸿海/富士康及鸿佰科技等。",
-      "马萨诸塞州安德沃的Vicor于9月9日申诉，请求有限排除令与禁止令。ITC强调启动调查不是实质裁决；调查启动后45天内将确定目标完成日期。立讯2020年12月被安费诺指控电连接器侵权五项专利，2022年9月ITC认定一款HSIO产品侵犯代号117的专利。今年6月9日，ITC还因Xockets申诉，对[[nvidia|英伟达]]、微软、亚马逊及Annapurna Labs的机架级GPU计算系统展开调查，目前尚未结束。",
+      "马萨诸塞州安德沃的Vicor于9月9日申诉，请求有限排除令与禁止令。ITC强调启动调查不是实质裁决；调查启动后45天内将确定目标完成日期。立讯2020年12月被安费诺指控电连接器侵权五项专利，2022年9月ITC认定一款HSIO产品侵犯代号117的专利。今年6月9日，ITC还因Xockets申诉，对[[nvidia|英伟达]]、[[microsoft|微软]]、[[amazon|亚马逊]]及Annapurna Labs的机架级GPU计算系统展开调查，目前尚未结束。",
     ],
     timeline: [
       { time: "9月9日", event: "Vicor向ITC申诉，主张垂直输电系统侵犯其专利" },
@@ -330,7 +330,7 @@ export const studies: Record<string, Study> = {
       { time: "2022年9月", event: "ITC认定立讯一款HSIO产品侵犯代号117的专利" },
       { time: "今年6月9日", event: "ITC因Xockets申诉调查英伟达、微软、亚马逊等" },
     ],
-    terms: ["nvidia"],
+    terms: ["nvidia", "microsoft", "amazon"],
     questions: [
       "涉案美国专利号是多少？谁在9月9日向ITC提出申诉？",
       "调查启动后多少天内要确定目标完成日期？2022年9月被认定侵权的是哪款产品，专利代号是什么？",
@@ -356,7 +356,7 @@ export const studies: Record<string, Study> = {
   },
   "4": {
     background: [
-      "桥水创始人雷·达里奥称人工智能是“典型的[[ai-bubble|泡沫]]”，市场正接近破裂临界点。斯图亚特·科克写的是持仓要和观点一致：看空美股却完全不持有，其他地区股票基金仍可能因美国体量同步下跌。",
+      "桥水创始人雷·达里奥称人工智能是“典型的[[ai-bubble|泡沫]]”，市场正接近破裂[[tipping-point|临界点]]。斯图亚特·科克写的是持仓要和观点一致：看空美股却完全不持有，其他地区股票基金仍可能因美国体量同步下跌。",
       "疫情后，与AI关联度最低的股票和全球AI指数的滚动相关性曾达约0.5，2022—23年后下滑至约-0.4。关联度最高的前五分之一仍与彭博AI指数保持约0.8的正相关。回报最差的约10%交易日里，AI指数平均下跌约2%，关联度最低五分之一几乎无损。那些日子MSCI全球所有国家指数平均跌约1%，MSCI英国约0.3%，中国约0.1%。科克个人策略是大幅低配美股、重仓英国股，并配置债券与大量日元。",
     ],
     timeline: [
@@ -364,7 +364,7 @@ export const studies: Record<string, Study> = {
       { time: "2022—23年后", event: "这一相关性下滑至约-0.4" },
       { time: "回报最差的约10%交易日", event: "AI指数平均下跌约2%，低关联组合几乎无损" },
     ],
-    terms: ["ai-bubble"],
+    terms: ["ai-bubble", "tipping-point", "nvidia"],
     questions: [
       "低关联股票与全球AI指数的相关性，从约多少滑到约多少？高关联前五分之一与彭博AI指数的相关性约是多少？",
       "AI概念股最差日子里，MSCI全球所有国家指数、MSCI英国和中国分别平均跌约多少？",
@@ -397,7 +397,7 @@ export const studies: Record<string, Study> = {
       { time: "过去十年", event: "百度资本开支约800亿元，现金常年约1400亿—1800亿元" },
       { time: "今年", event: "有工程师称工作流一次未打开百度" },
     ],
-    terms: ["deepseek-moment", "moonshot", "zhipu", "hallucination", "ai-agent"],
+    terms: ["deepseek-moment", "moonshot", "zhipu", "hallucination", "ai-agent", "tencent"],
     questions: [
       "文中点名的中文大模型“新三极”是哪三家？",
       "百度现金和过去十年资本开支分别写成什么区间、约多少亿元？",
@@ -406,7 +406,7 @@ export const studies: Record<string, Study> = {
   "7": {
     background: [
       "谷歌曾以约27亿美元请回Noam Shazeer参与[[gemini|Gemini]]，不到两年其算力配额被削减，他转投[[openai|OpenAI]]。SemiAnalysis称，[[nvidia|英伟达]][[h100|H100]]一年期租赁小时价过去一年上涨约60%。Alphabet今年资本开支预期最高约2000亿美元。",
-      "[[anthropic|Anthropic]]的Tom Brown今年3月底拜访xAI租算力。5月Anthropic与[[spacex|SpaceX]]达成逾300兆瓦租赁，后续披露未来数年价值最高约450亿美元。云厂商预付常高达约30%。Instinct上月以100亿美元估值融资10亿美元。Y Combinator因组合公司找不到两月训练所需120块GPU，7月自建集群。[[deepmind|DeepMind]]前掌门Demis Hassabis对长期研究算力不足表示沮丧。",
+      "[[anthropic|Anthropic]]的Tom Brown今年3月底拜访[[spacexai|xAI]]租算力。5月Anthropic与[[spacex|SpaceX]]达成逾300兆瓦租赁，后续披露未来数年价值最高约450亿美元。云厂商预付常高达约30%。Instinct上月以100亿美元估值融资10亿美元。Y Combinator因组合公司找不到两月训练所需120块GPU，7月自建集群。[[deepmind|DeepMind]]前掌门Demis Hassabis对长期研究算力不足表示沮丧。",
     ],
     timeline: [
       { time: "今年3月底", event: "Tom Brown拜访xAI，磋商租用算力" },
@@ -414,7 +414,7 @@ export const studies: Record<string, Study> = {
       { time: "7月", event: "Y Combinator自建面向组合公司的集群" },
       { time: "上月", event: "Instinct以100亿美元估值融资10亿美元" },
     ],
-    terms: ["gemini", "openai", "nvidia", "h100", "anthropic", "spacex", "deepmind"],
+    terms: ["gemini", "openai", "nvidia", "h100", "anthropic", "spacex", "deepmind", "ai-data-center", "spacexai"],
     questions: [
       "请回Shazeer的金额约多少亿美元？H100一年期租赁小时价过去一年上涨约多少？",
       "Anthropic与SpaceX的协议写成逾多少兆瓦、未来数年价值最高约多少亿美元？Y Combinator缺的是多少块GPU？",
@@ -465,7 +465,7 @@ export const studies: Record<string, Study> = {
       { time: "周五", event: "中欧原则上同意混动出口削减一半以上" },
       { time: "10月12—18日", event: "巴黎车展" },
     ],
-    terms: ["byd", "rare-earths"],
+    terms: ["byd", "rare-earths", "energy-price-cap"],
     questions: [
       "今年1—8月对欧盟进口的中国乘用车与轻商用车增至近多少万辆？8月中国品牌占欧洲新车约多少？",
       "达契亚Spring和雪铁龙2CV概念的价格上限分别写成多少欧元？",
@@ -474,7 +474,7 @@ export const studies: Record<string, Study> = {
   "11": {
     background: [
       "法国预算要压缩赤字，[[le-pen|玛丽娜·勒庞]]释放务实信号；英国首相候选人安迪·伯纳姆提议终结养老金“三重锁定”；意大利削减国防举债。[[france-oats|法国10年期]]相对德国的利差升至2011年以来最高。英国收益率里，彭博经济研究估算约含30个基点风险溢价。[[ten-year-yield|收益率]]被推到数十年来高位之后，预算话语开始转向审慎。",
-      "9月24日，勒庞表示可能避免因2027年预算推翻政府。一周后的预算含约430亿欧元措施，拟把赤字从5.4%降到明年5%。梅洛尼把两年国防额外开支从GDP的0.9%削到0.6%，削减举债最多约80亿欧元。伯纳姆在9月29日党代会承诺改革养老金。",
+      "9月24日，勒庞表示可能避免因2027年预算推翻政府。一周后的预算含约430亿欧元措施，拟把赤字从5.4%降到明年5%。梅洛尼把两年国防额外开支从GDP的0.9%削到0.6%，削减举债最多约80亿欧元。伯纳姆在9月29日[[party-congress|党代会]]承诺改革养老金。",
     ],
     timeline: [
       { time: "9月24日", event: "法国收益率急升，勒庞称可能不因2027年预算推翻政府" },
@@ -482,7 +482,7 @@ export const studies: Record<string, Study> = {
       { time: "9月29日", event: "伯纳姆在党代会承诺改革养老金三重锁定" },
       { time: "周四", event: "东布罗夫斯基斯呼吁鉴于债券市场保持财政审慎" },
     ],
-    terms: ["le-pen", "france-oats", "ten-year-yield"],
+    terms: ["le-pen", "france-oats", "ten-year-yield", "party-congress"],
     questions: [
       "法国赤字拟从百分之多少降到明年的百分之多少？配套措施约多少亿欧元？",
       "意大利两年国防额外开支从GDP的多少削到多少？最多少借约多少亿欧元？",
@@ -543,7 +543,7 @@ export const studies: Record<string, Study> = {
   },
   "15": {
     background: [
-      "10月4日巴西大选首轮，80岁的卢拉与劳工党惨败。雅伊尔·博索纳罗之子弗拉维奥稳居10月25日决选有利位置。卢拉在5571个市镇中逾5400个得票下滑。自由党参议院席位近乎翻倍。圣保罗州长选举中，Fernando Haddad以26个百分点落败。自1985年民主回归以来，尚无首轮落败者在次轮翻盘。1.58亿合格选民中逾3300万弃权，为1998年来最高。",
+      "10月4日巴西大选首轮，80岁的[[lula|卢拉]]与劳工党惨败。雅伊尔·博索纳罗之子弗拉维奥稳居10月25日决选有利位置。卢拉在5571个市镇中逾5400个得票下滑。自由党参议院席位近乎翻倍。圣保罗州长选举中，Fernando Haddad以26个百分点落败。自1985年民主回归以来，尚无首轮落败者在次轮翻盘。1.58亿合格选民中逾3300万弃权，为1998年来最高。",
       "弗拉维奥在中下阶层拿下54%，卢拉37%。劳工党过去24年执政18年。若巴西纳入“Donroe主义”，美国或获得[[rare-earths|稀土]]等关键矿产优惠准入。他预计任命弟弟Eduardo为外长或驻美大使。最高法院11席中有4席空缺，央行理事有2席空缺。市场押注18个月内节省GDP约1.5%，但他承诺大幅减税，团队排除养老金改革，国会不愿砍占GDP约7%的税收优惠。",
     ],
     timeline: [
@@ -552,7 +552,7 @@ export const studies: Record<string, Study> = {
       { time: "10月4日", event: "总统选举首轮，卢拉在逾5400个市镇得票下滑" },
       { time: "10月25日", event: "决选" },
     ],
-    terms: ["rare-earths"],
+    terms: ["rare-earths", "antitrust", "lula"],
     questions: [
       "弃权人数写成逾多少万？弗拉维奥和卢拉在中下阶层的得票率分别是多少？",
       "市场押注18个月内节省GDP约多少？税收优惠被写成约占GDP多少？",
@@ -653,7 +653,7 @@ export const studies: Record<string, Study> = {
       { time: "10月2日", event: "“玛丽卡门法案”议会投票未通过" },
       { time: "10月5日", event: "桑切斯解散议会，提前大选定在11月29日" },
     ],
-    terms: ["rent-burden", "institutional-landlord"],
+    terms: ["rent-burden", "institutional-landlord", "vat"],
     questions: [
       "玛丽卡门的租金从多少欧元涨到多少欧元？租屋者中租金超过收入三成的比例是多少？",
       "2025年执行驱逐多少宗？法案被否后，提前大选安排在哪一天？",
@@ -662,7 +662,7 @@ export const studies: Record<string, Study> = {
   "22": {
     background: [
       "[[openai|OpenAI]]向投资者表示，截至9月底[[annualized-revenue|年化收入]]正逼近500亿美元，比包括《The Information》在内的近期约700亿美元报道低约200亿美元。公司没有否认更高数字：那是一名投资者按萨拉·弗赖尔所说、6月底到9月底运行率上升70%做的估算。8月中旬的报道曾称越过400亿美元年化。",
-      "早前口径计入[[microsoft|微软]]经Azure转售、再分给OpenAI的收入；约4月更新商业协议后，这笔分成停止。OpenAI以往仍包含须与微软分享的约20%总收入，以及Azure销售对应的约20%分成，后一项自4月起停。[[anthropic|Anthropic]]的口径会纳入亚马逊、微软、谷歌转售Claude的全部销售额。Anthropic预计今年晚些时候[[ipo|上市]]，OpenAI或于明年跟进。",
+      "早前口径计入[[microsoft|微软]]经Azure转售、再分给OpenAI的收入；约4月更新商业协议后，这笔分成停止。OpenAI以往仍包含须与微软分享的约20%总收入，以及Azure销售对应的约20%分成，后一项自4月起停。[[anthropic|Anthropic]]的口径会纳入[[amazon|亚马逊]]、微软、谷歌转售Claude的全部销售额。Anthropic预计今年晚些时候[[ipo|上市]]，OpenAI或于明年跟进。",
     ],
     timeline: [
       { time: "约4月", event: "商业协议更新后，OpenAI不再获得Azure转售分成" },
@@ -670,7 +670,7 @@ export const studies: Record<string, Study> = {
       { time: "8月中旬", event: "此前报道称年化收入越过400亿美元" },
       { time: "截至9月底", event: "公司向投资者称年化收入逼近500亿美元" },
     ],
-    terms: ["openai", "annualized-revenue", "microsoft", "anthropic", "ipo"],
+    terms: ["openai", "annualized-revenue", "microsoft", "anthropic", "ipo", "amazon"],
     questions: [
       "截至9月底的年化收入逼近多少亿美元？比早前约700亿的报道低约多少亿？",
       "6月底到9月底的运行率被写成上升多少？4月以后停掉的是哪一笔约20%分成？",

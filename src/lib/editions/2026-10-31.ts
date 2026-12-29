@@ -316,6 +316,7 @@ export const studies: Record<string, Study> = {
       "nvidia",
       "ascend",
       "hima",
+      "tipping-point",
     ],
     questions: [
       "2026年上半年营收和研发投入大约各是多少？中国市场人工智能芯片份额是多少，英伟达是多少？",
@@ -391,7 +392,7 @@ export const studies: Record<string, Study> = {
   "5": {
     background: [
       "高盛研报称，人工智能使用强度更高的行业，就业下降更陡。作者指出，这个结论对数据源和时段敏感：换成更丰富的就业数据后，关联消失；用两年前同样的方法去看，与人工智能的关联反而更强。美国可见的“使用上升、生产率上升、就业下降”，在其他高收入国家基本缺席。即便出现，也几乎集中在科技业，而不是科技、金融和专业服务这一组更宽的采用者。关键拐点在2022年，当时人工智能主要还是聊天机器人。",
-      "所谓生产率故事，并不是产出和收入在加速，而是编制持平或收缩。美国的Meta、Alphabet、微软和瑞典的Spotify，收入与人数大约在2022年前同步，此后突然分化。软件业[[entry-level-job|入门级]]招聘下滑、资深岗位相对稳住的信号，在美国、英国、加拿大、德国、荷兰和瑞典都看得到；科技业以外、美国以外的高暴露岗位上，多数差距迅速收窄。作者认为，招聘放缓最初或由加息、通胀和其他不确定性驱动，随后被“可以少用人多产出”的信念延长。",
+      "所谓生产率故事，并不是产出和收入在加速，而是编制持平或收缩。美国的Meta、Alphabet、[[microsoft|微软]]和瑞典的Spotify，收入与人数大约在2022年前同步，此后突然分化。软件业[[entry-level-job|入门级]]招聘下滑、资深岗位相对稳住的信号，在美国、英国、加拿大、德国、荷兰和瑞典都看得到；科技业以外、美国以外的高暴露岗位上，多数差距迅速收窄。作者认为，招聘放缓最初或由加息、通胀和其他不确定性驱动，随后被“可以少用人多产出”的信念延长。",
     ],
     timeline: [
       { time: "两年前", event: "用同样方法回看，与人工智能的关联反而更强" },
@@ -402,6 +403,8 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "entry-level-job",
+      "ai-agent",
+      "microsoft",
     ],
     questions: [
       "高盛关于就业下降的结论，换成更丰富的数据之后关联还成立吗？作者把关键拐点放在哪一年？",
@@ -432,7 +435,7 @@ export const studies: Record<string, Study> = {
   "7": {
     background: [
       "贷款人和投资者对人工智能开支更挑剔。[[spacex|SpaceX]]、Meta等公司的债券折价交易。[[coreweave|CoreWeave]]、Nebius、[[nscale|Nscale]]等靠借贷建仓、再出售算力的[[neocloud|新云]]公司，近几周实质上被债券市场拒之门外。SpaceX本周宣布400亿美元芯片融资，数小时后被博通与[[anthropic|Anthropic]]630亿美元的芯片租赁交易刷新。Anthropic拟于11月中募资至多1000亿美元。Meta计划通过发行新股募资至多975亿美元。美银数据显示，美国公司债里的人工智能相关发行，2025年为3940亿美元，今年至10月中已达6550亿美元，分析师预计明年近1万亿美元。",
-      "CoreWeave今年初按9.75%发行的债券，二级市场收益率已超15%。Nebius原拟发行高收益债，因9月债市动荡、美联储三年来首次上调短期利率，以及甲骨文推迟新墨西哥数据中心的全额租金日期而叫停。[[lambda|Lambda]]寻求上市前募资40亿美元，目标估值由145亿美元降至130亿美元。Nscale为Anthropic在西弗吉尼亚的450亿美元[[ai-data-center|数据中心]]寻求背书时，被要求接受更严的条款。周五纳斯达克综合指数跌2.9%。Alphabet周四市值蒸发约5000亿美元。英特尔周五股价暴跌29%。",
+      "CoreWeave今年初按9.75%发行的债券，二级市场收益率已超15%。Nebius原拟发行高收益债，因9月债市动荡、美联储三年来首次上调短期利率，以及[[oracle|甲骨文]]推迟新墨西哥数据中心的全额租金日期而叫停。[[lambda|Lambda]]寻求上市前募资40亿美元，目标估值由145亿美元降至130亿美元。Nscale为Anthropic在西弗吉尼亚的450亿美元[[ai-data-center|数据中心]]寻求背书时，被要求接受更严的条款。周五纳斯达克综合指数跌2.9%。Alphabet周四市值蒸发约5000亿美元。英特尔周五股价暴跌29%。",
     ],
     timeline: [
       { time: "2025年", event: "人工智能相关公司债发行3940亿美元" },
@@ -450,6 +453,10 @@ export const studies: Record<string, Study> = {
       "anthropic",
       "lambda",
       "ai-data-center",
+      "openai",
+      "hyperscaler",
+      "oracle",
+      "nvidia",
     ],
     questions: [
       "今年至10月中，人工智能相关公司债发行达到多少亿美元？CoreWeave那只债券的发行利率和现在的二级收益率大约是多少？",
@@ -458,7 +465,7 @@ export const studies: Record<string, Study> = {
   },
   "8": {
     background: [
-      "[[anthropic|Anthropic]]把递归自改进描述成闭合回路：每一轮改进都让机器更快地改进自身。证据是公司公布的一张图，统计研发工作里有多少由人工智能完成。数据本身也由Claude生成。一名代理翻查内部记录，识别出约1.5万项研发任务，再由另外两名Claude分别核查和打分。第五级“人工智能主导”一年前为0%，今年3月仅1%，到8月已占面向下一代Claude的工作的26%。第六级“完全自主”仍为0%。",
+      "[[anthropic|Anthropic]]把[[recursive-self-improvement|递归自改进]]描述成闭合回路：每一轮改进都让机器更快地改进自身。证据是公司公布的一张图，统计研发工作里有多少由人工智能完成。数据本身也由Claude生成。一名代理翻查内部记录，识别出约1.5万项研发任务，再由另外两名Claude分别核查和打分。第五级“人工智能主导”一年前为0%，今年3月仅1%，到8月已占面向下一代Claude的工作的26%。第六级“完全自主”仍为0%。",
       "首席执行官Dario Amodei警告，若不加约束，这条路径可能跑赢人类理解与控制的能力。联合创始人Jack Clark去年11月休陪产假，今年2月回来后发现工程师已大量把编码外包出去。他5月判断，这件事很可能在2028年底前出现，后来把最可能的年份改到2027年。[[openai|OpenAI]]的首席科学家把它看成留在前沿的路径。公司写道，现在还没有到达，也并非必然，但可能比多数机构准备好的更早。",
     ],
     timeline: [
@@ -472,6 +479,7 @@ export const studies: Record<string, Study> = {
     terms: [
       "anthropic",
       "openai",
+      "recursive-self-improvement",
     ],
     questions: [
       "图表里识别出大约多少项研发任务？“人工智能主导”在一年前、今年3月和8月分别是多少？",
@@ -493,6 +501,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "red-state-formula",
+      "iran-war",
     ],
     questions: [
       "纽约那个乡村选区现在落后多少个百分点，两年前特朗普领先多少？众议院共和党现在是多少席对多少席？",
@@ -525,7 +534,7 @@ export const studies: Record<string, Study> = {
   "11": {
     background: [
       "民调显示，共和党至少会失去一院的控制权。上周日，巴西选民支持[[lula|卢拉]]赢得第四任期，没有选择被称作热带特朗普的博索纳罗之子。本周蒙特利尔的峰会上，欧盟与加拿大承诺把合作从防务、安全延伸到教育。亚洲多国最早签下的降关税协议几乎无一获得批准。印尼前驻美大使预期，民主党的席位增益会缓和双边关系里的紧张。",
-      "塞尔维亚总统武契奇上周末被选民赶下台。匈牙利的欧尔班在4月输给了Peter Magyar。英国的Nigel Farage把民调领先让给首相Andy Burnham，后者承诺更靠近欧盟，甚至可能逆转[[brexit|脱欧]]。利雅得一项覆盖32国、逾6万人的调查里，生活成本是首要关切。澳大利亚的One Nation、德国选择党、法国勒庞和以色列[[netanyahu|内塔尼亚胡]]仍有政治势头。习近平预计11月中旬在深圳[[apec-g20|APEC]]接待特朗普，12月再赴美国参加G20。彭博情报预计，到2030年中国将在17项战略技术里的8项领先。日本、韩国等盟友在2026年前八个月买入美国国债的规模，是五年来最低。",
+      "塞尔维亚总统武契奇上周末被选民赶下台。匈牙利的欧尔班在4月输给了Peter Magyar。英国的Nigel Farage把民调领先让给首相Andy Burnham，后者承诺更靠近欧盟，甚至可能逆转[[brexit|脱欧]]。利雅得一项覆盖32国、逾6万人的调查里，生活成本是首要关切。澳大利亚的One Nation、德国选择党、法国勒庞和以色列[[netanyahu|内塔尼亚胡]]仍有政治势头。习近平预计11月中旬在深圳[[apec-g20|APEC]]接待特朗普，12月再赴美国参加G20。彭博情报预计，到2030年中国将在17项战略技术里的8项领先。日本、韩国等盟友在2026年前八个月买入[[us-treasuries|美国国债]]的规模，是五年来最低。",
     ],
     timeline: [
       { time: "2016年6月", event: "英国脱欧公投，Farage是关键推动者之一" },
@@ -540,6 +549,7 @@ export const studies: Record<string, Study> = {
       "brexit",
       "netanyahu",
       "apec-g20",
+      "us-treasuries",
     ],
     questions: [
       "卢拉赢得的是第几个任期？欧尔班在哪个月出局？武契奇是什么时候被赶下台的？",
@@ -584,6 +594,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "inspector-general",
+      "us-treasuries",
     ],
     questions: [
       "2018年12月他传出的增长预测从多少下调到多少，加息次数从几次改为几次？教学薪酬超过多少万美元？",
@@ -647,6 +658,7 @@ export const studies: Record<string, Study> = {
     ],
     terms: [
       "superintelligence",
+      "gnss",
     ],
     questions: [
       "国立卫生研究院和国家科学基金会的编制大约各缩了多少？被推迟或取消的生物医学拨款超过多少项？",
@@ -714,6 +726,8 @@ export const studies: Record<string, Study> = {
       "pce",
       "kevin-warsh",
       "nonfarm",
+      "iran-war",
+      "ai-data-center",
     ],
     questions: [
       "10月28日的投票是多少比多少，利率区间维持在哪里？9月的消费者物价指数和个人消费支出物价指数同比各是多少？",
@@ -736,6 +750,8 @@ export const studies: Record<string, Study> = {
     terms: [
       "aito",
       "hima",
+      "us-china-trade-war",
+      "entity-list",
     ],
     questions: [
       "懂车帝的视频是哪一天发的，时长多少分钟？江淮市值大约蒸发了多少亿元？",
@@ -766,7 +782,7 @@ export const studies: Record<string, Study> = {
   "22": {
     background: [
       "Alphabet当季营收增长25%，至1257.8亿美元，略低于华尔街预期。自由现金流从去年同期逾240亿美元的正值，变成逾90亿美元的负值。搜索营收只增长12%，至633.5亿美元，是2025年二季度以来最弱的一次。盘后股价下跌近10%。[[microsoft|微软]]盘后上涨约3%，今年累计大约上涨12%，谷歌大约上涨2%。首席执行官说，搜索查询的同比增速是五年来最高；商务官则解释，人工智能模式的查询虽然强，广告变现更低。",
-      "谷歌云的营收翻了一倍多，超过300亿美元，营业利润增至原来的三倍，达到111.2亿美元，略低于Azure当季的330亿美元。后者增长48%。谷歌的数字里包含向客户出售、由客户自己建设机房的芯片整机。微软本季不再公布[[copilot|Copilot]]的付费用户数。此前公司称，截至6月底有3000万付费用户，2025年底是1500万，每个席位每月加收30美元。包含Copilot的商业云营收增长17%，至277亿美元。整体营收增长19%，至923亿美元。按用量付费的客户数当季增加75%。公司上月末重组Copilot，想把用户引向按用量计费的智能体和[[vibe-coding|氛围编程]]。它还要在与[[openai|OpenAI]]、[[anthropic|Anthropic]]的价格竞争里守住这笔收入。",
+      "谷歌云的营收翻了一倍多，超过300亿美元，营业利润增至原来的三倍，达到111.2亿美元，略低于Azure当季的330亿美元。后者增长48%。谷歌的数字里包含向客户出售、由客户自己建设机房的芯片整机。微软本季不再公布[[copilot|Copilot]]的付费用户数。此前公司称，截至6月底有3000万付费用户，2025年底是1500万，每个席位每月加收30美元。包含Copilot的商业云营收增长17%，至277亿美元。整体营收增长19%，至923亿美元。按用量付费的客户数当季增加75%。公司上月末重组Copilot，想把用户引向按用量计费的[[ai-agent|智能体]]和[[vibe-coding|氛围编程]]。它还要在与[[openai|OpenAI]]、[[anthropic|Anthropic]]的价格竞争里守住这笔收入。",
     ],
     timeline: [
       { time: "2025年底", event: "Copilot付费用户1500万" },
@@ -781,6 +797,8 @@ export const studies: Record<string, Study> = {
       "vibe-coding",
       "openai",
       "anthropic",
+      "ai-agent",
+      "muse",
     ],
     questions: [
       "Alphabet当季营收是多少亿美元？搜索营收和自由现金流分别怎样？谷歌云和Azure的营收大约各是多少？",
@@ -804,6 +822,9 @@ export const studies: Record<string, Study> = {
       "muse",
       "openai",
       "amazon",
+      "anthropic",
+      "election-deepfake",
+      "oracle",
     ],
     questions: [
       "《时代》从几月开始试验？Mobian希望到12月有多少出版商跟进？试验两周内哪家公司开始屏蔽？",
@@ -834,6 +855,7 @@ export const studies: Record<string, Study> = {
       "annualized-revenue",
       "zhipu",
       "chip-export-controls",
+      "frontier-model",
     ],
     questions: [
       "哪两个中国实验室被指在最新模型里蒸馏Astra？Anthropic的新防御让可收集的数据量减少多少？",
